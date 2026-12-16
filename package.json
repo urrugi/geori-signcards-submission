@@ -1,0 +1,14 @@
+{
+  "name": "geori-android-reference",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test tooling/phase1/*.test.cjs tooling/android/*.test.cjs",
+    "verify:phase1": "node tooling/phase1/verify.cjs",
+    "capture:phase1": "node tooling/phase1/capture.cjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.10",
+    "playwright": "1.62.1"
+  }
+}

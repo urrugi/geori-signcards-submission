@@ -1,0 +1,4 @@
+-r requirements-assets.txt
+korean-romanizer==0.28.0
+typecast-python==0.4.1
+mutagen==1.47.0

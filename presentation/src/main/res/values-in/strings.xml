@@ -1,0 +1,71 @@
+<resources><string name="content_error">Materi belajar tidak dapat dimuat.</string><string name="photo_error">Foto tidak dapat dimuat.</string><string name="retry_label">Coba lagi</string><string name="save_error">Perubahan tidak dapat disimpan.</string><string name="zoom_in">Perbesar</string>
+<string name="zoom_out">Perkecil</string>
+<string name="zoom_reset">Atur ulang</string>
+<string name="synthetic_photos">Foto papan nama merupakan gambar sintetis untuk belajar.</string>
+<string name="audio_usage">Audio untuk prototipe nonkomersial. Distribusi komersial memerlukan hak penggunaan yang sesuai.</string>
+<string name="local_privacy">Tanggal belajar terakhir, penilaian diri, dan lencana hanya disimpan di perangkat ini.</string>
+<string name="unlimited_stamina">Stamina tanpa batas</string>
+<string name="stamina_finished_title">Bagus, kamu sudah belajar hari ini!</string>
+<string name="stamina_finished_body">Stamina gratis hari ini sudah habis. Ketiganya akan terisi kembali pada tengah malam.</string>
+<string name="stamina_view_unlimited">Lihat stamina tanpa batas</string>
+<string name="stamina_travel_pitch">Sudah mau berangkat? Dengan stamina tanpa batas, kamu bisa belajar semua materi yang dibutuhkan sebelum perjalanan.</string>
+<string name="stamina_purchase_description">Beli sekali untuk belajar tanpa mengurangi stamina harian.</string>
+<string name="stamina_owned">Stamina tanpa batas sudah aktif.</string>
+<string name="stamina_buy">Beli sekali · %1$s</string>
+<string name="stamina_restore">Pulihkan pembelian</string>
+<string name="stamina_checking">Memeriksa pembelian di Google Play…</string>
+<string name="stamina_restored">Pembelian berhasil dipulihkan.</string>
+<string name="stamina_not_owned">Tidak ada pembelian stamina tanpa batas di akun Google Play ini.</string>
+<string name="stamina_pending">Pembayaran sedang diproses oleh Google Play.</string>
+<string name="stamina_play_unavailable">Google Play tidak dapat diakses. Coba lagi nanti.</string>
+<plurals name="word_count"><item quantity="one">%d kata</item><item quantity="other">%d kata</item></plurals>
+<plurals name="study_progress"><item quantity="one">%1$d / %2$d kata sudah dipelajari</item><item quantity="other">%1$d / %2$d kata sudah dipelajari</item></plurals>
+<string name="auth_not_configured">Metode masuk ini belum tersedia. Silakan gunakan email.</string>
+<string name="auth_network">Tidak dapat terhubung. Periksa koneksi lalu coba lagi.</string>
+<string name="auth_rate">Tunggu satu menit sebelum mencoba lagi.</string>
+<string name="auth_expired">Tautan masuk sudah kedaluwarsa. Minta tautan baru.</string>
+<string name="auth_failed">Proses masuk belum selesai. Silakan coba lagi.</string>
+<string name="auth_send_link">Kirim tautan masuk</string>
+<string name="auth_link_sent">Buka tautan dalam email di perangkat Android ini untuk kembali ke aplikasi.</string>
+<string name="auth_verified">Identitas berhasil diverifikasi. Pilih cara menangani kemajuan belajar di perangkat sebelum beralih akun.</string>
+<string name="sync_conflict">Catatan yang lebih baru dari perangkat lain dipertahankan. Jawaban terbaru di perangkat ini tetap tersimpan.</string>
+<string name="sync_reset">Kemajuan belajar direset di perangkat lain. Perangkat ini sudah diperbarui.</string>
+<string name="sync_clock">Jawaban tidak dapat disinkronkan karena waktunya berada di masa depan. Periksa jam perangkat lalu pelajari kata ini lagi.</string>
+<string name="account_pending">Permintaan ini masih dikonfirmasi. Catatan belajar tetap disimpan di perangkat sampai selesai.</string>
+<string name="account_reset_body">Reset catatan belajar akun di semua perangkat? Pengaturan bahasa dan suara tetap tersimpan. Progress lencana juga direset.</string>
+<string name="account_delete_body">Hapus akun GEORI beserta catatan belajarnya? Tindakan ini tidak dapat dibatalkan. Catatan sebelum masuk tetap tersimpan di perangkat ini.</string>
+<string name="account_logout_body">Keluar dari perangkat ini? Jawaban yang belum terkirim tetap tersimpan dan akan disinkronkan saat masuk lagi ke akun yang sama.</string>
+<string name="auth_same_account">Gunakan akun yang sama untuk menyambung kembali. Keluar dulu jika ingin mengganti akun.</string>
+<string name="sync_failed">Pembaruan akun belum selesai. Catatan di perangkat ini tetap tersimpan.</string>
+    <string name="account_sync_now">Sinkronkan sekarang</string>
+    <string name="account_synced">Progres belajar tersinkron</string>
+    <string name="auth_invalid_code">Tautan masuk ini tidak valid. Minta tautan baru.</string>
+    <string name="auth_guest_progress">Di perangkat ini</string>
+    <string name="auth_account_progress">Di akun Anda</string>
+<string name="auth_no_credentials">Tidak ada kredensial masuk Google yang tersedia di perangkat ini. Tambahkan atau periksa akun Google di setelan perangkat lalu coba lagi, atau masuk dengan email.</string>
+<plurals name="available_word_count"><item quantity="one">%d kata yang bisa dipelajari</item><item quantity="other">%d kata yang bisa dipelajari</item></plurals>
+<string name="book_filter">Filter</string>
+<string name="details_expanded">Terbuka</string>
+<string name="details_collapsed">Tertutup</string>
+<string name="reset_filters">Reset filter</string>
+
+<string name="mistake_notebook">Catatan latihan ulang</string>
+<string name="mistakes_heading">Kata untuk diulang: %1$d</string>
+<string name="mistakes_hint">Latihan sedikit demi sedikit agar makin ingat.</string>
+<string name="mistakes_empty">Belum ada kata untuk diulang</string>
+<string name="mistakes_empty_hint">Kata yang dipilih untuk dipelajari lagi akan muncul di sini.</string>
+<string name="explore_topics">Belajar sesuai situasi</string>
+<string name="all_lessons">Semua pelajaran</string>
+<string name="topic_food_short">Makanan</string>
+<string name="topic_transport_short">Transportasi</string>
+<string name="topic_shopping_short">Belanja</string>
+<string name="topic_stay_short">Menginap</string>
+<string name="topic_tourism_short">Wisata</string>
+<string name="topic_safety_short">Keselamatan</string>
+<string name="learning_settings">Belajar</string>
+<string name="help_about">Bantuan dan info</string>
+<string name="your_journey">Perjalanan belajar bahasa Korea</string>
+<string name="view_words">Lihat kosakata</string>
+<string name="daily_stamina">Energi harian</string>
+<string name="search_label">Cari</string>
+</resources>

@@ -1,0 +1,242 @@
+{
+  "0": {
+    "example": "분식집에 가요.",
+    "romanization": "bunsikjibe gayo."
+  },
+  "1": {
+    "example": "식당은 어디예요?",
+    "romanization": "sikdangeun eodiyeyo?"
+  },
+  "2": {
+    "example": "커피 주세요.",
+    "romanization": "keopi juseyo."
+  },
+  "3": {
+    "example": "빵집은 어디예요?",
+    "romanization": "ppangjibeun eodiyeyo?"
+  },
+  "4": {
+    "example": "음식이 맛있어요.",
+    "romanization": "eumsigi masisseoyo."
+  },
+  "5": {
+    "example": "포장해 주세요.",
+    "romanization": "pojanghae juseyo."
+  },
+  "6": {
+    "example": "배달돼요?",
+    "romanization": "baedaldwaeyo?"
+  },
+  "7": {
+    "example": "메뉴 주세요.",
+    "romanization": "menyu juseyo."
+  },
+  "8": {
+    "example": "주문할게요.",
+    "romanization": "jumunhalgeyo."
+  },
+  "9": {
+    "example": "계산해 주세요.",
+    "romanization": "gyesanhae juseyo."
+  },
+  "10": {
+    "example": "물 주세요.",
+    "romanization": "mul juseyo."
+  },
+  "11": {
+    "example": "고기 있어요?",
+    "romanization": "gogi isseoyo?"
+  },
+  "12": {
+    "example": "국수 주세요.",
+    "romanization": "guksu juseyo."
+  },
+  "13": {
+    "example": "김밥 주세요.",
+    "romanization": "gimbap juseyo."
+  },
+  "14": {
+    "example": "매운맛이에요?",
+    "romanization": "maeunmasieyo?"
+  },
+  "15": {
+    "example": "약국은 어디예요?",
+    "romanization": "yakgugeun eodiyeyo?"
+  },
+  "16": {
+    "example": "편의점에 가요.",
+    "romanization": "pyeonuijeome gayo."
+  },
+  "17": {
+    "example": "마트는 어디예요?",
+    "romanization": "mateuneun eodiyeyo?"
+  },
+  "18": {
+    "example": "서점은 어디예요?",
+    "romanization": "seojeomeun eodiyeyo?"
+  },
+  "19": {
+    "example": "세탁소는 어디예요?",
+    "romanization": "setaksoneun eodiyeyo?"
+  },
+  "20": {
+    "example": "미용실은 어디예요?",
+    "romanization": "miyongsireun eodiyeyo?"
+  },
+  "21": {
+    "example": "은행은 어디예요?",
+    "romanization": "eunhaengeun eodiyeyo?"
+  },
+  "22": {
+    "example": "시장에 가요.",
+    "romanization": "sijange gayo."
+  },
+  "23": {
+    "example": "꽃집은 어디예요?",
+    "romanization": "kkotjibeun eodiyeyo?"
+  },
+  "24": {
+    "example": "안경 있어요?",
+    "romanization": "angyeong isseoyo?"
+  },
+  "25": {
+    "example": "옷을 사요.",
+    "romanization": "oseul sayo."
+  },
+  "26": {
+    "example": "신발을 사요.",
+    "romanization": "sinbareul sayo."
+  },
+  "27": {
+    "example": "화장품을 사요.",
+    "romanization": "hwajangpumeul sayo."
+  },
+  "28": {
+    "example": "문구점은 어디예요?",
+    "romanization": "mungujeomeun eodiyeyo?"
+  },
+  "29": {
+    "example": "할인돼요?",
+    "romanization": "harindwaeyo?"
+  },
+  "30": {
+    "example": "출구는 어디예요?",
+    "romanization": "chulguneun eodiyeyo?"
+  },
+  "31": {
+    "example": "입구는 어디예요?",
+    "romanization": "ipguneun eodiyeyo?"
+  },
+  "32": {
+    "example": "주차장은 어디예요?",
+    "romanization": "juchajangeun eodiyeyo?"
+  },
+  "33": {
+    "example": "지하철은 어디예요?",
+    "romanization": "jihacheoreun eodiyeyo?"
+  },
+  "34": {
+    "example": "버스를 타요.",
+    "romanization": "beoseureul tayo."
+  },
+  "35": {
+    "example": "택시를 타요.",
+    "romanization": "taeksireul tayo."
+  },
+  "36": {
+    "example": "역은 어디예요?",
+    "romanization": "yeogeun eodiyeyo?"
+  },
+  "37": {
+    "example": "공항에 가요.",
+    "romanization": "gonghange gayo."
+  },
+  "38": {
+    "example": "표 주세요.",
+    "romanization": "pyo juseyo."
+  },
+  "39": {
+    "example": "환승은 어디에서 해요?",
+    "romanization": "hwanseungeun eodieseo haeyo?"
+  },
+  "40": {
+    "example": "엘리베이터는 어디예요?",
+    "romanization": "ellibeiteoneun eodiyeyo?"
+  },
+  "41": {
+    "example": "계단은 어디예요?",
+    "romanization": "gyedaneun eodiyeyo?"
+  },
+  "42": {
+    "example": "승강장은 어디예요?",
+    "romanization": "seunggangjangeun eodiyeyo?"
+  },
+  "43": {
+    "example": "정류장은 어디예요?",
+    "romanization": "jeongnyujangeun eodiyeyo?"
+  },
+  "44": {
+    "example": "화장실은 어디예요?",
+    "romanization": "hwajangsireun eodiyeyo?"
+  },
+  "45": {
+    "example": "여기는 금연이에요.",
+    "romanization": "yeogineun geumyeonieyo."
+  },
+  "46": {
+    "example": "지금 영업중이에요?",
+    "romanization": "jigeum yeongeopjungieyo?"
+  },
+  "47": {
+    "example": "오늘은 휴무예요.",
+    "romanization": "oneureun hyumuyeyo."
+  },
+  "48": {
+    "example": "환영합니다.",
+    "romanization": "hwanyeonghamnida."
+  },
+  "49": {
+    "example": "예약했어요.",
+    "romanization": "yeyakaesseoyo."
+  },
+  "50": {
+    "example": "무료예요?",
+    "romanization": "muryoyeyo?"
+  },
+  "51": {
+    "example": "유료예요?",
+    "romanization": "yuryoyeyo?"
+  },
+  "52": {
+    "example": "주의하세요.",
+    "romanization": "juuihaseyo."
+  },
+  "53": {
+    "example": "위험해요.",
+    "romanization": "wiheomhaeyo."
+  },
+  "54": {
+    "example": "여기는 출입금지예요.",
+    "romanization": "yeogineun churipgeumjieyo."
+  },
+  "55": {
+    "example": "비상구는 어디예요?",
+    "romanization": "bisangguneun eodiyeyo?"
+  },
+  "56": {
+    "example": "안내해 주세요.",
+    "romanization": "annaehae juseyo."
+  },
+  "57": {
+    "example": "문의하고 싶어요.",
+    "romanization": "munuihago sipeoyo."
+  },
+  "58": {
+    "example": "여기에서 대기해요?",
+    "romanization": "yeogieseo daegihaeyo?"
+  },
+  "59": {
+    "example": "지금 만석이에요?",
+    "romanization": "jigeum manseogieyo?"
+  }
+}

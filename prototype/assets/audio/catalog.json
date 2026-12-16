@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "0",
+    "kind": "word",
+    "text": "분식",
+    "file": "00.mp3"
+  },
+  {
+    "id": "0",
+    "kind": "example",
+    "text": "분식집에 가요.",
+    "file": "00-example.mp3"
+  },
+  {
+    "id": "1",
+    "kind": "word",
+    "text": "식당",
+    "file": "01.mp3"
+  },
+  {
+    "id": "1",
+    "kind": "example",
+    "text": "식당은 어디예요?",
+    "file": "01-example.mp3"
+  },
+  {
+    "id": "2",
+    "kind": "word",
+    "text": "커피",
+    "file": "02.mp3"
+  },
+  {
+    "id": "2",
+    "kind": "example",
+    "text": "커피 주세요.",
+    "file": "02-example.mp3"
+  },
+  {
+    "id": "3",
+    "kind": "word",
+    "text": "빵집",
+    "file": "03.mp3"
+  },
+  {
+    "id": "3",
+    "kind": "example",
+    "text": "빵집은 어디예요?",
+    "file": "03-example.mp3"
+  },
+  {
+    "id": "4",
+    "kind": "word",
+    "text": "음식",
+    "file": "04.mp3"
+  },
+  {
+    "id": "4",
+    "kind": "example",
+    "text": "음식이 맛있어요.",
+    "file": "04-example.mp3"
+  },
+  {
+    "id": "5",
+    "kind": "word",
+    "text": "포장",
+    "file": "05.mp3"
+  },
+  {
+    "id": "5",
+    "kind": "example",
+    "text": "포장해 주세요.",
+    "file": "05-example.mp3"
+  },
+  {
+    "id": "6",
+    "kind": "word",
+    "text": "배달",
+    "file": "06.mp3"
+  },
+  {
+    "id": "6",
+    "kind": "example",
+    "text": "배달돼요?",
+    "file": "06-example.mp3"
+  },
+  {
+    "id": "7",
+    "kind": "word",
+    "text": "메뉴",
+    "file": "07.mp3"
+  },
+  {
+    "id": "7",
+    "kind": "example",
+    "text": "메뉴 주세요.",
+    "file": "07-example.mp3"
+  },
+  {
+    "id": "8",
+    "kind": "word",
+    "text": "주문",
+    "file": "08.mp3"
+  },
+  {
+    "id": "8",
+    "kind": "example",
+    "text": "주문할게요.",
+    "file": "08-example.mp3"
+  },
+  {
+    "id": "9",
+    "kind": "word",
+    "text": "계산",
+    "file": "09.mp3"
+  },
+  {
+    "id": "9",
+    "kind": "example",
+    "text": "계산해 주세요.",
+    "file": "09-example.mp3"
+  },
+  {
+    "id": "10",
+    "kind": "word",
+    "text": "물",
+    "file": "10.mp3"
+  },
+  {
+    "id": "10",
+    "kind": "example",
+    "text": "물 주세요.",
+    "file": "10-example.mp3"
+  },
+  {
+    "id": "11",
+    "kind": "word",
+    "text": "고기",
+    "file": "11.mp3"
+  },
+  {
+    "id": "11",
+    "kind": "example",
+    "text": "고기 있어요?",
+    "file": "11-example.mp3"
+  },
+  {
+    "id": "12",
+    "kind": "word",
+    "text": "국수",
+    "file": "12.mp3"
+  },
+  {
+    "id": "12",
+    "kind": "example",
+    "text": "국수 주세요.",
+    "file": "12-example.mp3"
+  },
+  {
+    "id": "13",
+    "kind": "word",
+    "text": "김밥",
+    "file": "13.mp3"
+  },
+  {
+    "id": "13",
+    "kind": "example",
+    "text": "김밥 주세요.",
+    "file": "13-example.mp3"
+  },
+  {
+    "id": "14",
+    "kind": "word",
+    "text": "매운맛",
+    "file": "14.mp3"
+  },
+  {
+    "id": "14",
+    "kind": "example",
+    "text": "매운맛이에요?",
+    "file": "14-example.mp3"
+  },
+  {
+    "id": "15",
+    "kind": "word",
+    "text": "약국",
+    "file": "15.mp3"
+  },
+  {
+    "id": "15",
+    "kind": "example",
+    "text": "약국은 어디예요?",
+    "file": "15-example.mp3"
+  },
+  {
+    "id": "16",
+    "kind": "word",
+    "text": "편의점",
+    "file": "16.mp3"
+  },
+  {
+    "id": "16",
+    "kind": "example",
+    "text": "편의점에 가요.",
+    "file": "16-example.mp3"
+  },
+  {
+    "id": "17",
+    "kind": "word",
+    "text": "마트",
+    "file": "17.mp3"
+  },
+  {
+    "id": "17",
+    "kind": "example",
+    "text": "마트는 어디예요?",
+    "file": "17-example.mp3"
+  },
+  {
+    "id": "18",
+    "kind": "word",
+    "text": "서점",
+    "file": "18.mp3"
+  },
+  {
+    "id": "18",
+    "kind": "example",
+    "text": "서점은 어디예요?",
+    "file": "18-example.mp3"
+  },
+  {
+    "id": "19",
+    "kind": "word",
+    "text": "세탁소",
+    "file": "19.mp3"
+  },
+  {
+    "id": "19",
+    "kind": "example",
+    "text": "세탁소는 어디예요?",
+    "file": "19-example.mp3"
+  },
+  {
+    "id": "20",
+    "kind": "word",
+    "text": "미용실",
+    "file": "20.mp3"
+  },
+  {
+    "id": "20",
+    "kind": "example",
+    "text": "미용실은 어디예요?",
+    "file": "20-example.mp3"
+  },
+  {
+    "id": "21",
+    "kind": "word",
+    "text": "은행",
+    "file": "21.mp3"
+  },
+  {
+    "id": "21",
+    "kind": "example",
+    "text": "은행은 어디예요?",
+    "file": "21-example.mp3"
+  },
+  {
+    "id": "22",
+    "kind": "word",
+    "text": "시장",
+    "file": "22.mp3"
+  },
+  {
+    "id": "22",
+    "kind": "example",
+    "text": "시장에 가요.",
+    "file": "22-example.mp3"
+  },
+  {
+    "id": "23",
+    "kind": "word",
+    "text": "꽃집",
+    "file": "23.mp3"
+  },
+  {
+    "id": "23",
+    "kind": "example",
+    "text": "꽃집은 어디예요?",
+    "file": "23-example.mp3"
+  },
+  {
+    "id": "24",
+    "kind": "word",
+    "text": "안경",
+    "file": "24.mp3"
+  },
+  {
+    "id": "24",
+    "kind": "example",
+    "text": "안경 있어요?",
+    "file": "24-example.mp3"
+  },
+  {
+    "id": "25",
+    "kind": "word",
+    "text": "옷",
+    "file": "25.mp3"
+  },
+  {
+    "id": "25",
+    "kind": "example",
+    "text": "옷을 사요.",
+    "file": "25-example.mp3"
+  },
+  {
+    "id": "26",
+    "kind": "word",
+    "text": "신발",
+    "file": "26.mp3"
+  },
+  {
+    "id": "26",
+    "kind": "example",
+    "text": "신발을 사요.",
+    "file": "26-example.mp3"
+  },
+  {
+    "id": "27",
+    "kind": "word",
+    "text": "화장품",
+    "file": "27.mp3"
+  },
+  {
+    "id": "27",
+    "kind": "example",
+    "text": "화장품을 사요.",
+    "file": "27-example.mp3"
+  },
+  {
+    "id": "28",
+    "kind": "word",
+    "text": "문구",
+    "file": "28.mp3"
+  },
+  {
+    "id": "28",
+    "kind": "example",
+    "text": "문구점은 어디예요?",
+    "file": "28-example.mp3"
+  },
+  {
+    "id": "29",
+    "kind": "word",
+    "text": "할인",
+    "file": "29.mp3"
+  },
+  {
+    "id": "29",
+    "kind": "example",
+    "text": "할인돼요?",
+    "file": "29-example.mp3"
+  },
+  {
+    "id": "30",
+    "kind": "word",
+    "text": "출구",
+    "file": "30.mp3"
+  },
+  {
+    "id": "30",
+    "kind": "example",
+    "text": "출구는 어디예요?",
+    "file": "30-example.mp3"
+  },
+  {
+    "id": "31",
+    "kind": "word",
+    "text": "입구",
+    "file": "31.mp3"
+  },
+  {
+    "id": "31",
+    "kind": "example",
+    "text": "입구는 어디예요?",
+    "file": "31-example.mp3"
+  },
+  {
+    "id": "32",
+    "kind": "word",
+    "text": "주차장",
+    "file": "32.mp3"
+  },
+  {
+    "id": "32",
+    "kind": "example",
+    "text": "주차장은 어디예요?",
+    "file": "32-example.mp3"
+  },
+  {
+    "id": "33",
+    "kind": "word",
+    "text": "지하철",
+    "file": "33.mp3"
+  },
+  {
+    "id": "33",
+    "kind": "example",
+    "text": "지하철은 어디예요?",
+    "file": "33-example.mp3"
+  },
+  {
+    "id": "34",
+    "kind": "word",
+    "text": "버스",
+    "file": "34.mp3"
+  },
+  {
+    "id": "34",
+    "kind": "example",
+    "text": "버스를 타요.",
+    "file": "34-example.mp3"
+  },
+  {
+    "id": "35",
+    "kind": "word",
+    "text": "택시",
+    "file": "35.mp3"
+  },
+  {
+    "id": "35",
+    "kind": "example",
+    "text": "택시를 타요.",
+    "file": "35-example.mp3"
+  },
+  {
+    "id": "36",
+    "kind": "word",
+    "text": "역",
+    "file": "36.mp3"
+  },
+  {
+    "id": "36",
+    "kind": "example",
+    "text": "역은 어디예요?",
+    "file": "36-example.mp3"
+  },
+  {
+    "id": "37",
+    "kind": "word",
+    "text": "공항",
+    "file": "37.mp3"
+  },
+  {
+    "id": "37",
+    "kind": "example",
+    "text": "공항에 가요.",
+    "file": "37-example.mp3"
+  },
+  {
+    "id": "38",
+    "kind": "word",
+    "text": "표",
+    "file": "38.mp3"
+  },
+  {
+    "id": "38",
+    "kind": "example",
+    "text": "표 주세요.",
+    "file": "38-example.mp3"
+  },
+  {
+    "id": "39",
+    "kind": "word",
+    "text": "환승",
+    "file": "39.mp3"
+  },
+  {
+    "id": "39",
+    "kind": "example",
+    "text": "환승은 어디에서 해요?",
+    "file": "39-example.mp3"
+  },
+  {
+    "id": "40",
+    "kind": "word",
+    "text": "엘리베이터",
+    "file": "40.mp3"
+  },
+  {
+    "id": "40",
+    "kind": "example",
+    "text": "엘리베이터는 어디예요?",
+    "file": "40-example.mp3"
+  },
+  {
+    "id": "41",
+    "kind": "word",
+    "text": "계단",
+    "file": "41.mp3"
+  },
+  {
+    "id": "41",
+    "kind": "example",
+    "text": "계단은 어디예요?",
+    "file": "41-example.mp3"
+  },
+  {
+    "id": "42",
+    "kind": "word",
+    "text": "승강장",
+    "file": "42.mp3"
+  },
+  {
+    "id": "42",
+    "kind": "example",
+    "text": "승강장은 어디예요?",
+    "file": "42-example.mp3"
+  },
+  {
+    "id": "43",
+    "kind": "word",
+    "text": "정류장",
+    "file": "43.mp3"
+  },
+  {
+    "id": "43",
+    "kind": "example",
+    "text": "정류장은 어디예요?",
+    "file": "43-example.mp3"
+  },
+  {
+    "id": "44",
+    "kind": "word",
+    "text": "화장실",
+    "file": "44.mp3"
+  },
+  {
+    "id": "44",
+    "kind": "example",
+    "text": "화장실은 어디예요?",
+    "file": "44-example.mp3"
+  },
+  {
+    "id": "45",
+    "kind": "word",
+    "text": "금연",
+    "file": "45.mp3"
+  },
+  {
+    "id": "45",
+    "kind": "example",
+    "text": "여기는 금연이에요.",
+    "file": "45-example.mp3"
+  },
+  {
+    "id": "46",
+    "kind": "word",
+    "text": "영업중",
+    "file": "46.mp3"
+  },
+  {
+    "id": "46",
+    "kind": "example",
+    "text": "지금 영업중이에요?",
+    "file": "46-example.mp3"
+  },
+  {
+    "id": "47",
+    "kind": "word",
+    "text": "휴무",
+    "file": "47.mp3"
+  },
+  {
+    "id": "47",
+    "kind": "example",
+    "text": "오늘은 휴무예요.",
+    "file": "47-example.mp3"
+  },
+  {
+    "id": "48",
+    "kind": "word",
+    "text": "환영",
+    "file": "48.mp3"
+  },
+  {
+    "id": "48",
+    "kind": "example",
+    "text": "환영합니다.",
+    "file": "48-example.mp3"
+  },
+  {
+    "id": "49",
+    "kind": "word",
+    "text": "예약",
+    "file": "49.mp3"
+  },
+  {
+    "id": "49",
+    "kind": "example",
+    "text": "예약했어요.",
+    "file": "49-example.mp3"
+  },
+  {
+    "id": "50",
+    "kind": "word",
+    "text": "무료",
+    "file": "50.mp3"
+  },
+  {
+    "id": "50",
+    "kind": "example",
+    "text": "무료예요?",
+    "file": "50-example.mp3"
+  },
+  {
+    "id": "51",
+    "kind": "word",
+    "text": "유료",
+    "file": "51.mp3"
+  },
+  {
+    "id": "51",
+    "kind": "example",
+    "text": "유료예요?",
+    "file": "51-example.mp3"
+  },
+  {
+    "id": "52",
+    "kind": "word",
+    "text": "주의",
+    "file": "52.mp3"
+  },
+  {
+    "id": "52",
+    "kind": "example",
+    "text": "주의하세요.",
+    "file": "52-example.mp3"
+  },
+  {
+    "id": "53",
+    "kind": "word",
+    "text": "위험",
+    "file": "53.mp3"
+  },
+  {
+    "id": "53",
+    "kind": "example",
+    "text": "위험해요.",
+    "file": "53-example.mp3"
+  },
+  {
+    "id": "54",
+    "kind": "word",
+    "text": "출입금지",
+    "file": "54.mp3"
+  },
+  {
+    "id": "54",
+    "kind": "example",
+    "text": "여기는 출입금지예요.",
+    "file": "54-example.mp3"
+  },
+  {
+    "id": "55",
+    "kind": "word",
+    "text": "비상구",
+    "file": "55.mp3"
+  },
+  {
+    "id": "55",
+    "kind": "example",
+    "text": "비상구는 어디예요?",
+    "file": "55-example.mp3"
+  },
+  {
+    "id": "56",
+    "kind": "word",
+    "text": "안내",
+    "file": "56.mp3"
+  },
+  {
+    "id": "56",
+    "kind": "example",
+    "text": "안내해 주세요.",
+    "file": "56-example.mp3"
+  },
+  {
+    "id": "57",
+    "kind": "word",
+    "text": "문의",
+    "file": "57.mp3"
+  },
+  {
+    "id": "57",
+    "kind": "example",
+    "text": "문의하고 싶어요.",
+    "file": "57-example.mp3"
+  },
+  {
+    "id": "58",
+    "kind": "word",
+    "text": "대기",
+    "file": "58.mp3"
+  },
+  {
+    "id": "58",
+    "kind": "example",
+    "text": "여기에서 대기해요?",
+    "file": "58-example.mp3"
+  },
+  {
+    "id": "59",
+    "kind": "word",
+    "text": "만석",
+    "file": "59.mp3"
+  },
+  {
+    "id": "59",
+    "kind": "example",
+    "text": "지금 만석이에요?",
+    "file": "59-example.mp3"
+  },
+  {
+    "id": "60",
+    "kind": "word",
+    "text": "병원",
+    "file": "60.mp3"
+  },
+  {
+    "id": "60",
+    "kind": "example",
+    "text": "병원은 어디예요?",
+    "file": "60-example.mp3"
+  },
+  {
+    "id": "61",
+    "kind": "word",
+    "text": "응급실",
+    "file": "61.mp3"
+  },
+  {
+    "id": "61",
+    "kind": "example",
+    "text": "응급실은 어디예요?",
+    "file": "61-example.mp3"
+  },
+  {
+    "id": "62",
+    "kind": "word",
+    "text": "경찰서",
+    "file": "62.mp3"
+  },
+  {
+    "id": "62",
+    "kind": "example",
+    "text": "경찰서를 찾고 있어요.",
+    "file": "62-example.mp3"
+  },
+  {
+    "id": "63",
+    "kind": "word",
+    "text": "영업시간",
+    "file": "63.mp3"
+  },
+  {
+    "id": "63",
+    "kind": "example",
+    "text": "영업시간이 어떻게 돼요?",
+    "file": "63-example.mp3"
+  },
+  {
+    "id": "64",
+    "kind": "word",
+    "text": "준비 중",
+    "file": "64.mp3"
+  },
+  {
+    "id": "64",
+    "kind": "example",
+    "text": "지금은 준비 중이에요.",
+    "file": "64-example.mp3"
+  },
+  {
+    "id": "65",
+    "kind": "word",
+    "text": "주문 마감",
+    "file": "65.mp3"
+  },
+  {
+    "id": "65",
+    "kind": "example",
+    "text": "주문 마감은 몇 시예요?",
+    "file": "65-example.mp3"
+  },
+  {
+    "id": "66",
+    "kind": "word",
+    "text": "품절",
+    "file": "66.mp3"
+  },
+  {
+    "id": "66",
+    "kind": "example",
+    "text": "이 메뉴는 품절이에요?",
+    "file": "66-example.mp3"
+  },
+  {
+    "id": "67",
+    "kind": "word",
+    "text": "셀프",
+    "file": "67.mp3"
+  },
+  {
+    "id": "67",
+    "kind": "example",
+    "text": "물은 셀프예요?",
+    "file": "67-example.mp3"
+  },
+  {
+    "id": "68",
+    "kind": "word",
+    "text": "반납",
+    "file": "68.mp3"
+  },
+  {
+    "id": "68",
+    "kind": "example",
+    "text": "여기에 반납하면 돼요?",
+    "file": "68-example.mp3"
+  },
+  {
+    "id": "69",
+    "kind": "word",
+    "text": "결제",
+    "file": "69.mp3"
+  },
+  {
+    "id": "69",
+    "kind": "example",
+    "text": "여기에서 결제해요?",
+    "file": "69-example.mp3"
+  },
+  {
+    "id": "70",
+    "kind": "word",
+    "text": "카드",
+    "file": "70.mp3"
+  },
+  {
+    "id": "70",
+    "kind": "example",
+    "text": "카드로 결제할게요.",
+    "file": "70-example.mp3"
+  },
+  {
+    "id": "71",
+    "kind": "word",
+    "text": "현금",
+    "file": "71.mp3"
+  },
+  {
+    "id": "71",
+    "kind": "example",
+    "text": "현금으로 낼게요.",
+    "file": "71-example.mp3"
+  },
+  {
+    "id": "72",
+    "kind": "word",
+    "text": "영수증",
+    "file": "72.mp3"
+  },
+  {
+    "id": "72",
+    "kind": "example",
+    "text": "영수증 주세요.",
+    "file": "72-example.mp3"
+  },
+  {
+    "id": "73",
+    "kind": "word",
+    "text": "교통카드",
+    "file": "73.mp3"
+  },
+  {
+    "id": "73",
+    "kind": "example",
+    "text": "교통카드 있어요?",
+    "file": "73-example.mp3"
+  },
+  {
+    "id": "74",
+    "kind": "word",
+    "text": "충전",
+    "file": "74.mp3"
+  },
+  {
+    "id": "74",
+    "kind": "example",
+    "text": "교통카드 충전해 주세요.",
+    "file": "74-example.mp3"
+  },
+  {
+    "id": "75",
+    "kind": "word",
+    "text": "잔액",
+    "file": "75.mp3"
+  },
+  {
+    "id": "75",
+    "kind": "example",
+    "text": "잔액을 확인하고 싶어요.",
+    "file": "75-example.mp3"
+  },
+  {
+    "id": "76",
+    "kind": "word",
+    "text": "타는 곳",
+    "file": "76.mp3"
+  },
+  {
+    "id": "76",
+    "kind": "example",
+    "text": "버스 타는 곳은 어디예요?",
+    "file": "76-example.mp3"
+  },
+  {
+    "id": "77",
+    "kind": "word",
+    "text": "내리는 곳",
+    "file": "77.mp3"
+  },
+  {
+    "id": "77",
+    "kind": "example",
+    "text": "여기가 내리는 곳이에요?",
+    "file": "77-example.mp3"
+  },
+  {
+    "id": "78",
+    "kind": "word",
+    "text": "소화기",
+    "file": "78.mp3"
+  },
+  {
+    "id": "78",
+    "kind": "example",
+    "text": "소화기는 어디에 있어요?",
+    "file": "78-example.mp3"
+  },
+  {
+    "id": "79",
+    "kind": "word",
+    "text": "대피",
+    "file": "79.mp3"
+  },
+  {
+    "id": "79",
+    "kind": "example",
+    "text": "대피 안내를 확인해요.",
+    "file": "79-example.mp3"
+  },
+  {
+    "id": "80",
+    "kind": "word",
+    "text": "미끄럼 주의",
+    "file": "80.mp3"
+  },
+  {
+    "id": "80",
+    "kind": "example",
+    "text": "미끄럼 주의 표지가 있어요.",
+    "file": "80-example.mp3"
+  },
+  {
+    "id": "81",
+    "kind": "word",
+    "text": "매진",
+    "file": "81.mp3"
+  },
+  {
+    "id": "81",
+    "kind": "example",
+    "text": "오늘 표는 매진이에요?",
+    "file": "81-example.mp3"
+  },
+  {
+    "id": "82",
+    "kind": "word",
+    "text": "쓰레기통",
+    "file": "82.mp3"
+  },
+  {
+    "id": "82",
+    "kind": "example",
+    "text": "쓰레기통은 어디예요?",
+    "file": "82-example.mp3"
+  },
+  {
+    "id": "83",
+    "kind": "word",
+    "text": "환불",
+    "file": "83.mp3"
+  },
+  {
+    "id": "83",
+    "kind": "example",
+    "text": "환불할 수 있어요?",
+    "file": "83-example.mp3"
+  },
+  {
+    "id": "84",
+    "kind": "word",
+    "text": "환전",
+    "file": "84.mp3"
+  },
+  {
+    "id": "84",
+    "kind": "example",
+    "text": "환전은 어디에서 해요?",
+    "file": "84-example.mp3"
+  },
+  {
+    "id": "85",
+    "kind": "word",
+    "text": "매표소",
+    "file": "85.mp3"
+  },
+  {
+    "id": "85",
+    "kind": "example",
+    "text": "매표소는 어디예요?",
+    "file": "85-example.mp3"
+  },
+  {
+    "id": "86",
+    "kind": "word",
+    "text": "방향",
+    "file": "86.mp3"
+  },
+  {
+    "id": "86",
+    "kind": "example",
+    "text": "이 방향이 맞아요?",
+    "file": "86-example.mp3"
+  },
+  {
+    "id": "87",
+    "kind": "word",
+    "text": "호텔",
+    "file": "87.mp3"
+  },
+  {
+    "id": "87",
+    "kind": "example",
+    "text": "호텔로 가 주세요.",
+    "file": "87-example.mp3"
+  },
+  {
+    "id": "88",
+    "kind": "word",
+    "text": "프런트",
+    "file": "88.mp3"
+  },
+  {
+    "id": "88",
+    "kind": "example",
+    "text": "프런트는 어디예요?",
+    "file": "88-example.mp3"
+  },
+  {
+    "id": "89",
+    "kind": "word",
+    "text": "짐 보관",
+    "file": "89.mp3"
+  },
+  {
+    "id": "89",
+    "kind": "example",
+    "text": "짐 보관할 수 있어요?",
+    "file": "89-example.mp3"
+  },
+  {
+    "id": "90",
+    "kind": "word",
+    "text": "돼지고기",
+    "file": "90.mp3"
+  },
+  {
+    "id": "90",
+    "kind": "example",
+    "text": "돼지고기가 들어 있어요?",
+    "file": "90-example.mp3"
+  },
+  {
+    "id": "91",
+    "kind": "word",
+    "text": "소고기",
+    "file": "91.mp3"
+  },
+  {
+    "id": "91",
+    "kind": "example",
+    "text": "소고기가 들어 있어요?",
+    "file": "91-example.mp3"
+  },
+  {
+    "id": "92",
+    "kind": "word",
+    "text": "닭고기",
+    "file": "92.mp3"
+  },
+  {
+    "id": "92",
+    "kind": "example",
+    "text": "닭고기 요리 있어요?",
+    "file": "92-example.mp3"
+  },
+  {
+    "id": "93",
+    "kind": "word",
+    "text": "해산물",
+    "file": "93.mp3"
+  },
+  {
+    "id": "93",
+    "kind": "example",
+    "text": "해산물이 들어 있어요?",
+    "file": "93-example.mp3"
+  },
+  {
+    "id": "94",
+    "kind": "word",
+    "text": "새우",
+    "file": "94.mp3"
+  },
+  {
+    "id": "94",
+    "kind": "example",
+    "text": "새우를 빼 주세요.",
+    "file": "94-example.mp3"
+  },
+  {
+    "id": "95",
+    "kind": "word",
+    "text": "우유",
+    "file": "95.mp3"
+  },
+  {
+    "id": "95",
+    "kind": "example",
+    "text": "우유가 들어 있어요?",
+    "file": "95-example.mp3"
+  },
+  {
+    "id": "96",
+    "kind": "word",
+    "text": "계란",
+    "file": "96.mp3"
+  },
+  {
+    "id": "96",
+    "kind": "example",
+    "text": "계란을 빼 주세요.",
+    "file": "96-example.mp3"
+  },
+  {
+    "id": "97",
+    "kind": "word",
+    "text": "땅콩",
+    "file": "97.mp3"
+  },
+  {
+    "id": "97",
+    "kind": "example",
+    "text": "땅콩이 들어 있어요?",
+    "file": "97-example.mp3"
+  },
+  {
+    "id": "98",
+    "kind": "word",
+    "text": "밀",
+    "file": "98.mp3"
+  },
+  {
+    "id": "98",
+    "kind": "example",
+    "text": "밀가루가 들어 있어요?",
+    "file": "98-example.mp3"
+  },
+  {
+    "id": "99",
+    "kind": "word",
+    "text": "채식",
+    "file": "99.mp3"
+  },
+  {
+    "id": "99",
+    "kind": "example",
+    "text": "채식 메뉴 있어요?",
+    "file": "99-example.mp3"
+  },
+  {
+    "id": "100",
+    "kind": "word",
+    "text": "비건",
+    "file": "100.mp3"
+  },
+  {
+    "id": "100",
+    "kind": "example",
+    "text": "비건 메뉴 있어요?",
+    "file": "100-example.mp3"
+  },
+  {
+    "id": "101",
+    "kind": "word",
+    "text": "알레르기",
+    "file": "101.mp3"
+  },
+  {
+    "id": "101",
+    "kind": "example",
+    "text": "땅콩 알레르기가 있어요.",
+    "file": "101-example.mp3"
+  },
+  {
+    "id": "102",
+    "kind": "word",
+    "text": "출발",
+    "file": "102.mp3"
+  },
+  {
+    "id": "102",
+    "kind": "example",
+    "text": "몇 시에 출발해요?",
+    "file": "102-example.mp3"
+  },
+  {
+    "id": "103",
+    "kind": "word",
+    "text": "도착",
+    "file": "103.mp3"
+  },
+  {
+    "id": "103",
+    "kind": "example",
+    "text": "몇 시에 도착해요?",
+    "file": "103-example.mp3"
+  },
+  {
+    "id": "104",
+    "kind": "word",
+    "text": "열차",
+    "file": "104.mp3"
+  },
+  {
+    "id": "104",
+    "kind": "example",
+    "text": "이 열차가 맞아요?",
+    "file": "104-example.mp3"
+  },
+  {
+    "id": "105",
+    "kind": "word",
+    "text": "승차권",
+    "file": "105.mp3"
+  },
+  {
+    "id": "105",
+    "kind": "example",
+    "text": "승차권 한 장 주세요.",
+    "file": "105-example.mp3"
+  },
+  {
+    "id": "106",
+    "kind": "word",
+    "text": "개찰구",
+    "file": "106.mp3"
+  },
+  {
+    "id": "106",
+    "kind": "example",
+    "text": "개찰구는 어디예요?",
+    "file": "106-example.mp3"
+  },
+  {
+    "id": "107",
+    "kind": "word",
+    "text": "출국",
+    "file": "107.mp3"
+  },
+  {
+    "id": "107",
+    "kind": "example",
+    "text": "출국장은 어디예요?",
+    "file": "107-example.mp3"
+  },
+  {
+    "id": "108",
+    "kind": "word",
+    "text": "입국",
+    "file": "108.mp3"
+  },
+  {
+    "id": "108",
+    "kind": "example",
+    "text": "입국 심사는 어디에서 해요?",
+    "file": "108-example.mp3"
+  },
+  {
+    "id": "109",
+    "kind": "word",
+    "text": "수하물",
+    "file": "109.mp3"
+  },
+  {
+    "id": "109",
+    "kind": "example",
+    "text": "수하물은 어디에서 찾아요?",
+    "file": "109-example.mp3"
+  },
+  {
+    "id": "110",
+    "kind": "word",
+    "text": "탑승구",
+    "file": "110.mp3"
+  },
+  {
+    "id": "110",
+    "kind": "example",
+    "text": "탑승구는 몇 번이에요?",
+    "file": "110-example.mp3"
+  },
+  {
+    "id": "111",
+    "kind": "word",
+    "text": "보관함",
+    "file": "111.mp3"
+  },
+  {
+    "id": "111",
+    "kind": "example",
+    "text": "보관함은 어디예요?",
+    "file": "111-example.mp3"
+  },
+  {
+    "id": "112",
+    "kind": "word",
+    "text": "면세",
+    "file": "112.mp3"
+  },
+  {
+    "id": "112",
+    "kind": "example",
+    "text": "면세점은 어디예요?",
+    "file": "112-example.mp3"
+  },
+  {
+    "id": "113",
+    "kind": "word",
+    "text": "세금 환급",
+    "file": "113.mp3"
+  },
+  {
+    "id": "113",
+    "kind": "example",
+    "text": "세금 환급 가능해요?",
+    "file": "113-example.mp3"
+  },
+  {
+    "id": "114",
+    "kind": "word",
+    "text": "교환",
+    "file": "114.mp3"
+  },
+  {
+    "id": "114",
+    "kind": "example",
+    "text": "다른 크기로 교환할 수 있어요?",
+    "file": "114-example.mp3"
+  },
+  {
+    "id": "115",
+    "kind": "word",
+    "text": "가격",
+    "file": "115.mp3"
+  },
+  {
+    "id": "115",
+    "kind": "example",
+    "text": "가격이 얼마예요?",
+    "file": "115-example.mp3"
+  },
+  {
+    "id": "116",
+    "kind": "word",
+    "text": "계산대",
+    "file": "116.mp3"
+  },
+  {
+    "id": "116",
+    "kind": "example",
+    "text": "계산대는 어디예요?",
+    "file": "116-example.mp3"
+  },
+  {
+    "id": "117",
+    "kind": "word",
+    "text": "여권",
+    "file": "117.mp3"
+  },
+  {
+    "id": "117",
+    "kind": "example",
+    "text": "여권이 필요해요?",
+    "file": "117-example.mp3"
+  },
+  {
+    "id": "118",
+    "kind": "word",
+    "text": "접수",
+    "file": "118.mp3"
+  },
+  {
+    "id": "118",
+    "kind": "example",
+    "text": "여기에서 접수해요?",
+    "file": "118-example.mp3"
+  },
+  {
+    "id": "119",
+    "kind": "word",
+    "text": "번호표",
+    "file": "119.mp3"
+  },
+  {
+    "id": "119",
+    "kind": "example",
+    "text": "번호표를 뽑아야 해요?",
+    "file": "119-example.mp3"
+  },
+  {
+    "id": "120",
+    "kind": "word",
+    "text": "객실",
+    "file": "120.mp3"
+  },
+  {
+    "id": "120",
+    "kind": "example",
+    "text": "객실은 몇 층이에요?",
+    "file": "120-example.mp3"
+  },
+  {
+    "id": "121",
+    "kind": "word",
+    "text": "체크인",
+    "file": "121.mp3"
+  },
+  {
+    "id": "121",
+    "kind": "example",
+    "text": "체크인하고 싶어요.",
+    "file": "121-example.mp3"
+  },
+  {
+    "id": "122",
+    "kind": "word",
+    "text": "체크아웃",
+    "file": "122.mp3"
+  },
+  {
+    "id": "122",
+    "kind": "example",
+    "text": "체크아웃은 몇 시예요?",
+    "file": "122-example.mp3"
+  },
+  {
+    "id": "123",
+    "kind": "word",
+    "text": "조식",
+    "file": "123.mp3"
+  },
+  {
+    "id": "123",
+    "kind": "example",
+    "text": "조식이 포함돼요?",
+    "file": "123-example.mp3"
+  },
+  {
+    "id": "124",
+    "kind": "word",
+    "text": "관광안내소",
+    "file": "124.mp3"
+  },
+  {
+    "id": "124",
+    "kind": "example",
+    "text": "관광안내소는 어디예요?",
+    "file": "124-example.mp3"
+  },
+  {
+    "id": "125",
+    "kind": "word",
+    "text": "분실물",
+    "file": "125.mp3"
+  },
+  {
+    "id": "125",
+    "kind": "example",
+    "text": "분실물은 어디에서 찾아요?",
+    "file": "125-example.mp3"
+  },
+  {
+    "id": "126",
+    "kind": "word",
+    "text": "남자",
+    "file": "126.mp3"
+  },
+  {
+    "id": "126",
+    "kind": "example",
+    "text": "남자 화장실은 어디예요?",
+    "file": "126-example.mp3"
+  },
+  {
+    "id": "127",
+    "kind": "word",
+    "text": "여자",
+    "file": "127.mp3"
+  },
+  {
+    "id": "127",
+    "kind": "example",
+    "text": "여자 화장실은 어디예요?",
+    "file": "127-example.mp3"
+  },
+  {
+    "id": "128",
+    "kind": "word",
+    "text": "장애인",
+    "file": "128.mp3"
+  },
+  {
+    "id": "128",
+    "kind": "example",
+    "text": "장애인 화장실은 어디예요?",
+    "file": "128-example.mp3"
+  },
+  {
+    "id": "129",
+    "kind": "word",
+    "text": "휠체어",
+    "file": "129.mp3"
+  },
+  {
+    "id": "129",
+    "kind": "example",
+    "text": "휠체어를 빌릴 수 있어요?",
+    "file": "129-example.mp3"
+  },
+  {
+    "id": "130",
+    "kind": "word",
+    "text": "수유실",
+    "file": "130.mp3"
+  },
+  {
+    "id": "130",
+    "kind": "example",
+    "text": "수유실은 어디예요?",
+    "file": "130-example.mp3"
+  },
+  {
+    "id": "131",
+    "kind": "word",
+    "text": "유모차",
+    "file": "131.mp3"
+  },
+  {
+    "id": "131",
+    "kind": "example",
+    "text": "유모차를 빌릴 수 있어요?",
+    "file": "131-example.mp3"
+  },
+  {
+    "id": "132",
+    "kind": "word",
+    "text": "재활용",
+    "file": "132.mp3"
+  },
+  {
+    "id": "132",
+    "kind": "example",
+    "text": "재활용 쓰레기는 어디에 버려요?",
+    "file": "132-example.mp3"
+  },
+  {
+    "id": "133",
+    "kind": "word",
+    "text": "분리수거",
+    "file": "133.mp3"
+  },
+  {
+    "id": "133",
+    "kind": "example",
+    "text": "여기에서 분리수거해요?",
+    "file": "133-example.mp3"
+  }
+]

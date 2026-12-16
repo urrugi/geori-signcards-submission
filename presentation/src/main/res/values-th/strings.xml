@@ -1,0 +1,71 @@
+<resources><string name="content_error">โหลดเนื้อหาบทเรียนไม่สำเร็จ</string><string name="photo_error">โหลดรูปภาพไม่สำเร็จ</string><string name="retry_label">ลองอีกครั้ง</string><string name="save_error">บันทึกการเปลี่ยนแปลงไม่สำเร็จ</string><string name="zoom_in">ขยาย</string>
+<string name="zoom_out">ย่อ</string>
+<string name="zoom_reset">รีเซ็ตขนาด</string>
+<string name="synthetic_photos">ภาพป้ายเป็นภาพสังเคราะห์ที่จัดทำเพื่อการเรียนรู้</string>
+<string name="audio_usage">เสียงใช้สำหรับต้นแบบที่ไม่ใช่เชิงพาณิชย์ การเผยแพร่เชิงพาณิชย์ต้องมีสิทธิ์ใช้งานที่เหมาะสม</string>
+<string name="local_privacy">วันที่เรียนล่าสุด ผลประเมินตนเอง และป้ายรางวัลจะเก็บไว้ในเครื่องนี้เท่านั้น</string>
+<string name="unlimited_stamina">พลังงานไม่จำกัด</string>
+<string name="stamina_finished_title">วันนี้ทำได้ดีมาก!</string>
+<string name="stamina_finished_body">คุณใช้พลังงานฟรีของวันนี้หมดแล้ว พลังงานทั้ง 3 หน่วยจะเติมใหม่ตอนเที่ยงคืน</string>
+<string name="stamina_view_unlimited">ดูพลังงานไม่จำกัด</string>
+<string name="stamina_travel_pitch">ใกล้ถึงวันเดินทางแล้วใช่ไหม? พลังงานไม่จำกัดช่วยให้คุณเรียนบทที่ต้องใช้รวดเดียวก่อนออกเดินทางได้</string>
+<string name="stamina_purchase_description">ซื้อครั้งเดียวเพื่อเรียนได้โดยไม่ใช้พลังงานรายวัน</string>
+<string name="stamina_owned">เปิดใช้พลังงานไม่จำกัดแล้ว</string>
+<string name="stamina_buy">ซื้อครั้งเดียว · %1$s</string>
+<string name="stamina_restore">กู้คืนการซื้อ</string>
+<string name="stamina_checking">กำลังตรวจสอบกับ Google Play…</string>
+<string name="stamina_restored">กู้คืนการซื้อแล้ว</string>
+<string name="stamina_not_owned">ไม่พบการซื้อพลังงานไม่จำกัดในบัญชี Google Play นี้</string>
+<string name="stamina_pending">Google Play กำลังดำเนินการชำระเงิน</string>
+<string name="stamina_play_unavailable">ไม่สามารถเชื่อมต่อ Google Play ได้ โปรดลองใหม่ภายหลัง</string>
+<plurals name="word_count"><item quantity="one">%d คำ</item><item quantity="other">%d คำ</item></plurals>
+<plurals name="study_progress"><item quantity="one">เรียนแล้ว %1$d / %2$d คำ</item><item quantity="other">เรียนแล้ว %1$d / %2$d คำ</item></plurals>
+<string name="auth_not_configured">วิธีเข้าสู่ระบบนี้ยังไม่พร้อม กรุณาใช้อีเมลก่อน</string>
+<string name="auth_network">เชื่อมต่อไม่ได้ กรุณาตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+<string name="auth_rate">กรุณารอหนึ่งนาทีก่อนลองอีกครั้ง</string>
+<string name="auth_expired">ลิงก์เข้าสู่ระบบหมดอายุแล้ว กรุณาขอลิงก์ใหม่</string>
+<string name="auth_failed">เข้าสู่ระบบไม่สำเร็จ กรุณาลองอีกครั้ง</string>
+<string name="auth_send_link">ส่งลิงก์เข้าสู่ระบบ</string>
+<string name="auth_link_sent">เปิดลิงก์ในอีเมลบนอุปกรณ์ Android เครื่องนี้เพื่อกลับเข้าแอป</string>
+<string name="auth_verified">ยืนยันตัวตนแล้ว กรุณาเลือกว่าจะจัดการความคืบหน้าบนอุปกรณ์อย่างไรก่อนเปลี่ยนบัญชี</string>
+<string name="sync_conflict">ใช้บันทึกที่ใหม่กว่าจากอุปกรณ์อื่นแล้ว คำตอบล่าสุดในเครื่องนี้ยังคงบันทึกไว้</string>
+<string name="sync_reset">มีการรีเซ็ตความคืบหน้าจากอุปกรณ์อื่น เครื่องนี้อัปเดตตามแล้ว</string>
+<string name="sync_clock">ซิงค์คำตอบนี้ไม่ได้เพราะเวลาตอบอยู่ในอนาคต กรุณาตรวจสอบนาฬิกาของเครื่องแล้วเรียนคำนี้อีกครั้ง</string>
+<string name="account_pending">กำลังยืนยันผลคำขอ ระบบจะเก็บบันทึกการเรียนในเครื่องไว้จนกว่าจะเสร็จสิ้น</string>
+<string name="account_reset_body">รีเซ็ตบันทึกการเรียนของบัญชีนี้ในทุกอุปกรณ์หรือไม่? การตั้งค่าภาษาและเสียงจะยังอยู่ ความคืบหน้าตราจะถูกล้างด้วย</string>
+<string name="account_delete_body">ลบบัญชี GEORI และบันทึกการเรียนหรือไม่? เมื่อลบแล้วจะกู้คืนไม่ได้ บันทึกก่อนเข้าสู่ระบบจะยังอยู่ในเครื่องนี้</string>
+<string name="account_logout_body">ออกจากระบบบนเครื่องนี้หรือไม่? คำตอบที่ยังไม่ส่งจะเก็บไว้และซิงค์เมื่อเข้าสู่บัญชีเดิมอีกครั้ง</string>
+<string name="auth_same_account">กรุณาใช้บัญชีเดิมเพื่อเชื่อมต่ออีกครั้ง หากต้องการเปลี่ยนบัญชี ให้ออกจากระบบก่อน</string>
+<string name="sync_failed">อัปเดตบัญชียังไม่เสร็จ บันทึกในเครื่องนี้ยังคงอยู่</string>
+    <string name="account_sync_now">ซิงค์ตอนนี้</string>
+    <string name="account_synced">ซิงค์ความคืบหน้าแล้ว</string>
+    <string name="auth_invalid_code">ลิงก์เข้าสู่ระบบนี้ไม่ถูกต้อง โปรดขอลิงก์ใหม่</string>
+    <string name="auth_guest_progress">ในอุปกรณ์นี้</string>
+    <string name="auth_account_progress">ในบัญชีของคุณ</string>
+<string name="auth_no_credentials">อุปกรณ์นี้ไม่มีข้อมูลเข้าสู่ระบบ Google ที่ใช้ได้ โปรดเพิ่มหรือตรวจสอบบัญชี Google ในการตั้งค่าอุปกรณ์แล้วลองอีกครั้ง หรือเข้าสู่ระบบด้วยอีเมล</string>
+<plurals name="available_word_count"><item quantity="one">%d คำที่เรียนได้</item><item quantity="other">%d คำที่เรียนได้</item></plurals>
+<string name="book_filter">ตัวกรอง</string>
+<string name="details_expanded">ขยายแล้ว</string>
+<string name="details_collapsed">ย่ออยู่</string>
+<string name="reset_filters">ล้างตัวกรอง</string>
+
+<string name="mistake_notebook">สมุดทบทวน</string>
+<string name="mistakes_heading">คำที่ต้องทบทวน: %1$d</string>
+<string name="mistakes_hint">ฝึกวันละนิด จำได้มากขึ้น</string>
+<string name="mistakes_empty">ยังไม่มีคำที่ต้องทบทวน</string>
+<string name="mistakes_empty_hint">คำที่เลือกเรียนซ้ำจะรวมอยู่ที่นี่</string>
+<string name="explore_topics">เลือกตามสถานการณ์</string>
+<string name="all_lessons">บทเรียนทั้งหมด</string>
+<string name="topic_food_short">อาหาร</string>
+<string name="topic_transport_short">การเดินทาง</string>
+<string name="topic_shopping_short">ช้อปปิ้ง</string>
+<string name="topic_stay_short">ที่พัก</string>
+<string name="topic_tourism_short">ท่องเที่ยว</string>
+<string name="topic_safety_short">ความปลอดภัย</string>
+<string name="learning_settings">การเรียน</string>
+<string name="help_about">ช่วยเหลือและเกี่ยวกับแอป</string>
+<string name="your_journey">เส้นทางเรียนภาษาเกาหลี</string>
+<string name="view_words">ดูคำศัพท์</string>
+<string name="daily_stamina">พลังงานวันนี้</string>
+<string name="search_label">ค้นหา</string>
+</resources>

@@ -1,0 +1,50 @@
+{
+  "en": {
+    "stamina": "Stamina",
+    "staminaDaily": "3 each day. A new session uses 1; resuming is free. Refills at midnight.",
+    "staminaEmpty": "No stamina left today. Your 3 bolts refill at midnight. You can still resume a session or browse your wordbook.",
+    "staminaLeave": "The stamina used to start this session will not be refunded. Resuming it costs no extra stamina."
+  },
+  "ja": {
+    "stamina": "スタミナ",
+    "staminaDaily": "毎日3つ。新しく学習を始めると1つ使います。続きからなら消費しません。午前0時に回復します。",
+    "staminaEmpty": "今日のスタミナは使い切りました。午前0時に3つ回復します。途中の学習を再開したり、単語帳を見たりできます。",
+    "staminaLeave": "学習開始時に使ったスタミナは戻りません。続きから再開するときは追加で消費しません。"
+  },
+  "zh-Hans": {
+    "stamina": "体力",
+    "staminaDaily": "每天3点。开启新一轮学习消耗1点，继续未完成的学习不扣体力。午夜恢复。",
+    "staminaEmpty": "今天的体力已用完，午夜恢复3点。仍可继续未完成的学习或查看单词本。",
+    "staminaLeave": "开始这轮学习时消耗的体力不会退回。之后继续学习不再扣除。"
+  },
+  "zh-Hant": {
+    "stamina": "體力",
+    "staminaDaily": "每天3點。開始新一輪學習消耗1點，繼續未完成的學習不扣體力。午夜恢復。",
+    "staminaEmpty": "今天的體力已用完，午夜恢復3點。仍可繼續未完成的學習或查看單字本。",
+    "staminaLeave": "開始這輪學習時消耗的體力不會退回。之後繼續學習不再扣除。"
+  },
+  "fil": {
+    "stamina": "Lakas",
+    "staminaDaily": "May 3 ka bawat araw. Bawas 1 sa bagong aralin; walang bawas sa pagpapatuloy. Babalik sa hatinggabi.",
+    "staminaEmpty": "Ubos na ang lakas mo ngayong araw. Babalik ang 3 sa hatinggabi. Puwede mo pa ring ituloy ang aralin o tingnan ang wordbook.",
+    "staminaLeave": "Hindi ibabalik ang lakas na ginamit sa pagsisimula. Walang dagdag na bawas kapag itinuloy mo ito."
+  },
+  "vi": {
+    "stamina": "Năng lượng",
+    "staminaDaily": "Mỗi ngày có 3 lượt năng lượng. Bắt đầu lượt học mới tốn 1; học tiếp không tốn thêm. Nạp lại lúc 0 giờ.",
+    "staminaEmpty": "Bạn đã dùng hết năng lượng hôm nay. Cả 3 sẽ được nạp lại lúc 0 giờ. Bạn vẫn có thể học tiếp lượt đang dở hoặc xem sổ từ.",
+    "staminaLeave": "Năng lượng đã dùng khi bắt đầu sẽ không được hoàn lại. Học tiếp lượt này không tốn thêm."
+  },
+  "id": {
+    "stamina": "Energi",
+    "staminaDaily": "Tersedia 3 setiap hari. Sesi baru memakai 1; melanjutkan sesi tidak memakai energi tambahan. Pulih pukul 00.00.",
+    "staminaEmpty": "Energi hari ini sudah habis. Ketiganya pulih pukul 00.00. Kamu tetap bisa melanjutkan sesi atau membuka buku kata.",
+    "staminaLeave": "Energi yang dipakai saat memulai tidak dikembalikan. Melanjutkan sesi ini tidak memakai energi tambahan."
+  },
+  "th": {
+    "stamina": "พลังงาน",
+    "staminaDaily": "มีพลังงานวันละ 3 หน่วย เริ่มรอบใหม่ใช้ 1 หน่วย เรียนต่อรอบเดิมไม่เสียเพิ่ม เติมใหม่ตอนเที่ยงคืน",
+    "staminaEmpty": "พลังงานวันนี้หมดแล้ว จะเติมกลับเป็น 3 หน่วยตอนเที่ยงคืน ยังเรียนรอบที่ค้างไว้ต่อหรือเปิดสมุดคำศัพท์ได้",
+    "staminaLeave": "พลังงานที่ใช้เริ่มรอบนี้จะไม่ได้คืน แต่กลับมาเรียนรอบเดิมต่อได้โดยไม่เสียเพิ่ม"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GEORI — 디자인 미리보기</title>
+  <link rel="stylesheet" href="styles.css?v=20261029-qa">
+  <script defer src="data.js"></script><script defer src="lessons.js"></script><script defer src="app.js?v=20261029-qa"></script>
+</head>
+<body>
+  <div class="workbench">
+    <aside class="design-panel">
+      <div class="studio-brand">GEORI <span>DESIGN STUDY / 01</span></div>
+      <h1>보고서의 시안을<br>직접 눌러보세요.</h1>
+      <p class="studio-copy">파랑 헤더, 사진 중심 카드,<br>노란 단어판. 화면 구성 검토용입니다.</p>
+      <div class="panel-section"><div class="panel-label">화면 미리보기</div>
+        <nav id="view-menu" class="view-menu" aria-label="미리보기 화면">
+          <button data-preview="home" class="active"><span>01</span> 홈</button>
+          <button data-preview="lessons"><span>02</span> 수업 목록</button>
+          <button data-preview="question"><span>03</span> 뜻 확인 전</button>
+          <button data-preview="revealed"><span>04</span> 뜻 확인 후</button>
+          <button data-preview="review"><span>05</span> 다시 학습</button>
+          <button data-preview="book"><span>06</span> 단어장</button>
+          <button data-preview="mistakes"><span>07</span> 오답노트</button>
+          <button data-preview="settings"><span>08</span> 설정</button>
+        </nav>
+      </div>
+      <div class="panel-section"><div class="panel-label">빠른 스타일 조절</div>
+        <label class="control-line">파랑 <input id="blue-control" type="color" value="#1738c5"></label>
+        <label class="control-line">노랑 <input id="yellow-control" type="color" value="#ffd32b"></label>
+        <label class="control-line">모서리 <input id="radius-control" type="range" min="0" max="24" value="12"><output id="radius-value">12</output></label>
+        <button id="reset-style" class="studio-reset">기본 스타일로</button>
+      </div>
+      <div class="preview-note"><span class="green-dot"></span> 첫 번째 수업 1개 연결
+        <p>시작 → 뜻 확인 → 좌우 평가 → 예문 → 다음 카드.<br>나머지 수업은 디자인만 확인할 수 있습니다.</p>
+      </div>
+      <div id="studio-status" class="studio-status" role="status" aria-live="polite"></div>
+      <div class="studio-footer">사진: 기존 학습 자료<br>Audio generated using Typecast · Voice: Hyoeun</div>
+    </aside>
+    <main class="preview-stage" id="stage">
+      <div class="preview-heading"><span>ANDROID · ENGLISH</span><div><button id="style-toggle">스타일</button> <button id="zoom-toggle">원본 크기</button></div></div>
+      <div id="phone-frame" class="phone-frame"><section id="phone" class="phone" lang="en" aria-label="GEORI 앱 디자인 미리보기"></section></div>
+      <div class="preview-caption" id="preview-caption">01 / HOME</div>
+    </main>
+  </div>
+  <div id="overlay-root"></div>
+</body>
+</html>

@@ -1,0 +1,3258 @@
+[
+  {
+    "id": "90",
+    "text": "돼지고기",
+    "romanization": "dwaejigogi",
+    "category": "food",
+    "example": "돼지고기가 들어 있어요?",
+    "exampleRomanization": "Dwaejigogiga deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Karne ng baboy",
+        "detail": [
+          "Pangalan ng sangkap sa menu at label ng pagkain.",
+          "May karne ba ng baboy sa loob?",
+          "돼지 ay baboy; 고기 ay karne. Hindi nito inililista ang lahat ng sangkap."
+        ]
+      },
+      "th": {
+        "meaning": "เนื้อหมู",
+        "detail": [
+          "ชื่อวัตถุดิบบนเมนูและฉลากอาหาร",
+          "มีเนื้อหมูผสมอยู่ไหม",
+          "돼지 คือหมู 고기 คือเนื้อ ชื่อนี้ไม่ได้บอกวัตถุดิบทั้งหมด"
+        ]
+      },
+      "vi": {
+        "meaning": "Thịt lợn",
+        "detail": [
+          "Tên nguyên liệu trên thực đơn và nhãn thực phẩm.",
+          "Có thịt lợn bên trong không?",
+          "돼지 là lợn; 고기 là thịt. Tên món không liệt kê mọi nguyên liệu."
+        ]
+      },
+      "id": {
+        "meaning": "Daging babi",
+        "detail": [
+          "Nama bahan pada menu dan label makanan.",
+          "Apakah ada daging babi di dalamnya?",
+          "돼지 berarti babi; 고기 berarti daging. Nama ini tidak mencantumkan semua bahan."
+        ]
+      },
+      "ja": {
+        "meaning": "豚肉",
+        "detail": [
+          "メニューや原材料表示で見かけます。",
+          "豚肉が入っていますか？",
+          "돼지は豚、고기は肉。他の材料も含まれる場合があります。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "猪肉",
+        "detail": [
+          "菜单和配料标签上的肉类名称。",
+          "里面有猪肉吗？",
+          "돼지是猪，고기是肉；这个名称不代表列出全部配料。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "豬肉",
+        "detail": [
+          "菜單和配料標籤上的肉類名稱。",
+          "裡面有豬肉嗎？",
+          "돼지是豬，고기是肉；這個名稱不代表列出全部配料。"
+        ]
+      },
+      "en": {
+        "meaning": "Pork",
+        "detail": [
+          "On menus, this identifies meat from a pig.",
+          "Does it contain pork?",
+          "돼지 means pig; 고기 means meat. The label alone does not list every ingredient."
+        ]
+      }
+    }
+  },
+  {
+    "id": "91",
+    "text": "소고기",
+    "romanization": "sogogi",
+    "category": "food",
+    "example": "소고기가 들어 있어요?",
+    "exampleRomanization": "Sogogiga deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Karne ng baka",
+        "detail": [
+          "Label para sa putahe o sangkap na baka.",
+          "May karne ba ng baka sa loob?",
+          "소 ay baka. Ihambing sa 돼지고기, karne ng baboy."
+        ]
+      },
+      "th": {
+        "meaning": "เนื้อวัว",
+        "detail": [
+          "ป้ายระบุอาหารหรือวัตถุดิบเนื้อวัว",
+          "มีเนื้อวัวผสมอยู่ไหม",
+          "소 คือวัว เปรียบเทียบกับ 돼지고기 เนื้อหมู"
+        ]
+      },
+      "vi": {
+        "meaning": "Thịt bò",
+        "detail": [
+          "Nhãn cho món hoặc nguyên liệu thịt bò.",
+          "Có thịt bò bên trong không?",
+          "소 là bò. Phân biệt với 돼지고기, thịt lợn."
+        ]
+      },
+      "id": {
+        "meaning": "Daging sapi",
+        "detail": [
+          "Menandai hidangan atau bahan daging sapi.",
+          "Apakah ada daging sapi di dalamnya?",
+          "소 berarti sapi. Bandingkan dengan 돼지고기, daging babi."
+        ]
+      },
+      "ja": {
+        "meaning": "牛肉",
+        "detail": [
+          "牛肉料理や材料を示します。",
+          "牛肉が入っていますか？",
+          "소は牛。돼지고기（豚肉）と区別しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "牛肉",
+        "detail": [
+          "标明牛肉菜品或配料。",
+          "里面有牛肉吗？",
+          "소是牛，与돼지고기（猪肉）区分。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "牛肉",
+        "detail": [
+          "標明牛肉餐點或配料。",
+          "裡面有牛肉嗎？",
+          "소是牛，與돼지고기（豬肉）區分。"
+        ]
+      },
+      "en": {
+        "meaning": "Beef",
+        "detail": [
+          "This word labels beef dishes and ingredients.",
+          "Does it contain beef?",
+          "소 means cow; compare 소고기 with 돼지고기."
+        ]
+      }
+    }
+  },
+  {
+    "id": "92",
+    "text": "닭고기",
+    "romanization": "dakgogi",
+    "category": "food",
+    "example": "닭고기 요리 있어요?",
+    "exampleRomanization": "Dakgogi yori isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Karne ng manok",
+        "detail": [
+          "Sa menu, tumutukoy ito sa karne ng manok.",
+          "May putahe ba kayong manok?",
+          "닭 ay manok; 닭고기 ay karne nito. Itanong din ang sangkap ng sabaw."
+        ]
+      },
+      "th": {
+        "meaning": "เนื้อไก่",
+        "detail": [
+          "บนเมนูหมายถึงเนื้อของไก่",
+          "มีอาหารที่ทำจากเนื้อไก่ไหม",
+          "닭 คือไก่ 닭고기 คือเนื้อไก่ ควรถามส่วนผสมน้ำซุปแยกด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Thịt gà",
+        "detail": [
+          "Trên thực đơn, từ này chỉ thịt gà.",
+          "Có món thịt gà không?",
+          "닭 là con gà; 닭고기 là thịt gà. Cần hỏi riêng nguyên liệu nước dùng."
+        ]
+      },
+      "id": {
+        "meaning": "Daging ayam",
+        "detail": [
+          "Pada menu, kata ini berarti daging ayam.",
+          "Apakah ada hidangan ayam?",
+          "닭 adalah ayam; 닭고기 adalah dagingnya. Tanyakan bahan kaldu secara terpisah."
+        ]
+      },
+      "ja": {
+        "meaning": "鶏肉",
+        "detail": [
+          "メニューで鶏の肉を示します。",
+          "鶏肉料理はありますか？",
+          "닭は鶏、닭고기は鶏肉。スープの材料は別に確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "鸡肉",
+        "detail": [
+          "菜单上表示鸡的肉。",
+          "有鸡肉菜品吗？",
+          "닭是鸡，닭고기是鸡肉；汤底配料要另外确认。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "雞肉",
+        "detail": [
+          "菜單上表示雞的肉。",
+          "有雞肉料理嗎？",
+          "닭是雞，닭고기是雞肉；湯底配料要另外確認。"
+        ]
+      },
+      "en": {
+        "meaning": "Chicken meat",
+        "detail": [
+          "On menus, this identifies chicken as meat.",
+          "Do you have chicken dishes?",
+          "닭 names the bird; 닭고기 names the meat. Broth ingredients may need a separate question."
+        ]
+      }
+    }
+  },
+  {
+    "id": "93",
+    "text": "해산물",
+    "romanization": "haesanmul",
+    "category": "food",
+    "example": "해산물이 들어 있어요?",
+    "exampleRomanization": "Haesanmuri deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagkaing-dagat",
+        "detail": [
+          "Kategorya ng pagkain sa menu o karatula ng tindahan.",
+          "May pagkaing-dagat ba sa loob?",
+          "Malawak itong pangkat. Itanong ang tiyak na sangkap na dapat iwasan."
+        ]
+      },
+      "th": {
+        "meaning": "อาหารทะเล",
+        "detail": [
+          "กลุ่มอาหารบนเมนูหรือป้ายร้าน",
+          "มีอาหารทะเลผสมอยู่ไหม",
+          "เป็นกลุ่มกว้าง ควรถามชื่อวัตถุดิบที่ต้องหลีกเลี่ยงโดยเฉพาะ"
+        ]
+      },
+      "vi": {
+        "meaning": "Hải sản",
+        "detail": [
+          "Nhóm thực phẩm trên thực đơn hoặc biển cửa hàng.",
+          "Có hải sản bên trong không?",
+          "Đây là nhóm rộng. Hãy hỏi tên nguyên liệu cụ thể cần tránh."
+        ]
+      },
+      "id": {
+        "meaning": "Hasil laut",
+        "detail": [
+          "Kelompok makanan pada menu atau papan toko.",
+          "Apakah ada hasil laut di dalamnya?",
+          "Ini kelompok luas. Tanyakan bahan tertentu yang perlu Anda hindari."
+        ]
+      },
+      "ja": {
+        "meaning": "海産物",
+        "detail": [
+          "メニューや店の看板で使われます。",
+          "海産物が入っていますか？",
+          "広い分類です。避けたい具体的な材料名を伝えましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "海产品",
+        "detail": [
+          "菜单或店铺招牌上的食品类别。",
+          "里面有海产品吗？",
+          "这是大类，不是单一配料；要询问具体需要避开的食物。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "海鮮",
+        "detail": [
+          "菜單或店舖招牌上的食品類別。",
+          "裡面有海鮮嗎？",
+          "這是大類，不是單一配料；要詢問具體需要避開的食物。"
+        ]
+      },
+      "en": {
+        "meaning": "Seafood",
+        "detail": [
+          "A menu or shop sign uses this for products from the sea.",
+          "Does it contain seafood?",
+          "해산물 is a broad group, not the name of one ingredient. Ask about the specific food you need to avoid."
+        ]
+      }
+    }
+  },
+  {
+    "id": "94",
+    "text": "새우",
+    "romanization": "saeu",
+    "category": "food",
+    "example": "새우를 빼 주세요.",
+    "exampleRomanization": "Saeureul ppae juseyo.",
+    "locales": {
+      "fil": {
+        "meaning": "Hipon",
+        "detail": [
+          "Makikita sa listahan ng sangkap at pangalan ng putahe.",
+          "Huwag lagyan ng hipon, pakiusap.",
+          "Ang pag-alis ng nakikitang hipon ay hindi pagpapatunay na walang hipon ang sarsa o sabaw."
+        ]
+      },
+      "th": {
+        "meaning": "กุ้ง",
+        "detail": [
+          "พบในรายการวัตถุดิบหรือชื่ออาหาร",
+          "ไม่ใส่กุ้งให้ด้วย",
+          "การเอากุ้งที่มองเห็นออกไม่ได้ยืนยันว่าซอสหรือน้ำซุปไม่มีกุ้ง"
+        ]
+      },
+      "vi": {
+        "meaning": "Tôm",
+        "detail": [
+          "Có trong danh sách nguyên liệu hoặc tên món.",
+          "Xin đừng cho tôm vào.",
+          "Bỏ tôm nhìn thấy được không xác nhận nước sốt hoặc nước dùng không có tôm."
+        ]
+      },
+      "id": {
+        "meaning": "Udang",
+        "detail": [
+          "Ada dalam daftar bahan dan nama hidangan.",
+          "Tolong jangan tambahkan udang.",
+          "Menghilangkan udang yang terlihat tidak memastikan saus atau kaldu bebas udang."
+        ]
+      },
+      "ja": {
+        "meaning": "エビ",
+        "detail": [
+          "材料表示や料理名で見かけます。",
+          "エビを抜いてください。",
+          "見えるエビを抜いても、ソースやスープに含まれないとは確認できません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "虾",
+        "detail": [
+          "出现在配料表或菜名中。",
+          "请不要放虾。",
+          "去掉看得见的虾，并不代表酱汁或汤底不含虾。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "蝦",
+        "detail": [
+          "出現在配料表或菜名中。",
+          "請不要放蝦。",
+          "去掉看得見的蝦，並不代表醬汁或湯底不含蝦。"
+        ]
+      },
+      "en": {
+        "meaning": "Shrimp",
+        "detail": [
+          "Look for this word in ingredient lists and dish names.",
+          "Please leave out the shrimp.",
+          "Removing visible shrimp does not establish that sauces or broth are free of it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "95",
+    "text": "우유",
+    "romanization": "uyu",
+    "category": "food",
+    "example": "우유가 들어 있어요?",
+    "exampleRomanization": "Uyuga deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Gatas",
+        "detail": [
+          "Makikita sa label ng inumin at sangkap.",
+          "May gatas ba sa loob?",
+          "Hindi ipinapakita ng pangalan ng inumin ang lahat ng sangkap mula sa gatas."
+        ]
+      },
+      "th": {
+        "meaning": "นม",
+        "detail": [
+          "พบในฉลากเครื่องดื่มและวัตถุดิบ",
+          "มีนมผสมอยู่ไหม",
+          "ชื่อเครื่องดื่มอย่างเดียวไม่บอกส่วนผสมจากนมทั้งหมด"
+        ]
+      },
+      "vi": {
+        "meaning": "Sữa",
+        "detail": [
+          "Có trên nhãn đồ uống và nguyên liệu.",
+          "Có sữa bên trong không?",
+          "Tên đồ uống không thể hiện hết mọi thành phần từ sữa."
+        ]
+      },
+      "id": {
+        "meaning": "Susu",
+        "detail": [
+          "Ada pada label minuman dan bahan.",
+          "Apakah ada susu di dalamnya?",
+          "Nama minuman saja tidak menunjukkan semua bahan susu."
+        ]
+      },
+      "ja": {
+        "meaning": "牛乳",
+        "detail": [
+          "飲み物や材料表示で見かけます。",
+          "牛乳が入っていますか？",
+          "飲み物の名前だけでは、すべての乳成分はわかりません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "牛奶",
+        "detail": [
+          "出现在饮料和配料标签上。",
+          "里面有牛奶吗？",
+          "仅凭饮料名称无法知道所有乳类配料。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "牛奶",
+        "detail": [
+          "出現在飲料和配料標籤上。",
+          "裡面有牛奶嗎？",
+          "僅憑飲料名稱無法知道所有乳類配料。"
+        ]
+      },
+      "en": {
+        "meaning": "Milk",
+        "detail": [
+          "This word appears on drinks and ingredient labels.",
+          "Does it contain milk?",
+          "우유 means milk; a drink name alone may not reveal all dairy ingredients."
+        ]
+      }
+    }
+  },
+  {
+    "id": "96",
+    "text": "계란",
+    "romanization": "gyeran",
+    "category": "food",
+    "example": "계란을 빼 주세요.",
+    "exampleRomanization": "Gyeraneul ppae juseyo.",
+    "locales": {
+      "fil": {
+        "meaning": "Itlog",
+        "detail": [
+          "Makikita sa menu at pabatid ng sangkap.",
+          "Huwag lagyan ng itlog, pakiusap.",
+          "달걀 ay isa pang salita para sa itlog. Hindi sapat ang pag-alis ng palamuti para malaman ang lahat ng sangkap."
+        ]
+      },
+      "th": {
+        "meaning": "ไข่",
+        "detail": [
+          "พบบนเมนูและประกาศวัตถุดิบ",
+          "ไม่ใส่ไข่ให้ด้วย",
+          "달걀 ก็หมายถึงไข่ การเอาหน้าอาหารออกไม่ได้ตรวจสอบวัตถุดิบทั้งหมด"
+        ]
+      },
+      "vi": {
+        "meaning": "Trứng",
+        "detail": [
+          "Có trên thực đơn và thông báo nguyên liệu.",
+          "Xin đừng cho trứng vào.",
+          "달걀 cũng là trứng. Bỏ phần phủ không xác nhận toàn bộ nguyên liệu."
+        ]
+      },
+      "id": {
+        "meaning": "Telur",
+        "detail": [
+          "Ada pada menu dan keterangan bahan.",
+          "Tolong jangan tambahkan telur.",
+          "달걀 juga berarti telur. Menghilangkan taburan tidak memeriksa seluruh bahan."
+        ]
+      },
+      "ja": {
+        "meaning": "卵",
+        "detail": [
+          "メニューや材料表示で使われます。",
+          "卵を抜いてください。",
+          "달걀も卵のこと。トッピングを抜くだけでは全材料の確認になりません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "鸡蛋",
+        "detail": [
+          "出现在菜单或配料说明中。",
+          "请不要放鸡蛋。",
+          "달걀也表示鸡蛋；去掉配菜不等于确认全部配料。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "雞蛋",
+        "detail": [
+          "出現在菜單或配料說明中。",
+          "請不要放雞蛋。",
+          "달걀也表示雞蛋；去掉配菜不等於確認全部配料。"
+        ]
+      },
+      "en": {
+        "meaning": "Egg",
+        "detail": [
+          "Menus and ingredient notices use this word for eggs.",
+          "Please leave out the egg.",
+          "달걀 is another common word for egg. Removing a topping does not verify all ingredients."
+        ]
+      }
+    }
+  },
+  {
+    "id": "97",
+    "text": "땅콩",
+    "romanization": "ttangkong",
+    "category": "food",
+    "example": "땅콩이 들어 있어요?",
+    "exampleRomanization": "Ttangkongi deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Mani",
+        "detail": [
+          "Makikita sa listahan ng sangkap at babala ng alerhiya.",
+          "May mani ba sa loob?",
+          "땅콩 ay mani, hindi pangkalahatang pangalan ng lahat ng nuwes."
+        ]
+      },
+      "th": {
+        "meaning": "ถั่วลิสง",
+        "detail": [
+          "พบในรายการวัตถุดิบและคำเตือนสารก่อภูมิแพ้",
+          "มีถั่วลิสงผสมอยู่ไหม",
+          "땅콩 คือถั่วลิสง ไม่ได้หมายถึงถั่วทุกชนิด"
+        ]
+      },
+      "vi": {
+        "meaning": "Đậu phộng",
+        "detail": [
+          "Có trên nhãn nguyên liệu và thông báo dị ứng.",
+          "Có đậu phộng bên trong không?",
+          "땅콩 là đậu phộng, không phải tên chung của mọi loại hạt."
+        ]
+      },
+      "id": {
+        "meaning": "Kacang tanah",
+        "detail": [
+          "Ada pada label bahan dan peringatan alergen.",
+          "Apakah ada kacang tanah di dalamnya?",
+          "땅콩 adalah kacang tanah, bukan semua jenis kacang."
+        ]
+      },
+      "ja": {
+        "meaning": "ピーナッツ",
+        "detail": [
+          "材料やアレルゲンの表示で見かけます。",
+          "ピーナッツが入っていますか？",
+          "땅콩はピーナッツで、ナッツ全般ではありません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "花生",
+        "detail": [
+          "出现在配料和过敏原提示中。",
+          "里面有花生吗？",
+          "땅콩指花生，不是所有坚果的总称。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "花生",
+        "detail": [
+          "出現在配料和過敏原提示中。",
+          "裡面有花生嗎？",
+          "땅콩指花生，不是所有堅果的總稱。"
+        ]
+      },
+      "en": {
+        "meaning": "Peanut",
+        "detail": [
+          "This word appears in ingredient and allergen notices.",
+          "Does it contain peanuts?",
+          "땅콩 means peanut, not every kind of nut. Ask about the specific ingredient."
+        ]
+      }
+    }
+  },
+  {
+    "id": "98",
+    "text": "밀",
+    "romanization": "mil",
+    "category": "food",
+    "example": "밀가루가 들어 있어요?",
+    "exampleRomanization": "Milgaruga deureo isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Trigo",
+        "detail": [
+          "Pangalan ng butil sa label ng sangkap.",
+          "May harinang trigo ba sa loob?",
+          "밀 ay trigo; 밀가루 ay harinang trigo. Basahin ang buong salita upang hindi malito."
+        ]
+      },
+      "th": {
+        "meaning": "ข้าวสาลี",
+        "detail": [
+          "ชื่อธัญพืชบนฉลากวัตถุดิบ",
+          "มีแป้งสาลีผสมอยู่ไหม",
+          "밀 คือข้าวสาลี 밀가루 คือแป้งสาลี อ่านทั้งคำเพื่อไม่สับสน"
+        ]
+      },
+      "vi": {
+        "meaning": "Lúa mì",
+        "detail": [
+          "Tên ngũ cốc trên nhãn nguyên liệu.",
+          "Có bột mì bên trong không?",
+          "밀 là lúa mì; 밀가루 là bột mì. Đọc cả từ để tránh nhầm."
+        ]
+      },
+      "id": {
+        "meaning": "Gandum",
+        "detail": [
+          "Nama bahan pada label makanan.",
+          "Apakah ada tepung terigu di dalamnya?",
+          "밀 berarti gandum; 밀가루 berarti tepung terigu. Baca kata secara utuh agar tidak tertukar."
+        ]
+      },
+      "ja": {
+        "meaning": "小麦",
+        "detail": [
+          "材料表示で小麦を示します。",
+          "小麦粉が入っていますか？",
+          "밀は小麦、밀가루は小麦粉。他の単語の一部と混同しないようにしましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "小麦",
+        "detail": [
+          "配料标签上的谷物名称。",
+          "里面有小麦粉吗？",
+          "밀是小麦，밀가루是面粉；要读完整词，避免与其他含밀的词混淆。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "小麥",
+        "detail": [
+          "配料標籤上的穀物名稱。",
+          "裡面有小麥粉嗎？",
+          "밀是小麥，밀가루是麵粉；要讀完整詞，避免與其他含밀的詞混淆。"
+        ]
+      },
+      "en": {
+        "meaning": "Wheat",
+        "detail": [
+          "This ingredient label names wheat.",
+          "Does it contain wheat flour?",
+          "밀 is wheat; 밀가루 is wheat flour. Read the whole word because 밀 can occur in other words."
+        ]
+      }
+    }
+  },
+  {
+    "id": "99",
+    "text": "채식",
+    "romanization": "chaesik",
+    "category": "food",
+    "example": "채식 메뉴 있어요?",
+    "exampleRomanization": "Chaesik menyu isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagkaing vegetarian",
+        "detail": [
+          "Maaaring gamitin sa menu para sa pagkaing vegetarian.",
+          "May menu ba kayong vegetarian?",
+          "Hindi nito sinasabi ang lahat ng sangkap. Itanong ang sabaw, sarsa, itlog, at gatas kung kailangan."
+        ]
+      },
+      "th": {
+        "meaning": "อาหารมังสวิรัติ",
+        "detail": [
+          "เมนูอาจใช้ป้ายนี้สำหรับตัวเลือกมังสวิรัติ",
+          "มีเมนูมังสวิรัติไหม",
+          "ป้ายนี้ไม่บอกส่วนผสมทั้งหมด ควรถามน้ำซุป ซอส ไข่ และนมตามความจำเป็น"
+        ]
+      },
+      "vi": {
+        "meaning": "Ăn chay",
+        "detail": [
+          "Thực đơn có thể dùng nhãn này cho món chay.",
+          "Có thực đơn chay không?",
+          "Nhãn này không nêu hết thành phần. Hỏi thêm nước dùng, sốt, trứng và sữa khi cần."
+        ]
+      },
+      "id": {
+        "meaning": "Pola makan vegetarian",
+        "detail": [
+          "Menu dapat memakai label ini untuk pilihan vegetarian.",
+          "Apakah ada menu vegetarian?",
+          "Label ini tidak menjelaskan semua bahan. Tanyakan kaldu, saus, telur, dan susu sesuai kebutuhan."
+        ]
+      },
+      "ja": {
+        "meaning": "菜食",
+        "detail": [
+          "メニューの菜食向け表示で使われます。",
+          "菜食メニューはありますか？",
+          "この表示だけでは全材料はわかりません。だし、ソース、卵、乳製品も必要に応じて確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "素食",
+        "detail": [
+          "菜单上可能标注素食选项。",
+          "有素食菜单吗？",
+          "这个标志不能说明所有配料；按需要确认汤底、酱汁、蛋和奶。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "素食",
+        "detail": [
+          "菜單上可能標註素食選項。",
+          "有素食菜單嗎？",
+          "這個標誌不能說明所有配料；按需要確認湯底、醬汁、蛋和奶。"
+        ]
+      },
+      "en": {
+        "meaning": "Vegetarian diet",
+        "detail": [
+          "Menus may use this label for vegetarian options.",
+          "Do you have a vegetarian menu?",
+          "채식 alone does not specify every ingredient. Ask about broth, sauces, eggs, and dairy as relevant."
+        ]
+      }
+    }
+  },
+  {
+    "id": "100",
+    "text": "비건",
+    "romanization": "bigeon",
+    "category": "food",
+    "example": "비건 메뉴 있어요?",
+    "exampleRomanization": "Bigeon menyu isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Vegan",
+        "detail": [
+          "Label sa menu o produktong vegan.",
+          "May menu ba kayong vegan?",
+          "Ihambing sa 채식. Suriin ang sangkap at paghahanda ayon sa pangangailangan mo."
+        ]
+      },
+      "th": {
+        "meaning": "วีแกน",
+        "detail": [
+          "ป้ายบนเมนูหรือสินค้าวีแกน",
+          "มีเมนูวีแกนไหม",
+          "เปรียบเทียบกับ 채식 ตรวจวัตถุดิบและการเตรียมตามความต้องการของคุณ"
+        ]
+      },
+      "vi": {
+        "meaning": "Thuần chay",
+        "detail": [
+          "Nhãn trên thực đơn hoặc sản phẩm thuần chay.",
+          "Có thực đơn thuần chay không?",
+          "So sánh với 채식. Kiểm tra thành phần và cách chế biến phù hợp nhu cầu của bạn."
+        ]
+      },
+      "id": {
+        "meaning": "Vegan",
+        "detail": [
+          "Label pada menu atau produk vegan.",
+          "Apakah ada menu vegan?",
+          "Bandingkan dengan 채식. Periksa bahan dan cara persiapan sesuai kebutuhan Anda."
+        ]
+      },
+      "ja": {
+        "meaning": "ヴィーガン",
+        "detail": [
+          "メニューや商品で見かけます。",
+          "ヴィーガンメニューはありますか？",
+          "채식と比べて覚えましょう。必要な材料や調理条件は確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "纯素",
+        "detail": [
+          "菜单或商品上表示纯素选项。",
+          "有纯素菜单吗？",
+          "与채식对照学习；按个人需要确认配料和制作方式。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "純素",
+        "detail": [
+          "菜單或商品上表示純素選項。",
+          "有純素菜單嗎？",
+          "與채식對照學習；按個人需要確認配料和製作方式。"
+        ]
+      },
+      "en": {
+        "meaning": "Vegan",
+        "detail": [
+          "A menu or product may use this label for vegan options.",
+          "Do you have a vegan menu?",
+          "Compare 비건 and 채식. Check ingredients and preparation when your needs require it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "101",
+    "text": "알레르기",
+    "romanization": "allereugi",
+    "category": "food",
+    "example": "땅콩 알레르기가 있어요.",
+    "exampleRomanization": "Ttangkong allereugiga isseoyo.",
+    "locales": {
+      "fil": {
+        "meaning": "Alerhiya",
+        "detail": [
+          "Makikita sa menu o paalala tungkol sa sangkap.",
+          "May alerhiya ako sa mani.",
+          "Sabihin ang tiyak na sanhi. Ang pag-unawa sa label ay hindi nagpapatunay na ligtas ang putahe."
+        ]
+      },
+      "th": {
+        "meaning": "อาการแพ้",
+        "detail": [
+          "พบในข้อควรทราบเรื่องวัตถุดิบหรือเมนู",
+          "ฉันแพ้ถั่วลิสง",
+          "ระบุสิ่งที่แพ้ให้ชัด การรู้คำหรืออ่านป้ายไม่ได้ยืนยันว่าอาหารปลอดภัย"
+        ]
+      },
+      "vi": {
+        "meaning": "Dị ứng",
+        "detail": [
+          "Có trong lưu ý nguyên liệu hoặc thực đơn.",
+          "Tôi bị dị ứng đậu phộng.",
+          "Nêu rõ chất gây dị ứng. Biết từ hoặc đọc nhãn không xác nhận món ăn an toàn."
+        ]
+      },
+      "id": {
+        "meaning": "Alergi",
+        "detail": [
+          "Ada dalam keterangan bahan dan menu.",
+          "Saya alergi kacang tanah.",
+          "Sebutkan alergen tertentu. Mengenali kata atau label tidak memastikan makanan aman."
+        ]
+      },
+      "ja": {
+        "meaning": "アレルギー",
+        "detail": [
+          "材料の注意書きやメニューで使われます。",
+          "ピーナッツアレルギーがあります。",
+          "具体的な原因食品を伝えましょう。表示を読むだけでは料理の安全性は確認できません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "过敏",
+        "detail": [
+          "出现在菜单或配料注意事项中。",
+          "我对花生过敏。",
+          "应说出具体过敏原；学会这个词或读懂标志不能确认菜品安全。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "過敏",
+        "detail": [
+          "出現在菜單或配料注意事項中。",
+          "我對花生過敏。",
+          "應說出具體過敏原；學會這個詞或讀懂標誌不能確認餐點安全。"
+        ]
+      },
+      "en": {
+        "meaning": "Allergy",
+        "detail": [
+          "Ingredient notices or menus may mention allergies.",
+          "I have a peanut allergy.",
+          "Name the specific allergen. Learning the word or reading a sign does not verify a dish's safety."
+        ]
+      }
+    }
+  },
+  {
+    "id": "102",
+    "text": "출발",
+    "romanization": "chulbal",
+    "category": "transport",
+    "example": "몇 시에 출발해요?",
+    "exampleRomanization": "Myeot sie chulbalhaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pag-alis",
+        "detail": [
+          "Makikita sa iskedyul at mga screen ng biyahe.",
+          "Anong oras aalis?",
+          "Ihambing sa 도착, pagdating. Suriin ang ruta at petsa."
+        ]
+      },
+      "th": {
+        "meaning": "ออกเดินทาง",
+        "detail": [
+          "พบในตารางเวลาและหน้าจอการเดินทาง",
+          "ออกเดินทางกี่โมง",
+          "เปรียบเทียบกับ 도착 ถึงปลายทาง ตรวจเส้นทางและวันที่ด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Khởi hành",
+        "detail": [
+          "Có trên lịch trình và màn hình giao thông.",
+          "Mấy giờ khởi hành?",
+          "Phân biệt với 도착, đến nơi. Kiểm tra cả tuyến và ngày."
+        ]
+      },
+      "id": {
+        "meaning": "Keberangkatan",
+        "detail": [
+          "Ada pada jadwal dan layar perjalanan.",
+          "Jam berapa berangkat?",
+          "Bandingkan dengan 도착, kedatangan. Periksa rute dan tanggal."
+        ]
+      },
+      "ja": {
+        "meaning": "出発",
+        "detail": [
+          "時刻表や交通案内で見かけます。",
+          "何時に出発しますか？",
+          "도착（到着）と区別し、路線と日付も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "出发",
+        "detail": [
+          "出现在时刻表和交通屏幕上。",
+          "几点出发？",
+          "与도착（到达）区分，也要核对路线和日期。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "出發",
+        "detail": [
+          "出現在時刻表和交通螢幕上。",
+          "幾點出發？",
+          "與도착（抵達）區分，也要核對路線和日期。"
+        ]
+      },
+      "en": {
+        "meaning": "Departure",
+        "detail": [
+          "Timetables and travel displays use this for leaving.",
+          "What time does it depart?",
+          "Compare 출발 with 도착. Match the time to your route and date."
+        ]
+      }
+    }
+  },
+  {
+    "id": "103",
+    "text": "도착",
+    "romanization": "dochak",
+    "category": "transport",
+    "example": "몇 시에 도착해요?",
+    "exampleRomanization": "Myeot sie dochakhaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagdating",
+        "detail": [
+          "Makikita sa iskedyul at mga screen ng biyahe.",
+          "Anong oras darating?",
+          "Pagdating ito, hindi pag-alis. Basahin ang destinasyon sa tabi nito."
+        ]
+      },
+      "th": {
+        "meaning": "ถึงปลายทาง",
+        "detail": [
+          "พบในตารางเวลาและหน้าจอการเดินทาง",
+          "ถึงกี่โมง",
+          "คือเวลาถึง ไม่ใช่เวลาออก อ่านชื่อปลายทางข้างคำด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Đến nơi",
+        "detail": [
+          "Có trên lịch trình và màn hình giao thông.",
+          "Mấy giờ đến nơi?",
+          "Đây là giờ đến, không phải giờ đi. Đọc tên điểm đến bên cạnh."
+        ]
+      },
+      "id": {
+        "meaning": "Kedatangan",
+        "detail": [
+          "Ada pada jadwal dan layar perjalanan.",
+          "Jam berapa tiba?",
+          "Ini kedatangan, bukan keberangkatan. Baca tujuan di sebelahnya."
+        ]
+      },
+      "ja": {
+        "meaning": "到着",
+        "detail": [
+          "時刻表や交通案内で見かけます。",
+          "何時に到着しますか？",
+          "出発ではなく到着です。横にある目的地名も読みましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "到达",
+        "detail": [
+          "出现在时刻表和交通屏幕上。",
+          "几点到达？",
+          "是到达，不是出发；核对旁边的目的地。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "抵達",
+        "detail": [
+          "出現在時刻表和交通螢幕上。",
+          "幾點抵達？",
+          "是抵達，不是出發；核對旁邊的目的地。"
+        ]
+      },
+      "en": {
+        "meaning": "Arrival",
+        "detail": [
+          "Timetables and travel displays use this for reaching a destination.",
+          "What time does it arrive?",
+          "도착 is arrival, not departure. Check the destination shown beside it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "104",
+    "text": "열차",
+    "romanization": "yeolcha",
+    "category": "transport",
+    "example": "이 열차가 맞아요?",
+    "exampleRomanization": "I yeolchaga majayo?",
+    "locales": {
+      "fil": {
+        "meaning": "Tren",
+        "detail": [
+          "Makikita sa karatula at screen ng estasyon.",
+          "Ito ba ang tamang tren?",
+          "Pangalan ito ng sasakyan. Suriin din ang destinasyon at numero ng biyahe."
+        ]
+      },
+      "th": {
+        "meaning": "ขบวนรถไฟ",
+        "detail": [
+          "พบบนป้ายและหน้าจอในสถานี",
+          "ขบวนนี้ถูกไหม",
+          "เป็นชื่อยานพาหนะ ตรวจปลายทางและหมายเลขขบวนด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Tàu hỏa",
+        "detail": [
+          "Có trên biển và màn hình nhà ga.",
+          "Có đúng tàu này không?",
+          "Đây là phương tiện. Kiểm tra cả điểm đến và số hiệu tàu."
+        ]
+      },
+      "id": {
+        "meaning": "Kereta",
+        "detail": [
+          "Ada pada papan dan layar stasiun.",
+          "Apakah ini kereta yang benar?",
+          "Ini nama kendaraannya. Periksa juga tujuan dan nomor layanan."
+        ]
+      },
+      "ja": {
+        "meaning": "列車",
+        "detail": [
+          "駅の表示や案内画面で使われます。",
+          "この列車で合っていますか？",
+          "乗り物の名称です。行き先と列車番号も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "列车",
+        "detail": [
+          "车站的标志和屏幕上常见。",
+          "是这班列车吗？",
+          "这是车辆名称，也要核对目的地和车次。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "列車",
+        "detail": [
+          "車站的標誌和螢幕上常見。",
+          "是這班列車嗎？",
+          "這是車輛名稱，也要核對目的地和車次。"
+        ]
+      },
+      "en": {
+        "meaning": "Train",
+        "detail": [
+          "Station signs and screens use this word for trains.",
+          "Is this the right train?",
+          "열차 identifies the vehicle. Also check its destination and service number."
+        ]
+      }
+    }
+  },
+  {
+    "id": "105",
+    "text": "승차권",
+    "romanization": "seungchagwon",
+    "category": "transport",
+    "example": "승차권 한 장 주세요.",
+    "exampleRomanization": "Seungchagwon han jang juseyo.",
+    "locales": {
+      "fil": {
+        "meaning": "Tiket sa biyahe",
+        "detail": [
+          "Label sa makina o counter ng tiket ng tren at bus.",
+          "Isang tiket, pakiusap.",
+          "Tiket ito sa pagsakay, iba sa 교통카드 na kard sa transportasyon."
+        ]
+      },
+      "th": {
+        "meaning": "ตั๋วโดยสาร",
+        "detail": [
+          "พบที่เครื่องและเคาน์เตอร์ขายตั๋วรถไฟหรือรถเมล์",
+          "ขอตั๋วโดยสารหนึ่งใบ",
+          "เป็นตั๋วขึ้นรถ ต่างจาก 교통카드 บัตรโดยสารแบบเติมเงิน"
+        ]
+      },
+      "vi": {
+        "meaning": "Vé đi xe / tàu",
+        "detail": [
+          "Có tại máy và quầy bán vé tàu hoặc xe buýt.",
+          "Cho tôi một vé.",
+          "Vé dùng để đi phương tiện, khác 교통카드 là thẻ giao thông."
+        ]
+      },
+      "id": {
+        "meaning": "Tiket perjalanan",
+        "detail": [
+          "Ada pada mesin atau loket tiket kereta dan bus.",
+          "Tolong satu tiket.",
+          "Tiket untuk naik kendaraan, berbeda dari 교통카드, kartu transportasi."
+        ]
+      },
+      "ja": {
+        "meaning": "乗車券",
+        "detail": [
+          "列車やバスの券売機・窓口にあります。",
+          "乗車券を1枚ください。",
+          "乗るための切符です。교통카드（交通カード）とは異なります。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "乘车票",
+        "detail": [
+          "出现在列车或公交售票机和窗口。",
+          "请给我一张乘车票。",
+          "这是乘车用票，与교통카드（交通卡）不同。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "乘車券",
+        "detail": [
+          "出現在列車或公車售票機和窗口。",
+          "請給我一張乘車券。",
+          "這是乘車用票，與교통카드（交通卡）不同。"
+        ]
+      },
+      "en": {
+        "meaning": "Travel ticket",
+        "detail": [
+          "This label is used on train or bus ticket machines and counters.",
+          "One ticket, please.",
+          "승차권 is a ticket for riding a vehicle. 교통카드 is a transit card."
+        ]
+      }
+    }
+  },
+  {
+    "id": "106",
+    "text": "개찰구",
+    "romanization": "gaechalgu",
+    "category": "transport",
+    "example": "개찰구는 어디예요?",
+    "exampleRomanization": "Gaechalguneun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pasukan ng pagsusuri ng tiket",
+        "detail": [
+          "Itinuturo ang gate sa estasyon na tumitingin ng tiket o kard.",
+          "Nasaan ang pasukan ng pagsusuri ng tiket?",
+          "Iba ito sa 매표소, bilihan ng tiket, at sa platform."
+        ]
+      },
+      "th": {
+        "meaning": "ประตูตรวจตั๋ว",
+        "detail": [
+          "ชี้ไปยังประตูตรวจตั๋วหรือบัตรในสถานี",
+          "ประตูตรวจตั๋วอยู่ที่ไหน",
+          "ต่างจาก 매표소 จุดขายตั๋ว และชานชาลา"
+        ]
+      },
+      "vi": {
+        "meaning": "Cổng soát vé",
+        "detail": [
+          "Chỉ lối kiểm tra vé hoặc thẻ tại ga.",
+          "Cổng soát vé ở đâu?",
+          "Khác 매표소, quầy bán vé, và sân ga."
+        ]
+      },
+      "id": {
+        "meaning": "Gerbang pemeriksaan tiket",
+        "detail": [
+          "Menunjukkan gerbang pengecekan tiket atau kartu di stasiun.",
+          "Di mana gerbang pemeriksaan tiket?",
+          "Berbeda dari 매표소, loket tiket, dan peron."
+        ]
+      },
+      "ja": {
+        "meaning": "改札口",
+        "detail": [
+          "駅で切符やカードを確認する通路を示します。",
+          "改札口はどこですか？",
+          "매표소（切符売り場）やホームとは別の場所です。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "检票口",
+        "detail": [
+          "车站里查验车票或交通卡的通道。",
+          "检票口在哪里？",
+          "不同于매표소（售票处）和站台。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "驗票閘口",
+        "detail": [
+          "車站裡查驗車票或交通卡的通道。",
+          "驗票閘口在哪裡？",
+          "不同於매표소（售票處）和月台。"
+        ]
+      },
+      "en": {
+        "meaning": "Ticket gate",
+        "detail": [
+          "At stations, this sign points to gates where tickets or cards are checked.",
+          "Where is the ticket gate?",
+          "개찰구 is the gate, not the ticket office 매표소 or the boarding platform."
+        ]
+      }
+    }
+  },
+  {
+    "id": "107",
+    "text": "출국",
+    "romanization": "chulguk",
+    "category": "transport",
+    "example": "출국장은 어디예요?",
+    "exampleRomanization": "Chulgukjangeun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Paglabas ng bansa",
+        "detail": [
+          "Gabay sa paliparan para sa pag-alis ng bansa.",
+          "Nasaan ang bulwagan ng pag-alis ng bansa?",
+          "출국 ay paglabas ng bansa; 입국 ay pagpasok sa bansa."
+        ]
+      },
+      "th": {
+        "meaning": "ออกนอกประเทศ",
+        "detail": [
+          "ป้ายสนามบินสำหรับขั้นตอนออกจากประเทศ",
+          "โถงขาออกระหว่างประเทศอยู่ที่ไหน",
+          "출국 คือออกนอกประเทศ 입국 คือเข้าประเทศ"
+        ]
+      },
+      "vi": {
+        "meaning": "Xuất cảnh",
+        "detail": [
+          "Biển sân bay chỉ thủ tục rời khỏi một nước.",
+          "Sảnh xuất cảnh ở đâu?",
+          "출국 là xuất cảnh; 입국 là nhập cảnh."
+        ]
+      },
+      "id": {
+        "meaning": "Keluar dari negara",
+        "detail": [
+          "Petunjuk bandara untuk meninggalkan suatu negara.",
+          "Di mana aula keberangkatan internasional?",
+          "출국 berarti keluar negara; 입국 berarti masuk negara."
+        ]
+      },
+      "ja": {
+        "meaning": "出国",
+        "detail": [
+          "空港で国を出る手続きを示します。",
+          "出国ロビーはどこですか？",
+          "출국は出国、입국は入国です。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "出境",
+        "detail": [
+          "机场里离开一个国家的指引。",
+          "出境大厅在哪里？",
+          "출국是出境，입국是入境。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "出境",
+        "detail": [
+          "機場裡離開一個國家的指引。",
+          "出境大廳在哪裡？",
+          "출국是出境，입국是入境。"
+        ]
+      },
+      "en": {
+        "meaning": "Departure from a country",
+        "detail": [
+          "Airport signs use this word for leaving a country.",
+          "Where is the departures hall?",
+          "Compare 출국 (leaving a country) and 입국 (entering one)."
+        ]
+      }
+    }
+  },
+  {
+    "id": "108",
+    "text": "입국",
+    "romanization": "ipguk",
+    "category": "transport",
+    "example": "입국 심사는 어디에서 해요?",
+    "exampleRomanization": "Ipguk simsaneun eodieseo haeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagpasok sa bansa",
+        "detail": [
+          "Gabay sa paliparan para sa pagpasok sa bansa.",
+          "Saan ang pagsusuri ng imigrasyon sa pagdating?",
+          "입국 심사 ay pagsusuri sa pagpasok. Basahin kasama ng pangalan ng pasilidad."
+        ]
+      },
+      "th": {
+        "meaning": "เข้าประเทศ",
+        "detail": [
+          "ป้ายสนามบินสำหรับขั้นตอนเข้าประเทศ",
+          "ตรวจคนเข้าเมืองขาเข้าที่ไหน",
+          "입국 심사 คือการตรวจเข้าเมือง อ่านคู่กับชื่อสถานที่ใกล้เคียง"
+        ]
+      },
+      "vi": {
+        "meaning": "Nhập cảnh",
+        "detail": [
+          "Biển sân bay chỉ thủ tục vào một nước.",
+          "Làm thủ tục nhập cảnh ở đâu?",
+          "입국 심사 là kiểm tra nhập cảnh. Đọc cùng tên cơ sở bên cạnh."
+        ]
+      },
+      "id": {
+        "meaning": "Masuk ke negara",
+        "detail": [
+          "Petunjuk bandara untuk memasuki suatu negara.",
+          "Di mana pemeriksaan imigrasi kedatangan?",
+          "입국 심사 adalah pemeriksaan masuk negara. Baca bersama nama fasilitasnya."
+        ]
+      },
+      "ja": {
+        "meaning": "入国",
+        "detail": [
+          "空港で国に入る手続きを示します。",
+          "入国審査はどこですか？",
+          "입국 심사は入国審査。隣の施設名も読みましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "入境",
+        "detail": [
+          "机场里进入一个国家的指引。",
+          "在哪里办理入境检查？",
+          "입국 심사是入境检查；结合旁边的设施名称阅读。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "入境",
+        "detail": [
+          "機場裡進入一個國家的指引。",
+          "在哪裡辦理入境審查？",
+          "입국 심사是入境審查；結合旁邊的設施名稱閱讀。"
+        ]
+      },
+      "en": {
+        "meaning": "Entry into a country",
+        "detail": [
+          "Airport signs use this word for entering a country.",
+          "Where do I go through immigration on arrival?",
+          "입국 심사 means entry inspection. Read 입국 together with the nearby facility name."
+        ]
+      }
+    }
+  },
+  {
+    "id": "109",
+    "text": "수하물",
+    "romanization": "suhamul",
+    "category": "transport",
+    "example": "수하물은 어디에서 찾아요?",
+    "exampleRomanization": "Suhamureun eodieseo chajayo?",
+    "locales": {
+      "fil": {
+        "meaning": "Bagahe",
+        "detail": [
+          "Ginagamit sa gabay ng bagahe sa paliparan.",
+          "Saan ko kukunin ang bagahe?",
+          "찾는 곳 ay kuhanan; 위탁 ay pagpapa-check in ng bagahe. Tingnan ang kasamang salita."
+        ]
+      },
+      "th": {
+        "meaning": "สัมภาระ",
+        "detail": [
+          "ใช้ในป้ายเกี่ยวกับสัมภาระที่สนามบิน",
+          "รับสัมภาระที่ไหน",
+          "찾는 곳 คือจุดรับ 위탁 คือการโหลดฝาก ดูคำรอบข้างเพื่อทราบบริการ"
+        ]
+      },
+      "vi": {
+        "meaning": "Hành lý",
+        "detail": [
+          "Dùng trong hướng dẫn hành lý ở sân bay.",
+          "Nhận hành lý ở đâu?",
+          "찾는 곳 là nơi nhận; 위탁 là ký gửi. Xem từ xung quanh để hiểu dịch vụ."
+        ]
+      },
+      "id": {
+        "meaning": "Bagasi",
+        "detail": [
+          "Ada pada petunjuk penanganan bagasi di bandara.",
+          "Di mana saya mengambil bagasi?",
+          "찾는 곳 berarti pengambilan; 위탁 berarti penitipan bagasi saat lapor masuk. Lihat konteksnya."
+        ]
+      },
+      "ja": {
+        "meaning": "手荷物",
+        "detail": [
+          "空港の荷物関係の案内で使われます。",
+          "手荷物はどこで受け取りますか？",
+          "찾는 곳は受取所、위탁は預け入れ。周囲の言葉で判断しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "行李",
+        "detail": [
+          "机场中旅行行李的相关指引。",
+          "在哪里领取行李？",
+          "찾는 곳是领取处，위탁是托运；要结合旁边的词判断。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "行李",
+        "detail": [
+          "機場中旅行行李的相關指引。",
+          "在哪裡領取行李？",
+          "찾는 곳是領取處，위탁是託運；要結合旁邊的詞判斷。"
+        ]
+      },
+      "en": {
+        "meaning": "Baggage",
+        "detail": [
+          "Airport signs use this for luggage handled during travel.",
+          "Where do I collect my baggage?",
+          "Look for 찾는 곳 (collection) or 위탁 (check-in). 수하물 alone does not identify the service."
+        ]
+      }
+    }
+  },
+  {
+    "id": "110",
+    "text": "탑승구",
+    "romanization": "tapseunggu",
+    "category": "transport",
+    "example": "탑승구는 몇 번이에요?",
+    "exampleRomanization": "Tapseungguneun myeot beonieyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Gate ng pagsakay",
+        "detail": [
+          "Itinuturo ang lugar ng pagsakay sa eroplano.",
+          "Anong numero ng gate ng pagsakay?",
+          "Suriin ang numero at flight display. Iba sa 출구, karaniwang labasan."
+        ]
+      },
+      "th": {
+        "meaning": "ประตูขึ้นเครื่อง",
+        "detail": [
+          "ชี้ตำแหน่งขึ้นเครื่องบิน",
+          "ประตูขึ้นเครื่องหมายเลขอะไร",
+          "ตรวจหมายเลขและข้อมูลเที่ยวบิน ต่างจาก 출구 ทางออกทั่วไป"
+        ]
+      },
+      "vi": {
+        "meaning": "Cửa lên máy bay",
+        "detail": [
+          "Chỉ nơi hành khách lên chuyến bay.",
+          "Cửa lên máy bay số mấy?",
+          "Kiểm tra số cửa và chuyến bay. Khác 출구 là lối ra thông thường."
+        ]
+      },
+      "id": {
+        "meaning": "Gerbang keberangkatan",
+        "detail": [
+          "Menunjukkan tempat penumpang naik pesawat.",
+          "Gerbang keberangkatannya nomor berapa?",
+          "Periksa nomor gerbang dan penerbangan. Berbeda dari 출구, pintu keluar umum."
+        ]
+      },
+      "ja": {
+        "meaning": "搭乗口",
+        "detail": [
+          "空港で飛行機に乗る場所を示します。",
+          "搭乗口は何番ですか？",
+          "番号と便の表示も確認しましょう。一般の出口출구とは異なります。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "登机口",
+        "detail": [
+          "机场中登上飞机的位置。",
+          "登机口是几号？",
+          "核对号码和航班屏幕；不是普通出口출구。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "登機門",
+        "detail": [
+          "機場中登上飛機的位置。",
+          "登機門是幾號？",
+          "核對號碼和航班螢幕；不是普通出口출구。"
+        ]
+      },
+      "en": {
+        "meaning": "Boarding gate",
+        "detail": [
+          "Airport signs show where passengers board a flight.",
+          "What is the boarding gate number?",
+          "Check the gate number and flight display. 탑승구 is different from 출구, a general exit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "111",
+    "text": "보관함",
+    "romanization": "bogwanham",
+    "category": "transport",
+    "example": "보관함은 어디예요?",
+    "exampleRomanization": "Bogwanhameun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Locker",
+        "detail": [
+          "Label ng taguan sa estasyon at pampublikong lugar.",
+          "Nasaan ang mga locker?",
+          "Suriin ang bayad, laki, at paraan ng pagkuha ng gamit."
+        ]
+      },
+      "th": {
+        "meaning": "ตู้เก็บของ",
+        "detail": [
+          "ป้ายตู้เก็บของในสถานีหรือที่สาธารณะ",
+          "ตู้เก็บของอยู่ที่ไหน",
+          "ตรวจค่าบริการ ขนาด และวิธีรับของคืน"
+        ]
+      },
+      "vi": {
+        "meaning": "Tủ gửi đồ",
+        "detail": [
+          "Nhãn tủ giữ đồ ở ga hoặc nơi công cộng.",
+          "Tủ gửi đồ ở đâu?",
+          "Kiểm tra phí, kích thước và cách lấy lại đồ."
+        ]
+      },
+      "id": {
+        "meaning": "Loker penyimpanan",
+        "detail": [
+          "Label loker di stasiun dan tempat umum.",
+          "Di mana loker penyimpanan?",
+          "Periksa biaya, ukuran, dan cara mengambil barang kembali."
+        ]
+      },
+      "ja": {
+        "meaning": "ロッカー",
+        "detail": [
+          "駅や公共施設の保管設備の表示です。",
+          "ロッカーはどこですか？",
+          "料金、大きさ、取り出し方も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "储物柜",
+        "detail": [
+          "车站和公共场所的保管设施。",
+          "储物柜在哪里？",
+          "确认费用、尺寸和取物方法。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "置物櫃",
+        "detail": [
+          "車站和公共場所的保管設施。",
+          "置物櫃在哪裡？",
+          "確認費用、尺寸和取物方法。"
+        ]
+      },
+      "en": {
+        "meaning": "Storage locker",
+        "detail": [
+          "Stations and public places use this for lockers.",
+          "Where are the storage lockers?",
+          "보관함 is a storage compartment. Check the fee, size, and retrieval instructions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "112",
+    "text": "면세",
+    "romanization": "myeonse",
+    "category": "shops",
+    "example": "면세점은 어디예요?",
+    "exampleRomanization": "Myeonsejeomeun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Duty-free",
+        "detail": [
+          "Makikita sa tindahan ng panindang duty-free.",
+          "Nasaan ang duty-free shop?",
+          "Iba ito sa 세금 환급, pagbabalik ng buwis. Suriin ang kondisyon ng serbisyo."
+        ]
+      },
+      "th": {
+        "meaning": "ปลอดภาษี",
+        "detail": [
+          "พบบนป้ายร้านค้าปลอดภาษี",
+          "ร้านปลอดภาษีอยู่ที่ไหน",
+          "ต่างจาก 세금 환급 การคืนภาษี ตรวจเงื่อนไขของบริการ"
+        ]
+      },
+      "vi": {
+        "meaning": "Miễn thuế",
+        "detail": [
+          "Nhãn tại cửa hàng bán hàng miễn thuế.",
+          "Cửa hàng miễn thuế ở đâu?",
+          "Khác 세금 환급 là hoàn thuế. Xem điều kiện của dịch vụ."
+        ]
+      },
+      "id": {
+        "meaning": "Bebas bea",
+        "detail": [
+          "Ada pada papan toko bebas bea.",
+          "Di mana toko bebas bea?",
+          "Berbeda dari 세금 환급, pengembalian pajak. Periksa persyaratan layanan."
+        ]
+      },
+      "ja": {
+        "meaning": "免税",
+        "detail": [
+          "免税販売の店で使われます。",
+          "免税店はどこですか？",
+          "세금 환급（税金還付）とは別の用語です。利用条件を確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "免税",
+        "detail": [
+          "出现在免税零售店的标志上。",
+          "免税店在哪里？",
+          "与세금 환급（退税）是不同用语，具体条件看服务说明。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "免稅",
+        "detail": [
+          "出現在免稅零售店的標誌上。",
+          "免稅店在哪裡？",
+          "與세금 환급（退稅）是不同用語，具體條件看服務說明。"
+        ]
+      },
+      "en": {
+        "meaning": "Duty-free",
+        "detail": [
+          "This word appears on duty-free retail signs.",
+          "Where is the duty-free shop?",
+          "면세 and 세금 환급 are different terms. Purchase conditions depend on the service."
+        ]
+      }
+    }
+  },
+  {
+    "id": "113",
+    "text": "세금 환급",
+    "romanization": "segeum hwangeup",
+    "category": "shops",
+    "example": "세금 환급 가능해요?",
+    "exampleRomanization": "Segeum hwangeup ganeunghaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagbabalik ng buwis",
+        "detail": [
+          "Pabatid sa tindahan o counter na may ganitong serbisyo.",
+          "Maaari bang maibalik ang buwis?",
+          "Hindi ito karaniwang refund ng produkto na 환불. Suriin ang mga kondisyon."
+        ]
+      },
+      "th": {
+        "meaning": "คืนภาษี",
+        "detail": [
+          "ป้ายที่ร้านหรือเคาน์เตอร์ที่มีบริการนี้",
+          "ขอคืนภาษีได้ไหม",
+          "ไม่ใช่ 환불 การคืนเงินค่าสินค้าทั่วไป ตรวจเงื่อนไขบริการ"
+        ]
+      },
+      "vi": {
+        "meaning": "Hoàn thuế",
+        "detail": [
+          "Biển tại cửa hàng hoặc quầy tham gia dịch vụ.",
+          "Có thể hoàn thuế không?",
+          "Không phải hoàn tiền hàng thông thường 환불. Kiểm tra điều kiện dịch vụ."
+        ]
+      },
+      "id": {
+        "meaning": "Pengembalian pajak",
+        "detail": [
+          "Papan pada toko atau loket yang menyediakan layanan ini.",
+          "Apakah tersedia pengembalian pajak?",
+          "Bukan 환불, pengembalian uang barang biasa. Periksa ketentuannya."
+        ]
+      },
+      "ja": {
+        "meaning": "税金還付",
+        "detail": [
+          "対応店舗やサービス窓口で見かけます。",
+          "税金還付はできますか？",
+          "一般商品の返金환불とは異なります。サービスの条件を確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "退税",
+        "detail": [
+          "参与服务的商店或柜台会显示这个短语。",
+          "可以退税吗？",
+          "不是普通商品退款환불；确认对应服务的条件。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "退稅",
+        "detail": [
+          "參與服務的商店或櫃檯會顯示這個片語。",
+          "可以退稅嗎？",
+          "不是普通商品退款환불；確認對應服務的條件。"
+        ]
+      },
+      "en": {
+        "meaning": "Tax refund",
+        "detail": [
+          "Participating shops or service counters may display this phrase.",
+          "Is a tax refund available?",
+          "This is a tax refund, not a general product refund 환불. Check the service's conditions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "114",
+    "text": "교환",
+    "romanization": "gyohwan",
+    "category": "shops",
+    "example": "다른 크기로 교환할 수 있어요?",
+    "exampleRomanization": "Dareun keugiro gyohwanhal su isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagpapalit ng produkto",
+        "detail": [
+          "Ginagamit sa patakaran ng tindahan tungkol sa pagpapalit ng binili.",
+          "Maaari bang ipalit sa ibang sukat?",
+          "교환 ay palit-produkto; 환불 ay balik-pera. Iba-iba ang kondisyon ng tindahan."
+        ]
+      },
+      "th": {
+        "meaning": "เปลี่ยนสินค้า",
+        "detail": [
+          "ใช้ในนโยบายเปลี่ยนสินค้าของร้าน",
+          "เปลี่ยนเป็นขนาดอื่นได้ไหม",
+          "교환 คือเปลี่ยนสินค้า 환불 คือคืนเงิน เงื่อนไขขึ้นอยู่กับร้าน"
+        ]
+      },
+      "vi": {
+        "meaning": "Đổi hàng",
+        "detail": [
+          "Từ dùng trong chính sách đổi sản phẩm.",
+          "Có thể đổi sang cỡ khác không?",
+          "교환 là đổi hàng; 환불 là hoàn tiền. Điều kiện tùy cửa hàng."
+        ]
+      },
+      "id": {
+        "meaning": "Penukaran barang",
+        "detail": [
+          "Ada dalam kebijakan mengganti pembelian dengan barang lain.",
+          "Bisakah ditukar dengan ukuran lain?",
+          "교환 berarti tukar barang; 환불 berarti pengembalian uang. Syarat bergantung penjual."
+        ]
+      },
+      "ja": {
+        "meaning": "交換",
+        "detail": [
+          "購入した商品を取り替える規則の表示です。",
+          "別のサイズに交換できますか？",
+          "교환は交換、환불は返金。条件は店によります。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "换货",
+        "detail": [
+          "商店退换政策里的用语。",
+          "可以换成别的尺码吗？",
+          "교환是换货，환불是退款；条件因商家而异。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "換貨",
+        "detail": [
+          "商店退換政策裡的用語。",
+          "可以換成別的尺寸嗎？",
+          "교환是換貨，환불是退款；條件因商家而異。"
+        ]
+      },
+      "en": {
+        "meaning": "Exchange",
+        "detail": [
+          "Shop policies use this for swapping a purchase for another item.",
+          "Can I exchange it for a different size?",
+          "교환 is an item exchange; 환불 is money returned. Conditions vary by seller."
+        ]
+      }
+    }
+  },
+  {
+    "id": "115",
+    "text": "가격",
+    "romanization": "gagyeok",
+    "category": "shops",
+    "example": "가격이 얼마예요?",
+    "exampleRomanization": "Gagyeogi eolmayeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Presyo",
+        "detail": [
+          "Makikita sa tabi ng halaga at impormasyon ng produkto.",
+          "Magkano ang presyo?",
+          "Basahin ang numero at 원. Ang salitang ito lamang ay hindi nangangahulugang may diskuwento."
+        ]
+      },
+      "th": {
+        "meaning": "ราคา",
+        "detail": [
+          "พบข้างตัวเลขเงินและข้อมูลสินค้า",
+          "ราคาเท่าไร",
+          "อ่านตัวเลขและ 원 ด้วย คำนี้อย่างเดียวไม่ได้หมายถึงลดราคา"
+        ]
+      },
+      "vi": {
+        "meaning": "Giá",
+        "detail": [
+          "Có cạnh số tiền và thông tin sản phẩm.",
+          "Giá bao nhiêu?",
+          "Đọc cả con số và 원. Từ này không tự có nghĩa giảm giá."
+        ]
+      },
+      "id": {
+        "meaning": "Harga",
+        "detail": [
+          "Ada di dekat angka dan informasi produk.",
+          "Berapa harganya?",
+          "Baca angka dan 원 bersama-sama. Kata ini sendiri tidak berarti diskon."
+        ]
+      },
+      "ja": {
+        "meaning": "価格",
+        "detail": [
+          "金額や商品説明の近くにあります。",
+          "価格はいくらですか？",
+          "数字と원も読みましょう。この言葉だけで割引を意味しません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "价格",
+        "detail": [
+          "出现在金额和商品说明旁。",
+          "价格是多少？",
+          "结合数字和원阅读；这个词本身不表示打折。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "價格",
+        "detail": [
+          "出現在金額和商品說明旁。",
+          "價格是多少？",
+          "結合數字和원閱讀；這個詞本身不表示打折。"
+        ]
+      },
+      "en": {
+        "meaning": "Price",
+        "detail": [
+          "Look for this word near amounts and product information.",
+          "How much is it?",
+          "Read the number and 원 together. 가격 is the price, not a discount notice by itself."
+        ]
+      }
+    }
+  },
+  {
+    "id": "116",
+    "text": "계산대",
+    "romanization": "gyesandae",
+    "category": "shops",
+    "example": "계산대는 어디예요?",
+    "exampleRomanization": "Gyesandaeneun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Kahera / counter ng bayad",
+        "detail": [
+          "Itinuturo kung saan babayaran ang mga binili.",
+          "Nasaan ang counter ng bayad?",
+          "계산대 ay lugar; 결제 ay pagbabayad na ginagawa roon."
+        ]
+      },
+      "th": {
+        "meaning": "เคาน์เตอร์ชำระเงิน",
+        "detail": [
+          "ชี้สถานที่จ่ายเงินค่าสินค้า",
+          "เคาน์เตอร์ชำระเงินอยู่ที่ไหน",
+          "계산대 คือสถานที่ ส่วน 결제 คือการชำระเงิน"
+        ]
+      },
+      "vi": {
+        "meaning": "Quầy thu ngân",
+        "detail": [
+          "Chỉ nơi thanh toán hàng mua.",
+          "Quầy thu ngân ở đâu?",
+          "계산대 là địa điểm; 결제 là hành động thanh toán."
+        ]
+      },
+      "id": {
+        "meaning": "Meja kasir",
+        "detail": [
+          "Menunjukkan tempat membayar belanja.",
+          "Di mana meja kasir?",
+          "계산대 adalah tempat; 결제 adalah tindakan membayar."
+        ]
+      },
+      "ja": {
+        "meaning": "レジ",
+        "detail": [
+          "支払う場所を示します。",
+          "レジはどこですか？",
+          "계산대は場所、결제は支払いという行為です。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "收银台",
+        "detail": [
+          "指向支付购物款的地方。",
+          "收银台在哪里？",
+          "계산대是地点，결제是付款这个行为。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "收銀台",
+        "detail": [
+          "指向支付購物款的地方。",
+          "收銀台在哪裡？",
+          "계산대是地點，결제是付款這個行為。"
+        ]
+      },
+      "en": {
+        "meaning": "Checkout counter",
+        "detail": [
+          "This sign points to the place where purchases are paid for.",
+          "Where is the checkout counter?",
+          "계산대 names the counter; 결제 names payment. Compare the place and the action."
+        ]
+      }
+    }
+  },
+  {
+    "id": "117",
+    "text": "여권",
+    "romanization": "yeogwon",
+    "category": "shops",
+    "example": "여권이 필요해요?",
+    "exampleRomanization": "Yeogwoni piryohaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pasaporte",
+        "detail": [
+          "Makikita sa pabatid ng pagkakakilanlan at serbisyong pangbiyahe.",
+          "Kailangan ba ng pasaporte?",
+          "Suriin kung anong serbisyo at bakit hinihingi ang pasaporte."
+        ]
+      },
+      "th": {
+        "meaning": "หนังสือเดินทาง",
+        "detail": [
+          "พบในประกาศตรวจตัวตนและบริการท่องเที่ยว",
+          "ต้องใช้หนังสือเดินทางไหม",
+          "ตรวจว่าประกาศเกี่ยวกับบริการใดและขอเอกสารเพื่ออะไร"
+        ]
+      },
+      "vi": {
+        "meaning": "Hộ chiếu",
+        "detail": [
+          "Có trong thông báo xác minh danh tính và dịch vụ du lịch.",
+          "Có cần hộ chiếu không?",
+          "Xem thông báo nói đến dịch vụ nào và lý do yêu cầu hộ chiếu."
+        ]
+      },
+      "id": {
+        "meaning": "Paspor",
+        "detail": [
+          "Ada pada pemberitahuan identitas dan layanan perjalanan.",
+          "Apakah saya perlu paspor?",
+          "Periksa layanan yang dimaksud dan alasan paspor diminta."
+        ]
+      },
+      "ja": {
+        "meaning": "旅券",
+        "detail": [
+          "本人確認や旅行サービスの案内にあります。",
+          "パスポートが必要ですか？",
+          "何のサービスで必要なのか、周囲の案内も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "护照",
+        "detail": [
+          "出现在身份确认和旅行服务告示中。",
+          "需要护照吗？",
+          "结合服务内容，确认告示为何要求护照。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "護照",
+        "detail": [
+          "出現在身分確認和旅行服務告示中。",
+          "需要護照嗎？",
+          "結合服務內容，確認告示為何要求護照。"
+        ]
+      },
+      "en": {
+        "meaning": "Passport",
+        "detail": [
+          "This word may appear in identification and travel-service notices.",
+          "Do I need my passport?",
+          "여권 is a passport. Check why it is requested and which service the notice concerns."
+        ]
+      }
+    }
+  },
+  {
+    "id": "118",
+    "text": "접수",
+    "romanization": "jeopsu",
+    "category": "shops",
+    "example": "여기에서 접수해요?",
+    "exampleRomanization": "Yeogieseo jeopsuhaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagtanggap / pagpaparehistro",
+        "detail": [
+          "Label sa counter na tumatanggap ng aplikasyon o pagpaparehistro.",
+          "Dito ba magpaparehistro?",
+          "Pagtanggap ito ng kahilingan. Basahin ang pangalan ng serbisyong nakapaligid."
+        ]
+      },
+      "th": {
+        "meaning": "รับเรื่อง / ลงทะเบียน",
+        "detail": [
+          "ป้ายเคาน์เตอร์รับคำขอหรือลงทะเบียน",
+          "ลงทะเบียนตรงนี้ใช่ไหม",
+          "หมายถึงรับคำขอ อ่านชื่อบริการรอบข้างด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Tiếp nhận / đăng ký",
+        "detail": [
+          "Dùng ở quầy nhận đơn hoặc đăng ký dịch vụ.",
+          "Đăng ký ở đây phải không?",
+          "Nghĩa là tiếp nhận yêu cầu. Đọc cả tên dịch vụ xung quanh."
+        ]
+      },
+      "id": {
+        "meaning": "Penerimaan / pendaftaran",
+        "detail": [
+          "Label loket untuk menyerahkan permohonan atau mendaftar.",
+          "Apakah saya mendaftar di sini?",
+          "Artinya menerima permintaan. Baca nama layanan di sekitarnya."
+        ]
+      },
+      "ja": {
+        "meaning": "受付",
+        "detail": [
+          "申請や登録を受け付ける窓口の表示です。",
+          "ここで受付しますか？",
+          "用件を受け付ける意味です。サービス名も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "受理／登记",
+        "detail": [
+          "用于提交申请或登记的服务柜台。",
+          "在这里登记吗？",
+          "表示接收申请或登记，要看周围的服务名称。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "受理／登記",
+        "detail": [
+          "用於提交申請或登記的服務櫃檯。",
+          "在這裡登記嗎？",
+          "表示接收申請或登記，要看周圍的服務名稱。"
+        ]
+      },
+      "en": {
+        "meaning": "Registration / reception",
+        "detail": [
+          "A service counter uses this for submitting an application or registering.",
+          "Do I register here?",
+          "접수 is receiving a request or registration. Look at the surrounding service name."
+        ]
+      }
+    }
+  },
+  {
+    "id": "119",
+    "text": "번호표",
+    "romanization": "beonhopyo",
+    "category": "shops",
+    "example": "번호표를 뽑아야 해요?",
+    "exampleRomanization": "Beonhopyoreul ppobaya haeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Numero sa pila",
+        "detail": [
+          "Label sa makinang nagbibigay ng numerong panghintay.",
+          "Kailangan bang kumuha ng numero sa pila?",
+          "Numero ito sa paghihintay, hindi tiket sa biyahe na 승차권."
+        ]
+      },
+      "th": {
+        "meaning": "บัตรคิว",
+        "detail": [
+          "ป้ายบนเครื่องออกหมายเลขรอ",
+          "ต้องกดบัตรคิวไหม",
+          "เป็นหมายเลขรอ ไม่ใช่ 승차권 ตั๋วโดยสาร"
+        ]
+      },
+      "vi": {
+        "meaning": "Phiếu số thứ tự",
+        "detail": [
+          "Nhãn trên máy phát số chờ.",
+          "Tôi phải lấy số thứ tự phải không?",
+          "Đây là số chờ, không phải vé đi xe 승차권."
+        ]
+      },
+      "id": {
+        "meaning": "Nomor antrean",
+        "detail": [
+          "Label pada mesin yang mengeluarkan tiket antrean.",
+          "Apakah saya harus mengambil nomor antrean?",
+          "Ini nomor tunggu, bukan tiket perjalanan 승차권."
+        ]
+      },
+      "ja": {
+        "meaning": "整理券",
+        "detail": [
+          "順番待ちの番号を発券する機械にあります。",
+          "整理券を取る必要がありますか？",
+          "待ち順の番号です。乗車券승차권とは異なります。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "排队号码票",
+        "detail": [
+          "出现在取排队号码的机器上。",
+          "需要取号码票吗？",
+          "这是等候顺序，不是乘车票승차권。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "號碼牌",
+        "detail": [
+          "出現在取排隊號碼的機器上。",
+          "需要取號碼牌嗎？",
+          "這是等候順序，不是乘車券승차권。"
+        ]
+      },
+      "en": {
+        "meaning": "Queue ticket",
+        "detail": [
+          "This label appears on machines issuing numbered waiting slips.",
+          "Do I need to take a queue ticket?",
+          "번호표 is a waiting number, not a travel ticket 승차권."
+        ]
+      }
+    }
+  },
+  {
+    "id": "120",
+    "text": "객실",
+    "romanization": "gaeksil",
+    "category": "transport",
+    "example": "객실은 몇 층이에요?",
+    "exampleRomanization": "Gaeksireun myeot cheungieyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Kuwarto ng panauhin",
+        "detail": [
+          "Ginagamit sa gabay ng kuwarto at palapag ng hotel.",
+          "Sa anong palapag ang kuwarto?",
+          "객실 ay kuwarto; 프런트 ay counter ng pagtanggap."
+        ]
+      },
+      "th": {
+        "meaning": "ห้องพัก",
+        "detail": [
+          "ใช้ในป้ายห้องและชั้นของโรงแรม",
+          "ห้องพักอยู่ชั้นไหน",
+          "객실 คือห้องพัก 프런트 คือเคาน์เตอร์ต้อนรับ"
+        ]
+      },
+      "vi": {
+        "meaning": "Phòng khách sạn",
+        "detail": [
+          "Có trên hướng dẫn phòng và tầng khách sạn.",
+          "Phòng ở tầng mấy?",
+          "객실 là phòng cho khách; 프런트 là quầy lễ tân."
+        ]
+      },
+      "id": {
+        "meaning": "Kamar tamu",
+        "detail": [
+          "Ada pada petunjuk kamar dan lantai hotel.",
+          "Kamar tamunya di lantai berapa?",
+          "객실 adalah kamar tamu; 프런트 adalah meja resepsionis."
+        ]
+      },
+      "ja": {
+        "meaning": "客室",
+        "detail": [
+          "ホテルの部屋や階の案内で使われます。",
+          "客室は何階ですか？",
+          "객실は客室、프런트は受付です。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "客房",
+        "detail": [
+          "酒店的房间和楼层指引中常见。",
+          "客房在几楼？",
+          "객실是客房，프런트是前台。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "客房",
+        "detail": [
+          "飯店的房間和樓層指引中常見。",
+          "客房在幾樓？",
+          "객실是客房，프런트是櫃檯。"
+        ]
+      },
+      "en": {
+        "meaning": "Guest room",
+        "detail": [
+          "Hotels use this word in room and floor guidance.",
+          "What floor is the guest room on?",
+          "객실 names a guest room; 프런트 is the reception desk."
+        ]
+      }
+    }
+  },
+  {
+    "id": "121",
+    "text": "체크인",
+    "romanization": "chekeuin",
+    "category": "transport",
+    "example": "체크인하고 싶어요.",
+    "exampleRomanization": "Chekeuinhago sipeoyo.",
+    "locales": {
+      "fil": {
+        "meaning": "Check-in",
+        "detail": [
+          "Sa hotel, ito ang pagpaparehistro sa pagdating.",
+          "Gusto kong mag-check in.",
+          "Sa hotel ang halimbawang ito. Sa paliparan, tumutukoy sa check-in ng flight."
+        ]
+      },
+      "th": {
+        "meaning": "เช็กอิน",
+        "detail": [
+          "ที่โรงแรมหมายถึงลงทะเบียนเข้าพัก",
+          "ต้องการเช็กอิน",
+          "ตัวอย่างนี้ใช้กับโรงแรม ที่สนามบินหมายถึงเช็กอินเที่ยวบิน"
+        ]
+      },
+      "vi": {
+        "meaning": "Nhận phòng",
+        "detail": [
+          "Thủ tục đến ở quầy khách sạn.",
+          "Tôi muốn nhận phòng.",
+          "Ví dụ này ở khách sạn. Tại sân bay, từ này là làm thủ tục chuyến bay."
+        ]
+      },
+      "id": {
+        "meaning": "Lapor masuk",
+        "detail": [
+          "Pada hotel, kata ini untuk mendaftarkan kedatangan.",
+          "Saya ingin lapor masuk.",
+          "Contoh ini di hotel. Di bandara, 체크인 berarti lapor masuk penerbangan."
+        ]
+      },
+      "ja": {
+        "meaning": "チェックイン",
+        "detail": [
+          "ホテルの到着手続きに使われます。",
+          "チェックインしたいです。",
+          "この例はホテルです。空港では搭乗手続きを指します。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "办理入住",
+        "detail": [
+          "酒店柜台的到达登记用语。",
+          "我想办理入住。",
+          "本例指酒店；在机场则表示办理乘机手续。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "辦理入住",
+        "detail": [
+          "飯店櫃檯的到達登記用語。",
+          "我想辦理入住。",
+          "本例指飯店；在機場則表示辦理報到手續。"
+        ]
+      },
+      "en": {
+        "meaning": "Check-in",
+        "detail": [
+          "Hotel counters use this for registering your arrival.",
+          "I would like to check in.",
+          "This example is for a hotel. At an airport, 체크인 refers to flight check-in."
+        ]
+      }
+    }
+  },
+  {
+    "id": "122",
+    "text": "체크아웃",
+    "romanization": "chekeuaut",
+    "category": "transport",
+    "example": "체크아웃은 몇 시예요?",
+    "exampleRomanization": "Chekeuauteun myeot siyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Check-out",
+        "detail": [
+          "Proseso ng pagtatapos ng pananatili sa hotel.",
+          "Anong oras ang check-out?",
+          "Ihambing sa 체크인. Kumpirmahin ang oras ng iyong hotel."
+        ]
+      },
+      "th": {
+        "meaning": "เช็กเอาต์",
+        "detail": [
+          "ขั้นตอนสิ้นสุดการเข้าพักโรงแรม",
+          "เช็กเอาต์กี่โมง",
+          "เปรียบเทียบกับ 체크인 และตรวจเวลาที่โรงแรมกำหนด"
+        ]
+      },
+      "vi": {
+        "meaning": "Trả phòng",
+        "detail": [
+          "Thủ tục kết thúc lưu trú tại khách sạn.",
+          "Mấy giờ trả phòng?",
+          "So sánh với 체크인. Kiểm tra giờ quy định của khách sạn."
+        ]
+      },
+      "id": {
+        "meaning": "Lapor keluar",
+        "detail": [
+          "Proses mengakhiri masa menginap di hotel.",
+          "Jam berapa lapor keluar?",
+          "Bandingkan dengan 체크인. Periksa waktu yang ditetapkan hotel."
+        ]
+      },
+      "ja": {
+        "meaning": "チェックアウト",
+        "detail": [
+          "ホテルの退館手続きに使われます。",
+          "チェックアウトは何時ですか？",
+          "체크인と比べましょう。宿泊先の時間を確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "办理退房",
+        "detail": [
+          "酒店里结束住宿的手续用语。",
+          "几点退房？",
+          "与체크인对照学习，并确认酒店规定的时间。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "辦理退房",
+        "detail": [
+          "飯店裡結束住宿的手續用語。",
+          "幾點退房？",
+          "與체크인對照學習，並確認飯店規定的時間。"
+        ]
+      },
+      "en": {
+        "meaning": "Check-out",
+        "detail": [
+          "At a hotel, this word marks the process of leaving your stay.",
+          "What time is check-out?",
+          "Compare 체크인 and 체크아웃. Confirm your hotel's stated time."
+        ]
+      }
+    }
+  },
+  {
+    "id": "123",
+    "text": "조식",
+    "romanization": "josik",
+    "category": "food",
+    "example": "조식이 포함돼요?",
+    "exampleRomanization": "Josigi pohamdwaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Almusal",
+        "detail": [
+          "Makikita sa pabatid ng hotel at menu.",
+          "Kasama ba ang almusal?",
+          "Pangalan ito ng pagkain. Hindi nito tiyak na sinasabing kasama sa presyo ng kuwarto."
+        ]
+      },
+      "th": {
+        "meaning": "อาหารเช้า",
+        "detail": [
+          "พบในประกาศโรงแรมและเมนู",
+          "รวมอาหารเช้าไหม",
+          "เป็นชื่อมื้ออาหาร ไม่ได้หมายความว่ารวมในค่าห้องเสมอไป"
+        ]
+      },
+      "vi": {
+        "meaning": "Bữa sáng",
+        "detail": [
+          "Có trên thông báo khách sạn và thực đơn.",
+          "Có bao gồm bữa sáng không?",
+          "Chỉ là tên bữa ăn, không bảo đảm đã tính trong giá phòng."
+        ]
+      },
+      "id": {
+        "meaning": "Sarapan",
+        "detail": [
+          "Ada pada pemberitahuan hotel dan menu.",
+          "Apakah sarapan termasuk?",
+          "Nama makanannya saja tidak berarti sarapan termasuk harga kamar."
+        ]
+      },
+      "ja": {
+        "meaning": "朝食",
+        "detail": [
+          "ホテルの案内やメニューにあります。",
+          "朝食は含まれますか？",
+          "食事名です。この表示だけで宿泊代に含まれるとは限りません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "早餐",
+        "detail": [
+          "出现在酒店告示和菜单上。",
+          "包含早餐吗？",
+          "它只是餐食名称，不代表房价一定包含早餐。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "早餐",
+        "detail": [
+          "出現在飯店告示和菜單上。",
+          "包含早餐嗎？",
+          "它只是餐食名稱，不代表房價一定包含早餐。"
+        ]
+      },
+      "en": {
+        "meaning": "Breakfast",
+        "detail": [
+          "Hotel notices and menus use this for the morning meal.",
+          "Is breakfast included?",
+          "조식 names the meal. It does not by itself mean breakfast is included in the room price."
+        ]
+      }
+    }
+  },
+  {
+    "id": "124",
+    "text": "관광안내소",
+    "romanization": "gwangwangannaeso",
+    "category": "transport",
+    "example": "관광안내소는 어디예요?",
+    "exampleRomanization": "Gwangwangannaesoneun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Sentro ng impormasyon sa turista",
+        "detail": [
+          "Itinuturo ang lugar ng impormasyon para sa mga bisita.",
+          "Nasaan ang sentro ng impormasyon sa turista?",
+          "관광 ay turismo; 안내소 ay sentro ng impormasyon. Basahin ang buong pangalan."
+        ]
+      },
+      "th": {
+        "meaning": "ศูนย์ข้อมูลนักท่องเที่ยว",
+        "detail": [
+          "ชี้สถานที่ให้ข้อมูลแก่ผู้มาเยือน",
+          "ศูนย์ข้อมูลนักท่องเที่ยวอยู่ที่ไหน",
+          "관광 คือการท่องเที่ยว 안내소 คือศูนย์ข้อมูล อ่านชื่อเต็ม"
+        ]
+      },
+      "vi": {
+        "meaning": "Trung tâm thông tin du lịch",
+        "detail": [
+          "Chỉ nơi cung cấp thông tin cho du khách.",
+          "Trung tâm thông tin du lịch ở đâu?",
+          "관광 là du lịch; 안내소 là nơi thông tin. Đọc tên đầy đủ."
+        ]
+      },
+      "id": {
+        "meaning": "Pusat informasi wisata",
+        "detail": [
+          "Menunjukkan tempat informasi bagi pengunjung.",
+          "Di mana pusat informasi wisata?",
+          "관광 berarti wisata; 안내소 berarti pusat informasi. Kenali nama lengkapnya."
+        ]
+      },
+      "ja": {
+        "meaning": "観光案内所",
+        "detail": [
+          "旅行者向けの案内施設を示します。",
+          "観光案内所はどこですか？",
+          "관광は観光、안내소は案内所。全体を読みましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "旅游咨询处",
+        "detail": [
+          "指向提供游客信息的地方。",
+          "旅游咨询处在哪里？",
+          "관광是旅游，안내소是咨询处，要识别完整名称。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "旅遊服務中心",
+        "detail": [
+          "指向提供遊客資訊的地方。",
+          "旅遊服務中心在哪裡？",
+          "관광是旅遊，안내소是諮詢處，要識別完整名稱。"
+        ]
+      },
+      "en": {
+        "meaning": "Tourist information center",
+        "detail": [
+          "This sign points to a place offering visitor information.",
+          "Where is the tourist information center?",
+          "관광 is tourism and 안내소 is an information center. Look for the full name."
+        ]
+      }
+    }
+  },
+  {
+    "id": "125",
+    "text": "분실물",
+    "romanization": "bunsilmul",
+    "category": "notices",
+    "example": "분실물은 어디에서 찾아요?",
+    "exampleRomanization": "Bunsilmureun eodieseo chajayo?",
+    "locales": {
+      "fil": {
+        "meaning": "Nawalang gamit",
+        "detail": [
+          "Gabay sa counter o lugar na humahawak ng nawawalang bagay.",
+          "Saan kukunin ang nawalang gamit?",
+          "분실물 ay bagay; 분실물 센터 ay tanggapan para rito."
+        ]
+      },
+      "th": {
+        "meaning": "ของหาย",
+        "detail": [
+          "ป้ายชี้เคาน์เตอร์หรือพื้นที่ดูแลของหาย",
+          "รับของหายที่ไหน",
+          "분실물 คือสิ่งของ ส่วน 분실물 센터 คือศูนย์ของหาย"
+        ]
+      },
+      "vi": {
+        "meaning": "Đồ thất lạc",
+        "detail": [
+          "Biển chỉ nơi xử lý đồ bị mất.",
+          "Nhận đồ thất lạc ở đâu?",
+          "분실물 là món đồ; 분실물 센터 là bộ phận đồ thất lạc."
+        ]
+      },
+      "id": {
+        "meaning": "Barang hilang",
+        "detail": [
+          "Papan menuju loket atau area penanganan barang hilang.",
+          "Di mana saya mengambil barang hilang?",
+          "분실물 adalah barangnya; 분실물 센터 adalah kantor barang hilang."
+        ]
+      },
+      "ja": {
+        "meaning": "忘れ物・落とし物",
+        "detail": [
+          "忘れ物を扱う窓口などの表示です。",
+          "忘れ物はどこで受け取りますか？",
+          "분실물は物、분실물 센터は取扱窓口です。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "失物",
+        "detail": [
+          "用于失物处理柜台或区域的指引。",
+          "在哪里领取失物？",
+          "분실물是物品，분실물 센터是失物服务处。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "失物",
+        "detail": [
+          "用於失物處理櫃檯或區域的指引。",
+          "在哪裡領取失物？",
+          "분실물是物品，분실물 센터是失物服務處。"
+        ]
+      },
+      "en": {
+        "meaning": "Lost property",
+        "detail": [
+          "Signs may point to a desk or area handling lost items.",
+          "Where can I collect lost property?",
+          "분실물 is a lost item; 분실물 센터 is a lost-property office."
+        ]
+      }
+    }
+  },
+  {
+    "id": "126",
+    "text": "남자",
+    "romanization": "namja",
+    "category": "notices",
+    "example": "남자 화장실은 어디예요?",
+    "exampleRomanization": "Namja hwajangsireun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Lalaki",
+        "detail": [
+          "Sa karatula ng palikuran, tumutukoy sa panlalaking pasilidad.",
+          "Nasaan ang palikuran ng lalaki?",
+          "Basahin kasama ng 화장실 at simbolo ng pasilidad."
+        ]
+      },
+      "th": {
+        "meaning": "ผู้ชาย",
+        "detail": [
+          "บนป้ายห้องน้ำระบุสิ่งอำนวยความสะดวกสำหรับผู้ชาย",
+          "ห้องน้ำชายอยู่ที่ไหน",
+          "อ่านคู่กับ 화장실 และสัญลักษณ์สถานที่"
+        ]
+      },
+      "vi": {
+        "meaning": "Nam",
+        "detail": [
+          "Trên biển nhà vệ sinh, chỉ khu dành cho nam.",
+          "Nhà vệ sinh nam ở đâu?",
+          "Đọc cùng 화장실 và biểu tượng cơ sở."
+        ]
+      },
+      "id": {
+        "meaning": "Pria",
+        "detail": [
+          "Pada papan toilet, menandai fasilitas pria.",
+          "Di mana toilet pria?",
+          "Baca bersama 화장실 dan simbol fasilitas."
+        ]
+      },
+      "ja": {
+        "meaning": "男性",
+        "detail": [
+          "トイレなどの男性用施設にあります。",
+          "男性用トイレはどこですか？",
+          "화장실や設備マークと合わせて読みましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "男性",
+        "detail": [
+          "在洗手间标志中表示男用设施。",
+          "男洗手间在哪里？",
+          "结合화장실和设施图标阅读。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "男性",
+        "detail": [
+          "在洗手間標誌中表示男用設施。",
+          "男洗手間在哪裡？",
+          "結合화장실和設施圖示閱讀。"
+        ]
+      },
+      "en": {
+        "meaning": "Men / male",
+        "detail": [
+          "On restroom signs, this word identifies men's facilities.",
+          "Where is the men's restroom?",
+          "남자 means a man or male. Read it with 화장실 and the facility symbols."
+        ]
+      }
+    }
+  },
+  {
+    "id": "127",
+    "text": "여자",
+    "romanization": "yeoja",
+    "category": "notices",
+    "example": "여자 화장실은 어디예요?",
+    "exampleRomanization": "Yeoja hwajangsireun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Babae",
+        "detail": [
+          "Sa karatula ng palikuran, tumutukoy sa pambabaeng pasilidad.",
+          "Nasaan ang palikuran ng babae?",
+          "Basahin ang buong karatula. Huwag umasa sa kulay lamang."
+        ]
+      },
+      "th": {
+        "meaning": "ผู้หญิง",
+        "detail": [
+          "บนป้ายห้องน้ำระบุสิ่งอำนวยความสะดวกสำหรับผู้หญิง",
+          "ห้องน้ำหญิงอยู่ที่ไหน",
+          "อ่านป้ายทั้งหมด อย่าใช้สีอย่างเดียวตัดสิน"
+        ]
+      },
+      "vi": {
+        "meaning": "Nữ",
+        "detail": [
+          "Trên biển nhà vệ sinh, chỉ khu dành cho nữ.",
+          "Nhà vệ sinh nữ ở đâu?",
+          "Đọc toàn bộ biển, không chỉ dựa vào màu sắc."
+        ]
+      },
+      "id": {
+        "meaning": "Wanita",
+        "detail": [
+          "Pada papan toilet, menandai fasilitas wanita.",
+          "Di mana toilet wanita?",
+          "Baca papan lengkap, bukan hanya warnanya."
+        ]
+      },
+      "ja": {
+        "meaning": "女性",
+        "detail": [
+          "トイレなどの女性用施設にあります。",
+          "女性用トイレはどこですか？",
+          "色だけで判断せず、文字と設備マークを確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "女性",
+        "detail": [
+          "在洗手间标志中表示女用设施。",
+          "女洗手间在哪里？",
+          "看完整标志，不要只靠颜色判断。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "女性",
+        "detail": [
+          "在洗手間標誌中表示女用設施。",
+          "女洗手間在哪裡？",
+          "看完整標誌，不要只靠顏色判斷。"
+        ]
+      },
+      "en": {
+        "meaning": "Women / female",
+        "detail": [
+          "On restroom signs, this word identifies women's facilities.",
+          "Where is the women's restroom?",
+          "여자 means a woman or female. Read the full sign, not only the color."
+        ]
+      }
+    }
+  },
+  {
+    "id": "128",
+    "text": "장애인",
+    "romanization": "jangaein",
+    "category": "notices",
+    "example": "장애인 화장실은 어디예요?",
+    "exampleRomanization": "Jangaein hwajangsireun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Taong may kapansanan",
+        "detail": [
+          "Bahagi ng label ng mga pasilidad na madaling ma-access.",
+          "Nasaan ang palikurang naa-access ng may kapansanan?",
+          "Tao ang tinutukoy ng salita. Ang buong 장애인 화장실 ang tumutukoy sa pasilidad."
+        ]
+      },
+      "th": {
+        "meaning": "คนพิการ",
+        "detail": [
+          "เป็นส่วนหนึ่งของชื่อสิ่งอำนวยความสะดวกที่เข้าถึงได้",
+          "ห้องน้ำสำหรับคนพิการอยู่ที่ไหน",
+          "คำนี้หมายถึงคน ทั้งวลี 장애인 화장실 หมายถึงห้องน้ำที่เข้าถึงได้"
+        ]
+      },
+      "vi": {
+        "meaning": "Người khuyết tật",
+        "detail": [
+          "Có trong tên các tiện ích hỗ trợ tiếp cận.",
+          "Nhà vệ sinh cho người khuyết tật ở đâu?",
+          "Từ này chỉ người. Cả cụm 장애인 화장실 chỉ nhà vệ sinh hỗ trợ tiếp cận."
+        ]
+      },
+      "id": {
+        "meaning": "Penyandang disabilitas",
+        "detail": [
+          "Bagian dari label fasilitas aksesibilitas.",
+          "Di mana toilet yang aksesibel?",
+          "Kata ini merujuk orang. Frasa 장애인 화장실 menandai toilet yang aksesibel."
+        ]
+      },
+      "ja": {
+        "meaning": "障害者",
+        "detail": [
+          "施設のバリアフリー表示の一部に使われます。",
+          "バリアフリートイレはどこですか？",
+          "人を表す語です。장애인 화장실という全体で対応トイレを示します。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "残障人士",
+        "detail": [
+          "出现在无障碍设施名称中。",
+          "无障碍洗手间在哪里？",
+          "这个词指人；장애인 화장실整个短语表示无障碍洗手间。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "身心障礙者",
+        "detail": [
+          "出現在無障礙設施名稱中。",
+          "無障礙洗手間在哪裡？",
+          "這個詞指人；장애인 화장실整個片語表示無障礙洗手間。"
+        ]
+      },
+      "en": {
+        "meaning": "Person with a disability",
+        "detail": [
+          "Facility signs use this as part of accessibility labels.",
+          "Where is the accessible restroom?",
+          "장애인 describes people. In 장애인 화장실, the whole label identifies an accessible restroom."
+        ]
+      }
+    }
+  },
+  {
+    "id": "129",
+    "text": "휠체어",
+    "romanization": "hwilcheeo",
+    "category": "notices",
+    "example": "휠체어를 빌릴 수 있어요?",
+    "exampleRomanization": "Hwilcheeoreul billil su isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Wheelchair",
+        "detail": [
+          "Maaaring tumukoy ang karatula sa ruta o pagpapahiram.",
+          "Maaari bang humiram ng wheelchair?",
+          "Suriin kung ruta, paradahan, o pagpapahiram ang tinutukoy."
+        ]
+      },
+      "th": {
+        "meaning": "รถเข็นผู้พิการ",
+        "detail": [
+          "ป้ายอาจบอกเส้นทางหรือบริการยืม",
+          "ยืมรถเข็นผู้พิการได้ไหม",
+          "ตรวจว่าป้ายบอกเส้นทาง ที่จอด หรือจุดให้ยืม"
+        ]
+      },
+      "vi": {
+        "meaning": "Xe lăn",
+        "detail": [
+          "Biển có thể chỉ tuyến tiếp cận hoặc dịch vụ cho mượn.",
+          "Có thể mượn xe lăn không?",
+          "Kiểm tra biển chỉ đường đi, chỗ đỗ hay nơi cho mượn."
+        ]
+      },
+      "id": {
+        "meaning": "Kursi roda",
+        "detail": [
+          "Papan dapat menunjukkan rute atau layanan peminjaman.",
+          "Bisakah saya meminjam kursi roda?",
+          "Periksa apakah papan menunjuk rute, tempat parkir, atau peminjaman."
+        ]
+      },
+      "ja": {
+        "meaning": "車いす",
+        "detail": [
+          "施設内の経路や貸出サービスの表示です。",
+          "車いすを借りられますか？",
+          "経路、駐車区画、貸出のどれを示すか確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "轮椅",
+        "detail": [
+          "可能标注通行路线或租借服务。",
+          "可以借轮椅吗？",
+          "确认标志指路线、停车位还是租借服务。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "輪椅",
+        "detail": [
+          "可能標註通行路線或租借服務。",
+          "可以借輪椅嗎？",
+          "確認標誌指路線、停車位還是租借服務。"
+        ]
+      },
+      "en": {
+        "meaning": "Wheelchair",
+        "detail": [
+          "Facility signs may show wheelchair routes or rental services.",
+          "Can I borrow a wheelchair?",
+          "휠체어 names the equipment. Check whether the sign marks a route, parking space, or rental service."
+        ]
+      }
+    }
+  },
+  {
+    "id": "130",
+    "text": "수유실",
+    "romanization": "suyusil",
+    "category": "notices",
+    "example": "수유실은 어디예요?",
+    "exampleRomanization": "Suyusireun eodiyeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Silid sa pagpapasuso",
+        "detail": [
+          "Itinuturo ang silid para sa pagpapakain ng sanggol.",
+          "Nasaan ang silid sa pagpapasuso?",
+          "수유 ay pagpapakain ng sanggol; 실 ay silid. Basahin ang tuntunin sa paggamit."
+        ]
+      },
+      "th": {
+        "meaning": "ห้องให้นมบุตร",
+        "detail": [
+          "ชี้ห้องสำหรับให้นมทารก",
+          "ห้องให้นมบุตรอยู่ที่ไหน",
+          "수유 คือการให้นมทารก 실 คือห้อง อ่านข้อกำหนดการใช้ด้วย"
+        ]
+      },
+      "vi": {
+        "meaning": "Phòng cho bé bú",
+        "detail": [
+          "Biển chỉ phòng cho trẻ nhỏ bú.",
+          "Phòng cho bé bú ở đâu?",
+          "수유 là cho bé bú; 실 là phòng. Xem nội quy sử dụng."
+        ]
+      },
+      "id": {
+        "meaning": "Ruang menyusui",
+        "detail": [
+          "Menunjukkan ruangan untuk memberi susu kepada bayi.",
+          "Di mana ruang menyusui?",
+          "수유 berarti memberi susu bayi; 실 berarti ruang. Baca aturan penggunaannya."
+        ]
+      },
+      "ja": {
+        "meaning": "授乳室",
+        "detail": [
+          "赤ちゃんに授乳する部屋の表示です。",
+          "授乳室はどこですか？",
+          "수유は授乳、실は部屋。利用案内も確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "哺乳室",
+        "detail": [
+          "指向为婴儿喂奶的房间。",
+          "哺乳室在哪里？",
+          "수유是哺乳，실是房间；也要看使用说明。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "哺乳室",
+        "detail": [
+          "指向為嬰兒餵奶的房間。",
+          "哺乳室在哪裡？",
+          "수유是哺乳，실是房間；也要看使用說明。"
+        ]
+      },
+      "en": {
+        "meaning": "Nursing room",
+        "detail": [
+          "This sign points to a room for feeding a baby.",
+          "Where is the nursing room?",
+          "수유 means feeding a baby; 실 means room. Check the facility's usage notice."
+        ]
+      }
+    }
+  },
+  {
+    "id": "131",
+    "text": "유모차",
+    "romanization": "yumocha",
+    "category": "notices",
+    "example": "유모차를 빌릴 수 있어요?",
+    "exampleRomanization": "Yumochareul billil su isseoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Stroller",
+        "detail": [
+          "Maaaring ipakita sa pasilidad ang pagpapahiram o daanan ng stroller.",
+          "Maaari bang humiram ng stroller?",
+          "Suriin kung pagpapahiram o pinapayagang daanan ang tinutukoy."
+        ]
+      },
+      "th": {
+        "meaning": "รถเข็นเด็ก",
+        "detail": [
+          "สถานที่ท่องเที่ยวอาจมีป้ายจุดยืมหรือเส้นทาง",
+          "ยืมรถเข็นเด็กได้ไหม",
+          "ตรวจว่าป้ายหมายถึงการยืมหรือการผ่านเข้าได้"
+        ]
+      },
+      "vi": {
+        "meaning": "Xe đẩy em bé",
+        "detail": [
+          "Tiện ích du lịch có thể chỉ nơi cho mượn hoặc đường đi.",
+          "Có thể mượn xe đẩy em bé không?",
+          "Xem biển nói về cho mượn hay lối đi được phép."
+        ]
+      },
+      "id": {
+        "meaning": "Kereta bayi",
+        "detail": [
+          "Papan fasilitas wisata dapat menunjukkan peminjaman atau jalur akses.",
+          "Bisakah saya meminjam kereta bayi?",
+          "Periksa apakah label mengacu pada peminjaman atau akses."
+        ]
+      },
+      "ja": {
+        "meaning": "ベビーカー",
+        "detail": [
+          "観光施設などの貸出や通行案内にあります。",
+          "ベビーカーを借りられますか？",
+          "貸出か、通行の案内かを周囲の表示で確認しましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "婴儿车",
+        "detail": [
+          "游客设施会标注租借或通行路线。",
+          "可以借婴儿车吗？",
+          "结合周围提示判断是租借还是通行说明。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "嬰兒車",
+        "detail": [
+          "遊客設施會標註租借或通行路線。",
+          "可以借嬰兒車嗎？",
+          "結合周圍提示判斷是租借還是通行說明。"
+        ]
+      },
+      "en": {
+        "meaning": "Stroller",
+        "detail": [
+          "Visitor facilities may label stroller rental or access routes.",
+          "Can I borrow a stroller?",
+          "유모차 is a stroller. Check whether the label refers to rental or access."
+        ]
+      }
+    }
+  },
+  {
+    "id": "132",
+    "text": "재활용",
+    "romanization": "jaehwaryong",
+    "category": "notices",
+    "example": "재활용 쓰레기는 어디에 버려요?",
+    "exampleRomanization": "Jaehwaryong sseuregineun eodie beoryeoyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Pagre-recycle",
+        "detail": [
+          "Makikita sa lalagyan at gabay ng pagtatapon.",
+          "Saan itatapon ang basurang puwedeng i-recycle?",
+          "Basahin ang uri ng materyal sa bawat lalagyan. Hindi lahat ng bagay ay puwede roon."
+        ]
+      },
+      "th": {
+        "meaning": "รีไซเคิล",
+        "detail": [
+          "พบที่ถังและคำแนะนำจัดการขยะ",
+          "ทิ้งขยะรีไซเคิลที่ไหน",
+          "อ่านประเภทวัสดุบนแต่ละถัง ไม่ใช่ทุกสิ่งจะใส่ได้"
+        ]
+      },
+      "vi": {
+        "meaning": "Tái chế",
+        "detail": [
+          "Có trên thùng và hướng dẫn xử lý rác.",
+          "Bỏ rác tái chế ở đâu?",
+          "Đọc nhãn vật liệu trên từng thùng. Không phải mọi vật đều bỏ vào được."
+        ]
+      },
+      "id": {
+        "meaning": "Daur ulang",
+        "detail": [
+          "Ada pada wadah dan petunjuk pengelolaan sampah.",
+          "Di mana membuang sampah daur ulang?",
+          "Baca label bahan di tiap wadah. Tidak semua benda boleh dimasukkan."
+        ]
+      },
+      "ja": {
+        "meaning": "リサイクル",
+        "detail": [
+          "回収箱やごみの案内で見かけます。",
+          "リサイクルごみはどこに捨てますか？",
+          "各回収箱の素材表示も読みましょう。何でも入れられるわけではありません。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "回收利用",
+        "detail": [
+          "出现在回收桶和垃圾处理说明上。",
+          "可回收垃圾扔在哪里？",
+          "要看各桶的材料分类，不是所有物品都能投入。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "回收再利用",
+        "detail": [
+          "出現在回收桶和垃圾處理說明上。",
+          "可回收垃圾丟在哪裡？",
+          "要看各桶的材質分類，不是所有物品都能投入。"
+        ]
+      },
+      "en": {
+        "meaning": "Recycling",
+        "detail": [
+          "This word appears on recycling bins and waste instructions.",
+          "Where do I put recyclable waste?",
+          "Read the material labels on each bin. 재활용 does not mean every object belongs in it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "133",
+    "text": "분리수거",
+    "romanization": "bullisugeo",
+    "category": "notices",
+    "example": "여기에서 분리수거해요?",
+    "exampleRomanization": "Yeogieseo bullisugeohaeyo?",
+    "locales": {
+      "fil": {
+        "meaning": "Paghihiwalay ng basura",
+        "detail": [
+          "Pabatid na paghiwalayin ang basura para kolektahin.",
+          "Dito ba pinaghihiwalay ang basura?",
+          "Sundin ang label at tuntunin sa lugar na iyon."
+        ]
+      },
+      "th": {
+        "meaning": "แยกขยะ",
+        "detail": [
+          "ประกาศให้แยกขยะเพื่อเก็บรวบรวม",
+          "แยกขยะตรงนี้ใช่ไหม",
+          "ทำตามป้ายประเภทและคำแนะนำที่จุดทิ้งขยะนั้น"
+        ]
+      },
+      "vi": {
+        "meaning": "Phân loại rác",
+        "detail": [
+          "Thông báo yêu cầu tách rác để thu gom.",
+          "Phân loại rác ở đây phải không?",
+          "Làm theo nhãn và hướng dẫn tại điểm thu gom đó."
+        ]
+      },
+      "id": {
+        "meaning": "Pemilahan sampah",
+        "detail": [
+          "Pemberitahuan meminta sampah dipisahkan untuk pengumpulan.",
+          "Apakah sampah dipilah di sini?",
+          "Ikuti label dan petunjuk di titik pengumpulan tersebut."
+        ]
+      },
+      "ja": {
+        "meaning": "分別回収",
+        "detail": [
+          "ごみを分けて出す案内に使われます。",
+          "ここで分別回収しますか？",
+          "その場所の分類表示と捨て方に従いましょう。"
+        ]
+      },
+      "zh-Hans": {
+        "meaning": "分类回收",
+        "detail": [
+          "要求分类投放垃圾的告示用语。",
+          "在这里分类回收吗？",
+          "按照当地这个投放点的标签和说明分类。"
+        ]
+      },
+      "zh-Hant": {
+        "meaning": "分類回收",
+        "detail": [
+          "要求分類投放垃圾的告示用語。",
+          "在這裡分類回收嗎？",
+          "按照這個投放點的標籤和說明分類。"
+        ]
+      },
+      "en": {
+        "meaning": "Waste sorting",
+        "detail": [
+          "This notice asks users to separate waste for collection.",
+          "Do we sort waste here?",
+          "분리수거 is sorting for collection. Follow the labels and instructions at that location."
+        ]
+      }
+    }
+  }
+]

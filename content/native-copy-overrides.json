@@ -1,0 +1,127 @@
+{
+  "0": {
+    "en": {
+      "context": "A casual place for quick, affordable Korean meals such as gimbap, tteokbokki (spicy rice cakes), or noodles. These can be full meals, not just snacks.",
+      "exampleMeaning": "Let’s go to a bunsik place.",
+      "readingTip": "분식집 means a shop serving this style of food. 분식 on a storefront describes the food, not a shop selling packaged snacks."
+    },
+    "ja": {
+      "context": "キンパやトッポッキ（辛い餅料理）、麺類などを気軽に食べられるお店です。おやつだけでなく、食事にも利用します。",
+      "readingTip": "분식집は、このような料理を出すお店のことです。看板には분식だけの場合もあります。日本のお菓子屋さんとは異なります。"
+    }
+  },
+  "19": {
+    "en": {
+      "meaning": "Laundry / dry cleaner",
+      "context": "A shop where staff clean your clothes, often by dry cleaning. Check the services offered; a self-service laundromat is usually marked 코인세탁 or 셀프빨래방."
+    }
+  },
+  "47": {
+    "en": {
+      "meaning": "Closed / day off",
+      "readingTip": "휴무 means the business is taking a day off. 정기휴무 is a regular closing day; 준비 중 usually means a shorter pause in service."
+    },
+    "ja": {
+      "meaning": "休業・店休日",
+      "context": "お店が休みであることを知らせる表示です。毎週決まった休みの場合も、臨時の休みの場合もあります。",
+      "readingTip": "정기휴무は定休日です。휴무だけでは定休日とは限りません。日付や曜日も確認しましょう。"
+    }
+  },
+  "51": {
+    "en": {
+      "meaning": "Fee required"
+    }
+  },
+  "56": {
+    "en": {
+      "exampleMeaning": "Please show me the way."
+    }
+  },
+  "67": {
+    "en": {
+      "context": "A self-service label: help yourself to the water or utensils, or use the machine indicated. It applies to the item or service beside the label.",
+      "readingTip": "셀프 is shortened from self-service. 물은 셀프 means you get your own water; it does not mean the water is free unless that is stated."
+    },
+    "ja": {
+      "context": "水や食器は自分で取る、注文は端末で行うなど、表示されたサービスを自分で利用する案内です。",
+      "readingTip": "물은 셀프なら、水は自分で取りに行きます。何が対象かを確認しましょう。無料という意味ではありません。"
+    }
+  },
+  "77": {
+    "en": {
+      "meaning": "Where to get off",
+      "exampleMeaning": "Is this where we get off?"
+    }
+  },
+  "113": {
+    "en": {
+      "context": "A tax-refund service for eligible purchases. A participating shop or refund counter may display this label.",
+      "readingTip": "세금 환급 is a refund of tax, not a refund for returning a product (환불). The label alone does not confirm that your purchase qualifies."
+    },
+    "ja": {
+      "meaning": "税金の払い戻し",
+      "context": "対象となる買い物で、税金の払い戻し（タックスリファンド）を受けるサービスです。対応店舗や窓口に表示されます。",
+      "exampleMeaning": "税金の払い戻しは受けられますか？",
+      "readingTip": "商品を返品したときの返金（환불）とは別です。この表示だけで自分の買い物が対象になるとは限らないので、利用条件を確認しましょう。"
+    }
+  },
+  "119": {
+    "en": {
+      "context": "Take a numbered slip from the machine and wait until your number is called or displayed. Common at banks, service counters, and some restaurants.",
+      "readingTip": "번호표 is a ticket for your turn in a queue, not a travel ticket. 뽑다 here means to take a ticket from the dispenser."
+    },
+    "ja": {
+      "context": "銀行や受付などで、自分の順番を待つための番号付きの券です。発券機で取り、番号が呼ばれるか表示されるまで待ちます。",
+      "readingTip": "번호표を 뽑다は「整理券を取る」という意味です。乗車券（승차권）ではありません。"
+    }
+  },
+  "130": {
+    "en": {
+      "meaning": "Baby feeding room",
+      "exampleMeaning": "Where is the baby feeding room?",
+      "readingTip": "수유실 is a room for feeding a baby, not a medical nursing station. Check the facility notice for who can use it."
+    }
+  },
+  "4": {
+    "ja": {
+      "exampleMeaning": "料理がおいしいです。"
+    }
+  },
+  "8": {
+    "ja": {
+      "exampleMeaning": "注文します。"
+    }
+  },
+  "58": {
+    "ja": {
+      "meaning": "待機・順番待ち",
+      "exampleMeaning": "ここで待てばいいですか？"
+    }
+  },
+  "66": {
+    "ja": {
+      "exampleMeaning": "この料理は売り切れですか？"
+    }
+  },
+  "73": {
+    "ja": {
+      "meaning": "交通系カード",
+      "context": "バスや地下鉄などで使うカードの案内です。販売場所やチャージ機などで見かけます。"
+    }
+  },
+  "87": {
+    "ja": {
+      "exampleMeaning": "ホテルまでお願いします。"
+    }
+  },
+  "117": {
+    "ja": {
+      "meaning": "パスポート（旅券）"
+    }
+  },
+  "133": {
+    "ja": {
+      "exampleMeaning": "ここでごみを分別して出すのですか？"
+    }
+  }
+}

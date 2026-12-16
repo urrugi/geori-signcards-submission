@@ -1,0 +1,17 @@
+/* Swipe feedback: preserve vertical scrolling and make self-rating explicit. */
+.card-area{touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;transition:transform .18s ease-out}
+.card-area.dragging{cursor:grabbing;transition:none}
+.card-surface{position:relative;transition:border-color .12s,box-shadow .12s}
+.card-area .photo button{cursor:inherit;touch-action:pan-y}
+.card-area[data-swipe] .card-surface::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:1}
+.card-area[data-swipe="got"] .card-surface{border-color:#15803d;box-shadow:0 0 0 3px #15803d}
+.card-area[data-swipe="got"] .card-surface::after{background:rgb(22 163 74 / var(--swipe-opacity,.14))}
+.card-area[data-swipe="again"] .card-surface{border-color:#c2410c;box-shadow:0 0 0 3px #c2410c}
+.card-area[data-swipe="again"] .card-surface::after{background:rgb(234 88 12 / var(--swipe-opacity,.14))}
+.drag-label{position:absolute;top:18px;left:16px;right:16px;max-width:calc(100% - 32px);width:fit-content;padding:10px 16px;border:3px solid #15803d;border-radius:8px;background:#dcfce7;color:#14532d;transform:none;font-size:clamp(17px,4vw,23px);line-height:1.45;font-weight:900;z-index:3;pointer-events:none;box-shadow:0 4px 14px #18223025;overflow-wrap:anywhere}
+.card-area[data-swipe="again"] .drag-label{left:auto;border-color:#c2410c;background:#ffedd5;color:#9a3412}
+.card-area[data-swipe="locked"] .drag-label{border-color:#5b6472;background:#f6f2e8;color:#182230;font-size:16px}
+.card-area[data-swipe-ready="true"] .drag-label{box-shadow:0 0 0 3px #fff,0 5px 18px #18223035}
+.swipe-hint.locked{display:block;text-align:center;font-size:12px;line-height:1.6}
+.swipe-hint .swipe-again{color:#9a3412;font-weight:800}
+.swipe-hint .swipe-got{color:#15803d;font-weight:800}

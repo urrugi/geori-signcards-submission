@@ -1,0 +1,166 @@
+인분|check|Servings|～人前（料理の量を数える単位）|份数|份數|Bilang ng serving|Số suất ăn|Jumlah porsi|จำนวนที่เสิร์ฟ
+공깃밥|please|A bowl of plain rice|白ご飯（単品）|单点米饭|單點白飯|Isang mangkok ng kanin|Một bát cơm trắng gọi riêng|Semangkuk nasi putih terpisah|ข้าวสวยหนึ่งถ้วยที่สั่งแยก
+곱빼기|please|A larger portion|大盛り|加大份|加大份|Mas malaking serving|Phần lớn hơn|Porsi besar|พิเศษเพิ่มปริมาณ
+추가 주문|notice|Additional order|追加注文|追加点餐|追加點餐|Dagdag na order|Gọi thêm món|Pesanan tambahan|สั่งอาหารเพิ่ม
+반찬|have|Side dishes|おかず|小菜|小菜|Mga side dish|Món ăn kèm|Lauk pendamping|เครื่องเคียง
+원산지|check|Country or region of origin|原産地|原产地|原產地|Pinagmulan ng sangkap|Xuất xứ nguyên liệu|Asal bahan makanan|แหล่งที่มาของวัตถุดิบ
+매장 이용|notice|Dine-in|店内利用|堂食|內用|Kakain sa loob|Dùng tại quán|Makan di tempat|รับประทานที่ร้าน
+식사|have|A meal|食事|正餐|正餐|Pagkain|Bữa ăn|Makanan utama|อาหารมื้อหลัก
+후식|have|Dessert after a meal|食後のデザート|餐后甜点|餐後甜點|Panghimagas|Món tráng miệng|Hidangan penutup|ของหวานหลังอาหาร
+음료|have|Drinks|飲み物|饮料|飲料|Mga inumin|Đồ uống|Minuman|เครื่องดื่ม
+탄산음료|have|Soft drinks|炭酸飲料|碳酸饮料|碳酸飲料|Mga soft drink|Nước ngọt có ga|Minuman bersoda|น้ำอัดลม
+생수|please|Bottled drinking water|ミネラルウォーター|瓶装饮用水|瓶裝飲用水|Bottled water|Nước uống đóng chai|Air minum kemasan|น้ำดื่มบรรจุขวด
+얼음|please|Ice|氷|冰块|冰塊|Yelo|Đá lạnh|Es batu|น้ำแข็ง
+따뜻한|notice|Hot or warm|温かい|热的|熱的|Mainit|Nóng hoặc ấm|Hangat atau panas|ร้อนหรืออุ่น
+차가운|notice|Cold|冷たい|冷的|冰的|Malamig|Lạnh|Dingin|เย็น
+설탕|have|Sugar|砂糖|糖|糖|Asukal|Đường|Gula|น้ำตาล
+시럽|have|Syrup|シロップ|糖浆|糖漿|Syrup|Si rô|Sirup|ไซรัป
+빨대|please|A drinking straw|ストロー|吸管|吸管|Straw|Ống hút|Sedotan|หลอดดูด
+냅킨|please|A napkin|紙ナプキン|餐巾纸|餐巾紙|Paper napkin|Khăn giấy ăn|Tisu makan|กระดาษเช็ดปาก
+일회용품|notice|Disposable items|使い捨て用品|一次性用品|一次性用品|Mga gamit na isang beses lang ginagamit|Đồ dùng một lần|Perlengkapan sekali pakai|ของใช้ครั้งเดียว
+소스|have|Sauce|ソース|酱料|醬料|Sarsa|Nước xốt|Saus|ซอส
+덜 맵게|notice|Less spicy|辛さ控えめ|少辣|少辣|Bawasan ang anghang|Ít cay hơn|Kurangi pedasnya|เผ็ดน้อยลง
+맵기 조절|notice|Adjustable spice level|辛さの調整|调整辣度|調整辣度|Puwedeng baguhin ang anghang|Điều chỉnh độ cay|Tingkat pedas bisa disesuaikan|ปรับระดับความเผ็ด
+고수|contains|Cilantro|パクチー|香菜|香菜|Wansoy|Rau mùi|Daun ketumbar|ผักชี
+마늘|contains|Garlic|ニンニク|蒜|蒜|Bawang|Tỏi|Bawang putih|กระเทียม
+양파|contains|Onion|タマネギ|洋葱|洋蔥|Sibuyas|Hành tây|Bawang bombai|หัวหอมใหญ่
+대두|contains|Soybeans|大豆|大豆|大豆|Soybeans|Đậu nành|Kedelai|ถั่วเหลือง
+조개류|contains|Shellfish|貝類|贝类|貝類|Mga kabibe at tahong|Các loại động vật có vỏ như nghêu sò|Kerang-kerangan|หอยชนิดต่าง ๆ
+오징어|contains|Squid|イカ|鱿鱼|魷魚|Pusit|Mực|Cumi-cumi|ปลาหมึก
+김치|please|Kimchi|キムチ|泡菜|韓式泡菜|Kimchi|Kim chi|Kimchi|กิมจิ
+비빔밥|please|Bibimbap|ビビンバ|拌饭|韓式拌飯|Bibimbap|Cơm trộn Hàn Quốc|Bibimbap|บิบิมบับ
+불고기|please|Bulgogi|プルコギ|韩式腌烤肉|韓式醃烤肉|Bulgogi|Thịt ướp kiểu bulgogi|Bulgogi|พุลโกกิ
+삼겹살|please|Pork belly|豚バラ肉|五花肉|五花肉|Liempo|Thịt ba chỉ heo|Daging perut babi|หมูสามชั้น
+갈비|please|Ribs|カルビ（あばら肉）|排骨|排骨|Tadyang|Sườn|Iga|ซี่โครง
+순두부|please|Soft tofu|おぼろ豆腐|嫩豆腐|嫩豆腐|Malambot na tokwa|Đậu phụ mềm|Tahu sutra|เต้าหู้อ่อน
+된장찌개|please|Soybean paste stew|テンジャンチゲ|大酱汤|韓式大醬鍋|Nilagang may soybean paste|Canh tương đậu Hàn Quốc|Sup pasta kedelai Korea|แกงเต้าเจี้ยวเกาหลี
+냉면|please|Cold noodles|冷麺|冷面|韓式冷麵|Malamig na noodles|Mì lạnh Hàn Quốc|Mi dingin Korea|บะหมี่เย็นเกาหลี
+만두|please|Korean dumplings|韓国の餃子|韩式饺子|韓式餃子|Korean dumplings|Bánh mandu|Pangsit Korea|เกี๊ยวเกาหลี
+떡볶이|please|Tteokbokki|トッポッキ|炒年糕|辣炒年糕|Tteokbokki|Bánh gạo xốt tteokbokki|Tteokbokki|ต็อกบกกี
+튀김|please|Fried snacks|揚げ物|油炸小吃|炸物|Mga pritong meryenda|Đồ chiên|Gorengan|ของทอด
+죽|please|Rice porridge|おかゆ|粥|粥|Lugaw|Cháo|Bubur nasi|โจ๊ก
+국물|have|Broth|スープ・汁|汤汁|湯汁|Sabaw|Nước dùng|Kuah|น้ำซุป
+1인 1메뉴|notice|One menu item per person|１人１品の注文|每人至少点一份|每人至少點一份|Isang order bawat tao|Mỗi người gọi ít nhất một món|Satu menu per orang|หนึ่งคนสั่งอย่างน้อยหนึ่งรายการ
+식수|where|Drinking water|飲料水|饮用水|飲用水|Tubig na maiinom|Nước uống|Air layak minum|น้ำดื่ม
+식기 반납|notice|Return used dishes|食器返却|归还餐具|餐具回收|Ibalik ang pinagkainan|Trả khay và bát đĩa|Kembalikan peralatan makan|คืนภาชนะที่ใช้แล้ว
+급행|notice|Express service|急行|快车|快車|Express na tren|Tàu nhanh dừng ít ga|Kereta ekspres|รถด่วน
+일반|notice|Regular service|一般・各駅停車|普通车|普通車|Regular na serbisyo|Tuyến thường|Layanan reguler|บริการปกติ
+막차|check|Last service of the day|終電・最終便|末班车|末班車|Huling biyahe|Chuyến cuối trong ngày|Keberangkatan terakhir|เที่ยวสุดท้าย
+첫차|check|First service of the day|始発・最初の便|首班车|首班車|Unang biyahe|Chuyến đầu trong ngày|Keberangkatan pertama|เที่ยวแรก
+종점|where|Last stop|終点|终点站|終點站|Huling hintuan|Điểm cuối tuyến|Pemberhentian terakhir|ป้ายปลายทาง
+다음 역|check|Next station|次の駅|下一站|下一站|Susunod na istasyon|Ga tiếp theo|Stasiun berikutnya|สถานีถัดไป
+이번 역|check|This station|この駅|本站|本站|Kasalukuyang istasyon|Ga hiện tại|Stasiun ini|สถานีนี้
+상행|notice|Upbound direction|上り方面|上行方向|上行方向|Direksiyong upbound|Chiều lên tuyến|Arah hulu jalur|ขาขึ้นตามการกำหนดของสาย
+하행|notice|Downbound direction|下り方面|下行方向|下行方向|Direksiyong downbound|Chiều xuống tuyến|Arah hilir jalur|ขาล่องตามการกำหนดของสาย
+지연|notice|Delay|遅延|延误|誤點|Naantala ang biyahe|Chậm chuyến|Keterlambatan|ล่าช้า
+운행 중지|notice|Service suspended|運行停止|暂停运营|暫停行駛|Suspendido ang biyahe|Tạm ngừng chạy|Layanan dihentikan sementara|หยุดให้บริการชั่วคราว
+도보|notice|On foot|徒歩|步行|步行|Lakad|Đi bộ|Berjalan kaki|เดินเท้า
+횡단보도|where|Pedestrian crossing|横断歩道|人行横道|行人穿越道|Tawiran|Vạch qua đường|Penyeberangan pejalan kaki|ทางม้าลาย
+일방통행|notice|One-way traffic|一方通行|单行道|單行道|One-way na daan|Đường một chiều|Jalan satu arah|เดินรถทางเดียว
+공항철도|where|Airport railroad|空港鉄道|机场铁路|機場鐵路|Tren papuntang paliparan|Đường sắt sân bay|Kereta bandara|รถไฟสนามบิน
+공항버스|where|Airport bus|空港バス|机场巴士|機場巴士|Bus papuntang paliparan|Xe buýt sân bay|Bus bandara|รถบัสสนามบิน
+고속버스|where|Express intercity bus|高速バス|高速巴士|高速巴士|Express bus sa malalayong lungsod|Xe khách cao tốc|Bus antarkota ekspres|รถโดยสารระหว่างเมืองแบบด่วน
+시외버스|where|Intercity bus|市外バス|城际巴士|市外巴士|Bus sa pagitan ng mga lungsod|Xe khách liên tỉnh|Bus antarkota|รถโดยสารระหว่างเมือง
+시내버스|where|City bus|市内バス|市内公交车|市區公車|Bus sa loob ng lungsod|Xe buýt nội thành|Bus dalam kota|รถโดยสารในเมือง
+승차|notice|Boarding|乗車|上车|上車|Pagsakay|Lên xe|Naik kendaraan|ขึ้นรถ
+하차|notice|Getting off|降車|下车|下車|Pagbaba|Xuống xe|Turun kendaraan|ลงรถ
+교통약자석|notice|Priority seat|優先席|优先座|優先席|Prayoridad na upuan|Ghế ưu tiên|Tempat duduk prioritas|ที่นั่งสำหรับผู้ที่ต้องการความช่วยเหลือ
+임산부 배려석|notice|Seat reserved for pregnant passengers|妊婦への配慮席|孕妇爱心座|孕婦優先座|Upuan para sa buntis|Ghế dành cho phụ nữ mang thai|Kursi untuk ibu hamil|ที่นั่งสำหรับหญิงตั้งครรภ์
+노선도|where|Route map|路線図|线路图|路線圖|Mapa ng ruta|Sơ đồ tuyến|Peta rute|แผนผังเส้นทาง
+운임|check|Fare|運賃|票价|票價|Pamasahe|Giá vé|Tarif perjalanan|ค่าโดยสาร
+정차|notice|Stops here|停車|停车停靠|停靠|Humihinto rito|Có dừng tại đây|Berhenti di sini|จอดรับส่ง
+무정차|notice|Does not stop|通過・停車なし|不停站|不停靠|Hindi humihinto|Không dừng|Tidak berhenti|ไม่จอด
+반대편|where|Opposite side|反対側|另一侧|另一側|Kabilang panig|Phía đối diện|Sisi seberang|ฝั่งตรงข้าม
+건너편|where|Across the street|向かい側|马路对面|馬路對面|Sa kabila ng kalye|Bên kia đường|Seberang jalan|อีกฝั่งของถนน
+직진|notice|Go straight|直進|直行|直行|Diretso|Đi thẳng|Lurus|ตรงไป
+좌회전|notice|Turn left|左折|左转|左轉|Kumaliwa|Rẽ trái|Belok kiri|เลี้ยวซ้าย
+우회전|notice|Turn right|右折|右转|右轉|Kumanan|Rẽ phải|Belok kanan|เลี้ยวขวา
+보행자|notice|Pedestrians|歩行者|行人|行人|Mga naglalakad|Người đi bộ|Pejalan kaki|คนเดินเท้า
+발권|where|Ticket issuing|発券|取票出票|取票開票|Pagkuha ng tiket|Xuất vé|Penerbitan tiket|ออกตั๋ว
+승차 위치|where|Boarding location|乗車位置|上车位置|上車位置|Lugar ng pagsakay|Vị trí lên xe|Lokasi naik kendaraan|จุดขึ้นรถ
+정가|check|Regular price|定価|原价|原價|Regular na presyo|Giá niêm yết|Harga normal|ราคาปกติ
+특가|check|Special price|特別価格|特价|特價|Espesyal na presyo|Giá ưu đãi|Harga khusus|ราคาพิเศษ
+묶음 할인|notice|Bundle discount|まとめ買い割引|组合优惠|組合優惠|Diskuwento sa magkakasamang bilihin|Giảm giá khi mua theo bộ|Diskon paket|ส่วนลดเมื่อซื้อเป็นชุด
+별도 구매|notice|Sold separately|別売り|另行购买|另購|Hiwalay na binibili|Mua riêng|Dijual terpisah|ซื้อแยกต่างหาก
+교환 불가|notice|Exchanges not accepted|交換不可|不予换货|恕不換貨|Hindi puwedeng palitan|Không được đổi hàng|Tidak dapat ditukar|ไม่รับเปลี่ยนสินค้า
+봉투|please|A bag|袋|袋子|袋子|Supot|Túi đựng|Kantong|ถุง
+쇼핑백|please|A shopping bag|ショッピングバッグ|购物袋|購物袋|Shopping bag|Túi mua sắm|Tas belanja|ถุงช้อปปิ้ง
+사이즈|check|Size|サイズ|尺码|尺寸|Sukat|Kích cỡ|Ukuran|ขนาด
+탈의실|where|Fitting room|試着室|试衣间|試衣間|Fitting room|Phòng thử đồ|Kamar pas|ห้องลองเสื้อ
+시착|notice|Trying on clothes|試着|试穿|試穿|Pagsukat ng damit|Thử đồ|Mencoba pakaian|ลองสวม
+재고|check|Stock availability|在庫|库存|庫存|Natitirang stock|Hàng còn trong kho|Stok barang|สินค้าคงเหลือ
+진열 상품|notice|Display item|展示品|展示品|展示品|Display na produkto|Hàng trưng bày|Barang pajangan|สินค้าตัวโชว์
+새 상품|notice|New unused item|新品|全新商品|全新商品|Bagong hindi pa nagamit na produkto|Sản phẩm mới chưa sử dụng|Barang baru belum dipakai|สินค้าใหม่ที่ยังไม่ผ่านการใช้งาน
+품절 임박|notice|Almost sold out|まもなく売り切れ|即将售罄|即將售罄|Malapit nang maubos|Sắp hết hàng|Stok hampir habis|สินค้าใกล้หมด
+현금만 가능|notice|Cash only|現金のみ|仅收现金|只收現金|Cash lang|Chỉ nhận tiền mặt|Hanya tunai|รับเฉพาะเงินสด
+카드 결제 가능|notice|Card payments accepted|カード払い可|可刷卡|可刷卡|Tumatanggap ng card|Có thể thanh toán bằng thẻ|Menerima pembayaran kartu|ชำระด้วยบัตรได้
+간편 결제|notice|Mobile or quick payment|スマホなどの簡単決済|便捷支付|行動便捷支付|Mobile o quick payment|Thanh toán nhanh qua ứng dụng|Pembayaran cepat atau digital|การชำระเงินผ่านแอปหรือแบบรวดเร็ว
+부가세 포함|notice|VAT included|付加価値税込み|含增值税|含加值稅|Kasama ang VAT|Đã gồm thuế giá trị gia tăng|Termasuk PPN|รวมภาษีมูลค่าเพิ่ม
+면세점|where|Duty-free shop|免税店|免税店|免稅店|Duty-free shop|Cửa hàng miễn thuế|Toko bebas bea|ร้านค้าปลอดภาษี
+환급 창구|where|Refund counter|払い戻し窓口|退税退款柜台|退稅退款櫃檯|Counter ng refund|Quầy hoàn tiền hoặc hoàn thuế|Loket pengembalian dana|เคาน์เตอร์คืนเงินหรือคืนภาษี
+구매 한도|check|Purchase limit|購入上限|购买限额|購買限額|Limitasyon sa pagbili|Hạn mức mua hàng|Batas pembelian|วงเงินหรือจำนวนที่ซื้อได้
+구매 영수증|please|Purchase receipt|購入レシート|购物小票|購買收據|Resibo ng binili|Hóa đơn mua hàng|Struk pembelian|ใบเสร็จการซื้อสินค้า
+포장비|check|Packaging fee|包装料金|包装费|包裝費|Bayad sa pagbalot|Phí đóng gói|Biaya pengemasan|ค่าบรรจุหีบห่อ
+소비기한|check|Use-by date|消費期限|可食用期限|可食用期限|Petsa hanggang kailan ligtas kainin|Hạn sử dụng thực phẩm|Batas aman konsumsi|วันที่ควรบริโภคก่อนเพื่อความปลอดภัย
+제조일자|check|Manufacturing date|製造日|生产日期|製造日期|Petsa ng paggawa|Ngày sản xuất|Tanggal produksi|วันที่ผลิต
+보관 방법|check|Storage instructions|保存方法|储存方法|保存方法|Paraan ng pag-iimbak|Cách bảo quản|Cara penyimpanan|วิธีเก็บรักษา
+냉장 보관|notice|Keep refrigerated|冷蔵保存|冷藏保存|冷藏保存|Ilagay sa refrigerator|Bảo quản ngăn mát|Simpan di lemari pendingin|เก็บในตู้เย็นช่องธรรมดา
+냉동 보관|notice|Keep frozen|冷凍保存|冷冻保存|冷凍保存|Ilagay sa freezer|Bảo quản đông lạnh|Simpan beku|เก็บในช่องแช่แข็ง
+개봉 후|notice|After opening|開封後|开封后|開封後|Pagkabukas|Sau khi mở|Setelah dibuka|หลังเปิดบรรจุภัณฑ์
+증정|notice|Complimentary item|プレゼント・進呈|赠送|贈送|Libreng dagdag na item|Quà tặng kèm|Hadiah tambahan|ของแถม
+세탁실|where|Laundry room|ランドリールーム|洗衣房|洗衣間|Laundry room|Phòng giặt|Ruang cuci|ห้องซักผ้า
+공용 주방|where|Shared kitchen|共用キッチン|共用厨房|共用廚房|Pinagsasaluhang kusina|Bếp dùng chung|Dapur bersama|ครัวส่วนกลาง
+냉난방|check|Heating and cooling|冷暖房|冷暖空调|冷暖空調|Pagpapalamig at pagpapainit|Sưởi ấm và làm mát|Pemanas dan pendingin ruangan|ระบบทำความร้อนและความเย็น
+정수기|where|Water purifier or dispenser|浄水器・給水機|净水饮水机|淨水飲水機|Water dispenser na may panala|Máy lọc hoặc cấp nước uống|Penyaring atau dispenser air|เครื่องกรองน้ำหรือจุดกดน้ำ
+사용 중|notice|In use|使用中|使用中|使用中|May gumagamit|Đang có người sử dụng|Sedang digunakan|กำลังใช้งาน
+고장|notice|Out of order|故障|故障|故障|Sira|Bị hỏng|Rusak|ชำรุด
+청소 중|notice|Cleaning in progress|清掃中|清扫中|清潔中|Kasalukuyang nililinis|Đang dọn vệ sinh|Sedang dibersihkan|กำลังทำความสะอาด
+출입문|where|Entrance or exit door|出入口のドア|出入口门|出入口門|Pinto ng pasukan o labasan|Cửa ra vào|Pintu keluar masuk|ประตูทางเข้าออก
+비밀번호|check|Passcode|暗証番号|密码|密碼|Passcode|Mã số mở khóa|Kode sandi|รหัสผ่าน
+열쇠|please|A key|鍵|钥匙|鑰匙|Susi|Chìa khóa|Kunci|กุญแจ
+객실 번호|check|Room number|客室番号|房间号|房間號|Numero ng kuwarto|Số phòng|Nomor kamar|หมายเลขห้องพัก
+숙박|notice|Overnight accommodation|宿泊|住宿|住宿|Matutuluyan nang magdamag|Lưu trú qua đêm|Menginap|การเข้าพักค้างคืน
+숙박 요금|check|Accommodation rate|宿泊料金|住宿费|住宿費|Bayad sa pagtuloy|Giá lưu trú|Tarif menginap|ค่าที่พัก
+연박|notice|Consecutive-night stay|連泊|连住|連住|Sunod-sunod na gabing pagtuloy|Lưu trú nhiều đêm liên tiếp|Menginap beberapa malam berturut-turut|พักหลายคืนติดต่อกัน
+추가 요금|check|Additional charge|追加料金|附加费|額外費用|Dagdag na bayad|Phụ phí|Biaya tambahan|ค่าใช้จ่ายเพิ่มเติม
+보증금|check|Refundable deposit|保証金・預かり金|押金|押金|Depositong maaaring ibalik|Tiền đặt cọc có thể hoàn lại|Uang jaminan yang dapat dikembalikan|เงินประกันที่อาจได้รับคืน
+침구|please|Bedding|寝具|寝具|寢具|Mga kumot at gamit sa higaan|Chăn ga gối|Perlengkapan tempat tidur|เครื่องนอน
+수건|please|A towel|タオル|毛巾|毛巾|Tuwalya|Khăn tắm|Handuk|ผ้าขนหนู
+온수|where|Hot water|お湯|热水|熱水|Mainit na tubig|Nước nóng|Air panas|น้ำร้อน
+냉수|where|Cold water|冷水|冷水|冷水|Malamig na tubig|Nước lạnh|Air dingin|น้ำเย็น
+샤워실|where|Shower room|シャワールーム|淋浴间|淋浴間|Shower room|Phòng tắm vòi sen|Ruang mandi pancuran|ห้องอาบน้ำฝักบัว
+공용|notice|Shared use|共用|共用|共用|Para sa lahat ng gumagamit|Dùng chung|Untuk dipakai bersama|ใช้ร่วมกัน
+전용|notice|Exclusive use|専用|专用|專用|Para lamang sa nakatalagang gagamit|Dành riêng|Khusus untuk pengguna tertentu|สำหรับผู้ใช้ที่กำหนดเท่านั้น
+소등|notice|Lights out|消灯|熄灯|熄燈|Patayin ang ilaw|Tắt đèn|Lampu dimatikan|ปิดไฟ
+정숙|notice|Please keep quiet|お静かに|请保持安静|請保持安靜|Panatilihing tahimik|Vui lòng giữ yên lặng|Harap tenang|โปรดรักษาความเงียบ
+입장료|check|Admission fee|入場料|门票价格|門票費用|Bayad sa pagpasok|Phí vào cửa|Biaya masuk|ค่าเข้าชม
+관람 시간|check|Visiting hours|観覧時間|参观时间|參觀時間|Oras ng pagbisita|Giờ tham quan|Jam kunjungan|เวลาเข้าชม
+휴관일|check|Closed days|休館日|闭馆日|休館日|Mga araw na sarado|Ngày đóng cửa|Hari tutup|วันปิดให้บริการ
+촬영 금지|notice|No photography or filming|撮影禁止|禁止拍摄|禁止拍攝|Bawal kumuha ng litrato o video|Cấm chụp ảnh hoặc quay phim|Dilarang memotret atau merekam|ห้ามถ่ายภาพหรือวิดีโอ
+체험|notice|Hands-on experience|体験|体验活动|體驗活動|Aktibidad na puwedeng subukan|Hoạt động trải nghiệm|Kegiatan pengalaman langsung|กิจกรรมให้ทดลองทำ
+전시|notice|Exhibition|展示|展览|展覽|Eksibisyon|Triển lãm|Pameran|นิทรรศการ
+공연|notice|Performance|公演|演出|演出|Pagtatanghal|Buổi biểu diễn|Pertunjukan|การแสดง
+관람|notice|Viewing or visiting|観覧|参观观赏|參觀觀賞|Panonood o pagbisita|Tham quan hoặc thưởng thức|Menonton atau berkunjung|การเข้าชมหรือรับชม
+입장|notice|Admission or entry|入場|入场|入場|Pagpasok|Vào cửa|Masuk ke tempat acara|การเข้า
+퇴장|notice|Leaving the venue|退場|退场|退場|Paglabas sa lugar|Rời địa điểm|Keluar dari tempat acara|การออกจากสถานที่
+재입장 불가|notice|No re-entry|再入場不可|不可再次入场|不得再次入場|Hindi puwedeng pumasok muli|Không được vào lại|Tidak boleh masuk kembali|ออกแล้วเข้าใหม่ไม่ได้
+예약 필수|notice|Reservation required|要予約|必须预约|必須預約|Kailangang magpareserba|Bắt buộc đặt trước|Wajib reservasi|ต้องจองล่วงหน้า
+현장 구매|notice|Buy at the venue|現地購入|现场购买|現場購買|Bumili mismo sa lugar|Mua tại địa điểm|Beli langsung di lokasi|ซื้อที่สถานที่จัดงาน
+해설|have|Guided commentary|解説|讲解|導覽解說|Paliwanag ng gabay|Thuyết minh|Penjelasan pemandu|คำบรรยายหรือคำอธิบายจากไกด์
+오디오 가이드|have|Audio guide|音声ガイド|语音导览|語音導覽|Audio guide|Thiết bị hoặc ứng dụng thuyết minh âm thanh|Panduan audio|เครื่องหรือแอปบรรยายนำชม
+대여|notice|Rental|貸し出し|租借|租借|Pagpapahiram o pagpaparenta|Cho thuê hoặc cho mượn|Penyewaan atau peminjaman|ให้เช่าหรือยืม
+반납 시간|check|Return time|返却時間|归还时间|歸還時間|Oras ng pagbabalik|Giờ trả lại|Waktu pengembalian|เวลาคืนของ
+기념품|where|Souvenirs|お土産|纪念品|紀念品|Mga souvenir|Quà lưu niệm|Suvenir|ของที่ระลึก
+안내도|where|Visitor map|案内図|导览图|導覽圖|Mapa para sa mga bisita|Sơ đồ hướng dẫn|Peta panduan pengunjung|แผนผังสำหรับผู้เข้าชม
+집결지|where|Meeting point|集合場所|集合地点|集合地點|Tagpuan|Điểm tập trung|Titik kumpul|จุดนัดพบ
+공사 중|notice|Construction in progress|工事中|施工中|施工中|May ginagawang konstruksyon|Đang thi công|Sedang ada pekerjaan konstruksi|กำลังก่อสร้าง
+접근 금지|notice|Keep away|接近禁止|禁止靠近|禁止靠近|Bawal lumapit|Cấm đến gần|Dilarang mendekat|ห้ามเข้าใกล้
+비상벨|where|Emergency alarm button|非常ベル|紧急警铃|緊急警鈴|Pindutang pang-emergency|Nút chuông khẩn cấp|Tombol alarm darurat|ปุ่มสัญญาณฉุกเฉิน
+낙하물 주의|notice|Beware of falling objects|落下物注意|小心坠物|小心落下物|Mag-ingat sa nahuhulog na bagay|Cẩn thận vật rơi|Awas benda jatuh|ระวังสิ่งของตกหล่น
+심장충격기|where|Automated external defibrillator|AED（自動体外式除細動器）|自动体外除颤器|自動體外心臟電擊去顫器|AED na gamit sa emergency sa puso|Máy khử rung tim tự động ngoài cơ thể|AED untuk keadaan darurat jantung|เครื่องกระตุกหัวใจไฟฟ้าอัตโนมัติ
+안전선|check|Safety line|安全線|安全线|安全線|Linyang pangkaligtasan|Vạch an toàn|Garis keselamatan|เส้นเขตปลอดภัย
+추락 주의|notice|Beware of a fall from height|転落注意|当心坠落|小心墜落|Mag-ingat na mahulog mula sa mataas na lugar|Cẩn thận ngã từ trên cao|Awas jatuh dari ketinggian|ระวังตกจากที่สูง
+감전 주의|notice|Electrical shock hazard|感電注意|当心触电|小心觸電|Panganib ng pagkakuryente|Nguy cơ điện giật|Bahaya sengatan listrik|ระวังไฟฟ้าช็อต
+통행 금지|notice|No passage|通行禁止|禁止通行|禁止通行|Bawal dumaan|Cấm đi qua|Dilarang lewat|ห้ามผ่าน
+비상 연락처|check|Emergency contact information|緊急連絡先|紧急联系方式|緊急聯絡方式|Contact para sa emergency|Thông tin liên hệ khẩn cấp|Kontak darurat|ข้อมูลติดต่อฉุกเฉิน
+구조 요청|notice|Request for rescue|救助要請|请求救援|請求救援|Paghingi ng saklolo|Yêu cầu cứu hộ|Permintaan pertolongan darurat|ขอความช่วยเหลือกู้ภัย

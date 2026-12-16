@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "generatedAt": "2026-10-20T13:25:23.428Z",
+  "scope": "HTML reference; not Android acceptance",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "screenshots": [
+    {
+      "screenId": "S04",
+      "locale": "zh-Hans",
+      "scenario": "card-hidden",
+      "file": "zh-Hans-S04-card-hidden.png",
+      "sha256": "8e07970b67b8ed9cd4a07bdaa522272e204558dee56d7bc44cac861c338311b6",
+      "bytes": 180692
+    },
+    {
+      "screenId": "S05",
+      "locale": "zh-Hans",
+      "scenario": "review-detail",
+      "file": "zh-Hans-S05-review-detail.png",
+      "sha256": "e5cd7eea42b04b8f64a808fd41c9ff5cf3cbf04b670f6df2504c34a93c8e7bdb",
+      "bytes": 208917
+    },
+    {
+      "screenId": "S08",
+      "locale": "zh-Hans",
+      "scenario": "wordbook",
+      "file": "zh-Hans-S08-wordbook.png",
+      "sha256": "173e7832e415d3e4a4c8e4bc10baadbc8d9b672e92f5c906456d4fb1d4423175",
+      "bytes": 28475
+    },
+    {
+      "screenId": "S01",
+      "locale": "ja",
+      "scenario": "language",
+      "file": "ja-S01-language.png",
+      "sha256": "6a58b7b45e34706c3be4e5afe0dad9f3607c6dec2e35fb19e03ad661553189a3",
+      "bytes": 31381
+    },
+    {
+      "screenId": "S02",
+      "locale": "ja",
+      "scenario": "guide",
+      "file": "ja-S02-guide.png",
+      "sha256": "0b3db720a775ba057da16d16b912ce5ae9c4dfffe3100ceb8f819c7fa10f3695",
+      "bytes": 102327
+    },
+    {
+      "screenId": "S03",
+      "locale": "ja",
+      "scenario": "home",
+      "file": "ja-S03-home.png",
+      "sha256": "8f6f426fdc7b85b8118cc8703aeb40143f95015e0d5ed6d2bbf35b31a5ece507",
+      "bytes": 37209
+    },
+    {
+      "screenId": "S04",
+      "locale": "ja",
+      "scenario": "card-hidden",
+      "file": "ja-S04-card-hidden.png",
+      "sha256": "f2bc0b38845f04de8b43f6b0d1e8d1794c4c9b465534a839c9be8c48f2d9916b",
+      "bytes": 181855
+    },
+    {
+      "screenId": "S05",
+      "locale": "ja",
+      "scenario": "review-detail",
+      "file": "ja-S05-review-detail.png",
+      "sha256": "be5d48b734905ce6daf94461c656ffd537a1d28599cc12a91d5edc75249c6b04",
+      "bytes": 210393
+    },
+    {
+      "screenId": "S06",
+      "locale": "ja",
+      "scenario": "zoom",
+      "file": "ja-S06-zoom.png",
+      "sha256": "8eb5d482ed7998de9c014fa61b0c7f44d1802c06968fb2819318fa3134874a2e",
+      "bytes": 188767
+    },
+    {
+      "screenId": "S07",
+      "locale": "ja",
+      "scenario": "result",
+      "file": "ja-S07-result.png",
+      "sha256": "cb18ab781748299f5415c0d75eb694e0f9458eb8415ca3fa3a8bfd82586ca0f5",
+      "bytes": 23696
+    },
+    {
+      "screenId": "S08",
+      "locale": "ja",
+      "scenario": "wordbook",
+      "file": "ja-S08-wordbook.png",
+      "sha256": "e316e276f539f535b6dcd8b260d7254eb719b63f54a8922f60d6050a864ed135",
+      "bytes": 30707
+    },
+    {
+      "screenId": "S09",
+      "locale": "ja",
+      "scenario": "word-detail",
+      "file": "ja-S09-word-detail.png",
+      "sha256": "d0b31dc90a64a73d59d3313f061cd7681638ad909625972cbf72dd31e480d6fe",
+      "bytes": 209997
+    },
+    {
+      "screenId": "S10",
+      "locale": "ja",
+      "scenario": "login",
+      "file": "ja-S10-login.png",
+      "sha256": "49d18497455846fb4e55378ece231fa3957f731fc79b574afe86a27c77dc637c",
+      "bytes": 22710
+    },
+    {
+      "screenId": "S11",
+      "locale": "ja",
+      "scenario": "email",
+      "file": "ja-S11-email.png",
+      "sha256": "16d629c9d9d52b5fff82b54cb3ef8cb6b1d7d9c6cce4c149ad290145fffcc5d2",
+      "bytes": 16997
+    },
+    {
+      "screenId": "S12",
+      "locale": "ja",
+      "scenario": "code",
+      "file": "ja-S12-code.png",
+      "sha256": "1d61173d494d96a2b7006961763ef705f7b7345de82fce10d66de3f968fc35b0",
+      "bytes": 17731
+    },
+    {
+      "screenId": "S13",
+      "locale": "ja",
+      "scenario": "merge",
+      "file": "ja-S13-merge.png",
+      "sha256": "d6a0e06c453fd96debef44b64311bde665ac92ffae671292cac947ce627081cc",
+      "bytes": 26035
+    },
+    {
+      "screenId": "S14",
+      "locale": "ja",
+      "scenario": "settings",
+      "file": "ja-S14-settings.png",
+      "sha256": "5e646c5cf4fd78b1fac8db428c98b0207836d3c37011450b04a205219f9dc78a",
+      "bytes": 19724
+    },
+    {
+      "screenId": "S15",
+      "locale": "ja",
+      "scenario": "account",
+      "file": "ja-S15-account.png",
+      "sha256": "aabf8c757cb3ddf1aebe5a0482df71c25598c96b1d4d65d50fc80932ba974208",
+      "bytes": 18121
+    },
+    {
+      "screenId": "S16",
+      "locale": "ja",
+      "scenario": "language",
+      "file": "ja-S16-language.png",
+      "sha256": "1cf1e31c6b93a2658adeb436f130bc9f22134ea85385f027be0fa6e420ab2237",
+      "bytes": 19866
+    },
+    {
+      "screenId": "S17",
+      "locale": "ja",
+      "scenario": "sources",
+      "file": "ja-S17-sources.png",
+      "sha256": "abc9993353418180ad18d5a26770922a5be875dfa21bafe7e98b051fd105e837",
+      "bytes": 32763
+    },
+    {
+      "screenId": "S04",
+      "locale": "ja",
+      "scenario": "card-revealed",
+      "file": "ja-S04-card-revealed.png",
+      "sha256": "12e6f56abf09fbd2ebc4ed7c056701b09f830ffc94e97c7c46227c2ff8b975a3",
+      "bytes": 186820
+    },
+    {
+      "screenId": "S04",
+      "locale": "ja",
+      "scenario": "swipe-right",
+      "file": "ja-S04-swipe-right.png",
+      "sha256": "24b549954ebfecaed425d4ff7928533ca14ff6e61d70d1b5d89531ad80928d2e",
+      "bytes": 141472
+    },
+    {
+      "screenId": "S04",
+      "locale": "ja",
+      "scenario": "swipe-left",
+      "file": "ja-S04-swipe-left.png",
+      "sha256": "ce45daa6c4f208053fbcf1c75ec972ebb167d8eb5ac964328860bf9e533529b4",
+      "bytes": 129072
+    },
+    {
+      "screenId": "S04",
+      "locale": "zh-Hant",
+      "scenario": "card-hidden",
+      "file": "zh-Hant-S04-card-hidden.png",
+      "sha256": "41898ce8611adbf94d845b4a0c51b6664552df867c7952b3cadf7aee88a00439",
+      "bytes": 181190
+    },
+    {
+      "screenId": "S05",
+      "locale": "zh-Hant",
+      "scenario": "review-detail",
+      "file": "zh-Hant-S05-review-detail.png",
+      "sha256": "09c42c5409023987146fcf9a568b5973d3d5bfe73e53d8e12798bb3c80bab17f",
+      "bytes": 209156
+    },
+    {
+      "screenId": "S08",
+      "locale": "zh-Hant",
+      "scenario": "wordbook",
+      "file": "zh-Hant-S08-wordbook.png",
+      "sha256": "f267ca5ef803cf1a49ca82958512a08a33729085d4b0ba69ec0067db018a4d4b",
+      "bytes": 28962
+    },
+    {
+      "screenId": "S01",
+      "locale": "en",
+      "scenario": "language",
+      "file": "en-S01-language.png",
+      "sha256": "e2da28485cb4406de23f851c5d58d3db76e56e77dbf2637dad3f170fb7b55ab1",
+      "bytes": 29475
+    },
+    {
+      "screenId": "S02",
+      "locale": "en",
+      "scenario": "guide",
+      "file": "en-S02-guide.png",
+      "sha256": "5480ba18c8bad0a62ec9a77e7c25b5e6cd7916834bce082b46ac760360a4790f",
+      "bytes": 101786
+    },
+    {
+      "screenId": "S03",
+      "locale": "en",
+      "scenario": "home",
+      "file": "en-S03-home.png",
+      "sha256": "23ce7eb00dd4e553b6fe1deb77ff7fd34f0481727917c59645ab07e3edcb64ea",
+      "bytes": 35976
+    },
+    {
+      "screenId": "S04",
+      "locale": "en",
+      "scenario": "card-hidden",
+      "file": "en-S04-card-hidden.png",
+      "sha256": "ac6dafe1c9e1b92cf6a6e6656206c403028d3d504531f3ad18d3af7a807c57d1",
+      "bytes": 180961
+    },
+    {
+      "screenId": "S05",
+      "locale": "en",
+      "scenario": "review-detail",
+      "file": "en-S05-review-detail.png",
+      "sha256": "dc20a731d7bcd2f95acc3545fb3c34facd3d8577e633f78ad416b777774348d5",
+      "bytes": 210259
+    },
+    {
+      "screenId": "S06",
+      "locale": "en",
+      "scenario": "zoom",
+      "file": "en-S06-zoom.png",
+      "sha256": "dc7beba3e98ee5c6ade680590ebf0b8bf601a6fe4a31d2043af9ac0d4503f118",
+      "bytes": 187737
+    },
+    {
+      "screenId": "S07",
+      "locale": "en",
+      "scenario": "result",
+      "file": "en-S07-result.png",
+      "sha256": "b108855c29894992e30859bf24ac094d60957b682cb928fe9b6c867a1c45b89a",
+      "bytes": 26740
+    },
+    {
+      "screenId": "S08",
+      "locale": "en",
+      "scenario": "wordbook",
+      "file": "en-S08-wordbook.png",
+      "sha256": "203f3962786ba10d45645da291aa972fe9384f14eb15159534cf5fbed275eb48",
+      "bytes": 32214
+    },
+    {
+      "screenId": "S09",
+      "locale": "en",
+      "scenario": "word-detail",
+      "file": "en-S09-word-detail.png",
+      "sha256": "241bd9e7b832aabece3075020d369cd956ed8ff4b0fec7dc78f0af7c99501e0c",
+      "bytes": 210204
+    },
+    {
+      "screenId": "S10",
+      "locale": "en",
+      "scenario": "login",
+      "file": "en-S10-login.png",
+      "sha256": "a08be4b493f67bba602436d21123d35556dad2c7fc04243a78311a5659c84d39",
+      "bytes": 23085
+    },
+    {
+      "screenId": "S11",
+      "locale": "en",
+      "scenario": "email",
+      "file": "en-S11-email.png",
+      "sha256": "5d1f011c248439d3527f6f0d41ab713d4d7674b7c87ab0a46f435a9f37b3dc43",
+      "bytes": 16554
+    },
+    {
+      "screenId": "S12",
+      "locale": "en",
+      "scenario": "code",
+      "file": "en-S12-code.png",
+      "sha256": "44cbd22068e7b007dd3e753b19caa7830dc021c9cbe01cc35a92f2edb7a023b9",
+      "bytes": 17245
+    },
+    {
+      "screenId": "S13",
+      "locale": "en",
+      "scenario": "merge",
+      "file": "en-S13-merge.png",
+      "sha256": "6d344cb1881e5006471fa8882a90a2087f030db6aa3e0d6d6116481bcedc484c",
+      "bytes": 21924
+    },
+    {
+      "screenId": "S14",
+      "locale": "en",
+      "scenario": "settings",
+      "file": "en-S14-settings.png",
+      "sha256": "90643f737b1b5a7a9b187109ed8f1e757a2e0a2618e44343fcfbb43f8ce5a31f",
+      "bytes": 20682
+    },
+    {
+      "screenId": "S15",
+      "locale": "en",
+      "scenario": "account",
+      "file": "en-S15-account.png",
+      "sha256": "6a1dcb9e0d4f8b7ca66ac861190cb4aedd8c8aa3beb6982bd52f0e8515714cd3",
+      "bytes": 16889
+    },
+    {
+      "screenId": "S16",
+      "locale": "en",
+      "scenario": "language",
+      "file": "en-S16-language.png",
+      "sha256": "bfb52f00585dde75a2fcdf352a040540ae67213f307f105df7281e76941eb2d9",
+      "bytes": 20956
+    },
+    {
+      "screenId": "S17",
+      "locale": "en",
+      "scenario": "sources",
+      "file": "en-S17-sources.png",
+      "sha256": "53ffde6eabfd08af4c8e1f62c658416fa32b3b3b2e00d1d33c8faf6d9445d615",
+      "bytes": 33686
+    },
+    {
+      "screenId": "S04",
+      "locale": "en",
+      "scenario": "card-revealed",
+      "file": "en-S04-card-revealed.png",
+      "sha256": "3142914e9e9d9fda74fd51f42ce401999ddd4b1ecb16295c9532d9508a87b205",
+      "bytes": 185447
+    },
+    {
+      "screenId": "S04",
+      "locale": "en",
+      "scenario": "swipe-right",
+      "file": "en-S04-swipe-right.png",
+      "sha256": "669096b0a528d1fcb28ec84ce1bb61afc8402156b7bc0570d00bac42c35d7530",
+      "bytes": 143588
+    },
+    {
+      "screenId": "S04",
+      "locale": "en",
+      "scenario": "swipe-left",
+      "file": "en-S04-swipe-left.png",
+      "sha256": "cf862534aaed1ebf770728a6b880041551722116ffbb3ef94dcbfd1894e0f75c",
+      "bytes": 129730
+    },
+    {
+      "screenId": "S04",
+      "locale": "fil",
+      "scenario": "card-hidden",
+      "file": "fil-S04-card-hidden.png",
+      "sha256": "364e7efdf464e586a31a38f0d7d65a8bd9532ceebc54f63fc677ef099584c361",
+      "bytes": 182858
+    },
+    {
+      "screenId": "S05",
+      "locale": "fil",
+      "scenario": "review-detail",
+      "file": "fil-S05-review-detail.png",
+      "sha256": "0fd1d5f5a16dcf989348f85552525505cb3c9bd220b821d61e6fab9405960180",
+      "bytes": 209176
+    },
+    {
+      "screenId": "S08",
+      "locale": "fil",
+      "scenario": "wordbook",
+      "file": "fil-S08-wordbook.png",
+      "sha256": "9f0dec18f64d8cf05d2c34cc52ad9d4c3de46f375e7d3ef67733c1ba2451507b",
+      "bytes": 31638
+    },
+    {
+      "screenId": "S04",
+      "locale": "vi",
+      "scenario": "card-hidden",
+      "file": "vi-S04-card-hidden.png",
+      "sha256": "1db26eca3aebc443c2c8aa29be8ad17460e721db8c844943cfa03ef980ff9def",
+      "bytes": 181793
+    },
+    {
+      "screenId": "S05",
+      "locale": "vi",
+      "scenario": "review-detail",
+      "file": "vi-S05-review-detail.png",
+      "sha256": "ce6cb00761a2625c8da1f6fa545c2e0f5c4c47b0b8127f7212b5e2cb8fe39e09",
+      "bytes": 207726
+    },
+    {
+      "screenId": "S08",
+      "locale": "vi",
+      "scenario": "wordbook",
+      "file": "vi-S08-wordbook.png",
+      "sha256": "18f2b120be62772c8fe44701823480b4e0c25ea030ddb3522596b91c7deac08e",
+      "bytes": 30701
+    },
+    {
+      "screenId": "S04",
+      "locale": "id",
+      "scenario": "card-hidden",
+      "file": "id-S04-card-hidden.png",
+      "sha256": "ce74e9c3e71a4dec252147623f68faaa3f18d972c20da5cec2afeeaf0b630ad8",
+      "bytes": 180257
+    },
+    {
+      "screenId": "S05",
+      "locale": "id",
+      "scenario": "review-detail",
+      "file": "id-S05-review-detail.png",
+      "sha256": "d00bae4cd20931e866af499a829e4a3a7dfe240727c54a603bd146115ca864dc",
+      "bytes": 209095
+    },
+    {
+      "screenId": "S08",
+      "locale": "id",
+      "scenario": "wordbook",
+      "file": "id-S08-wordbook.png",
+      "sha256": "20f4638bfff60ffa1ed66abc4c910a4173b2c73a5853ab9af0132a73eb257a05",
+      "bytes": 31489
+    },
+    {
+      "screenId": "S04",
+      "locale": "th",
+      "scenario": "card-hidden",
+      "file": "th-S04-card-hidden.png",
+      "sha256": "40c88fe76c9034fba1615fe9ce21876be92595c01bd29bb6f9ce0441a769c990",
+      "bytes": 180703
+    },
+    {
+      "screenId": "S05",
+      "locale": "th",
+      "scenario": "review-detail",
+      "file": "th-S05-review-detail.png",
+      "sha256": "e289cf24d2f80ae5960c095ef376420a997c6d4656a0a06d51dbd5c5e866ddb7",
+      "bytes": 209617
+    },
+    {
+      "screenId": "S08",
+      "locale": "th",
+      "scenario": "wordbook",
+      "file": "th-S08-wordbook.png",
+      "sha256": "3cb88f74818e640908ff332e14541308a7860f5e1eacf4562c273425d7a5d66c",
+      "bytes": 29926
+    }
+  ],
+  "checks": [
+    {
+      "id": "REG-COUNT",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "zh-Hans",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "ja",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "zh-Hant",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "en",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "fil",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "vi",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "id",
+      "passed": true
+    },
+    {
+      "id": "REG-COUNT",
+      "locale": "th",
+      "passed": true
+    },
+    {
+      "id": "REG-REVEAL",
+      "locale": "th",
+      "passed": true
+    },
+    {
+      "id": "REG-UNDO",
+      "locale": "th",
+      "passed": true
+    },
+    {
+      "id": "REG-SWIPE",
+      "locale": "th",
+      "passed": true
+    },
+    {
+      "id": "REG-LOCALE",
+      "locale": "th",
+      "passed": true
+    },
+    {
+      "id": "REG-READONLY",
+      "locale": "th",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "prototypeSha256": "5bcf1dfa856e2cc5397234440fc95c6a39b472e50b4894885d1f9db98514b4ff",
+  "browserVersion": "155.0.4283.62"
+}

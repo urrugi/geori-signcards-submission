@@ -1,0 +1,71 @@
+<resources><string name="content_error">Không tải được nội dung học.</string><string name="photo_error">Không tải được ảnh.</string><string name="retry_label">Thử lại</string><string name="save_error">Không lưu được thay đổi.</string><string name="zoom_in">Phóng to</string>
+<string name="zoom_out">Thu nhỏ</string>
+<string name="zoom_reset">Đặt lại</string>
+<string name="synthetic_photos">Ảnh biển hiệu là ảnh tổng hợp được tạo để học.</string>
+<string name="audio_usage">Âm thanh dành cho bản thử nghiệm phi thương mại. Cần có quyền sử dụng phù hợp trước khi phát hành thương mại.</string>
+<string name="local_privacy">Ngày học gần nhất, mức tự đánh giá và huy hiệu chỉ được lưu trên thiết bị này.</string>
+<string name="unlimited_stamina">Thể lực không giới hạn</string>
+<string name="stamina_finished_title">Hôm nay bạn học tốt lắm!</string>
+<string name="stamina_finished_body">Bạn đã dùng hết thể lực miễn phí hôm nay. Cả 3 lượt sẽ được nạp lại lúc nửa đêm.</string>
+<string name="stamina_view_unlimited">Xem thể lực không giới hạn</string>
+<string name="stamina_travel_pitch">Sắp đi du lịch? Với thể lực không giới hạn, bạn có thể học liền các bài cần thiết trước khi lên đường.</string>
+<string name="stamina_purchase_description">Chỉ cần mua một lần để học mà không tốn thể lực hằng ngày.</string>
+<string name="stamina_owned">Đã bật thể lực không giới hạn.</string>
+<string name="stamina_buy">Mua một lần · %1$s</string>
+<string name="stamina_restore">Khôi phục giao dịch mua</string>
+<string name="stamina_checking">Đang kiểm tra trên Google Play…</string>
+<string name="stamina_restored">Đã khôi phục giao dịch mua.</string>
+<string name="stamina_not_owned">Tài khoản Google Play này chưa mua thể lực không giới hạn.</string>
+<string name="stamina_pending">Google Play đang xử lý thanh toán.</string>
+<string name="stamina_play_unavailable">Chưa kết nối được với Google Play. Hãy thử lại sau.</string>
+<plurals name="word_count"><item quantity="one">%d từ</item><item quantity="other">%d từ</item></plurals>
+<plurals name="study_progress"><item quantity="one">Đã học %1$d / %2$d từ</item><item quantity="other">Đã học %1$d / %2$d từ</item></plurals>
+<string name="auth_not_configured">Cách đăng nhập này chưa sẵn sàng. Vui lòng dùng email.</string>
+<string name="auth_network">Không thể kết nối. Hãy kiểm tra mạng rồi thử lại.</string>
+<string name="auth_rate">Vui lòng đợi một phút rồi thử lại.</string>
+<string name="auth_expired">Liên kết đã hết hạn. Hãy yêu cầu liên kết mới.</string>
+<string name="auth_failed">Đăng nhập chưa hoàn tất. Vui lòng thử lại.</string>
+<string name="auth_send_link">Gửi liên kết đăng nhập</string>
+<string name="auth_link_sent">Mở liên kết trong email trên thiết bị Android này để quay lại ứng dụng.</string>
+<string name="auth_verified">Đã xác minh đăng nhập. Trước khi chuyển tài khoản, hãy chọn cách xử lý tiến độ học trên thiết bị.</string>
+<string name="sync_conflict">Đã giữ bản ghi mới hơn từ thiết bị khác. Các câu trả lời gần đây trên thiết bị này vẫn được lưu.</string>
+<string name="sync_reset">Tiến độ học đã được đặt lại trên thiết bị khác. Thiết bị này cũng đã được cập nhật.</string>
+<string name="sync_clock">Không thể đồng bộ vì thời gian trả lời nằm trong tương lai. Hãy kiểm tra đồng hồ thiết bị rồi học lại từ này.</string>
+<string name="account_pending">Đang xác nhận kết quả yêu cầu. Dữ liệu học trên thiết bị vẫn được giữ cho đến khi hoàn tất.</string>
+<string name="account_reset_body">Đặt lại tiến độ học của tài khoản trên mọi thiết bị? Cài đặt ngôn ngữ và âm thanh vẫn được giữ. Tiến độ huy hiệu cũng sẽ được đặt lại.</string>
+<string name="account_delete_body">Xóa tài khoản GEORI và dữ liệu học? Thao tác này không thể hoàn tác. Dữ liệu trước khi đăng nhập vẫn được giữ trên thiết bị.</string>
+<string name="account_logout_body">Đăng xuất trên thiết bị này? Câu trả lời chưa gửi vẫn được lưu và sẽ đồng bộ khi bạn đăng nhập lại cùng tài khoản.</string>
+<string name="auth_same_account">Hãy dùng cùng tài khoản để kết nối lại. Muốn đổi tài khoản, vui lòng đăng xuất trước.</string>
+<string name="sync_failed">Chưa cập nhật xong tài khoản. Dữ liệu trên thiết bị vẫn được giữ.</string>
+    <string name="account_sync_now">Đồng bộ ngay</string>
+    <string name="account_synced">Đã đồng bộ tiến độ học</string>
+    <string name="auth_invalid_code">Liên kết đăng nhập này không hợp lệ. Vui lòng yêu cầu liên kết mới.</string>
+    <string name="auth_guest_progress">Trên thiết bị này</string>
+    <string name="auth_account_progress">Trong tài khoản</string>
+<string name="auth_no_credentials">Thiết bị này chưa có thông tin đăng nhập Google khả dụng. Hãy thêm hoặc kiểm tra tài khoản Google trong phần cài đặt rồi thử lại, hoặc đăng nhập bằng email.</string>
+<plurals name="available_word_count"><item quantity="one">%d từ có thể học</item><item quantity="other">%d từ có thể học</item></plurals>
+<string name="book_filter">Bộ lọc</string>
+<string name="details_expanded">Đã mở</string>
+<string name="details_collapsed">Đang thu gọn</string>
+<string name="reset_filters">Xóa bộ lọc</string>
+
+<string name="mistake_notebook">Sổ ôn tập</string>
+<string name="mistakes_heading">Từ cần ôn lại: %1$d</string>
+<string name="mistakes_hint">Mỗi ngày một chút, nhớ lâu hơn.</string>
+<string name="mistakes_empty">Chưa có từ cần ôn lại</string>
+<string name="mistakes_empty_hint">Những từ bạn chọn học lại sẽ xuất hiện ở đây.</string>
+<string name="explore_topics">Học theo tình huống</string>
+<string name="all_lessons">Tất cả bài học</string>
+<string name="topic_food_short">Ăn uống</string>
+<string name="topic_transport_short">Đi lại</string>
+<string name="topic_shopping_short">Mua sắm</string>
+<string name="topic_stay_short">Lưu trú</string>
+<string name="topic_tourism_short">Du lịch</string>
+<string name="topic_safety_short">An toàn</string>
+<string name="learning_settings">Học tập</string>
+<string name="help_about">Trợ giúp và giới thiệu</string>
+<string name="your_journey">Hành trình học tiếng Hàn</string>
+<string name="view_words">Xem từ vựng</string>
+<string name="daily_stamina">Năng lượng hôm nay</string>
+<string name="search_label">Tìm kiếm</string>
+</resources>

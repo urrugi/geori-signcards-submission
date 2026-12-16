@@ -1,0 +1,63 @@
+{
+  "ui": {
+    "en": {
+      "upToDate": "No words are due for review right now.",
+      "resend": "Resend sign-in link",
+      "emailAddress": "Email address",
+      "browse": "Browse the wordbook"
+    },
+    "ja": {
+      "upToDate": "今のところ、復習する単語はありません。",
+      "resend": "ログインリンクを再送信",
+      "emailAddress": "メールアドレス",
+      "browse": "単語帳を見る"
+    },
+    "zh-Hans": {
+      "upToDate": "今天没有需要复习的单词。",
+      "resend": "重新发送登录链接",
+      "emailAddress": "电子邮箱",
+      "browse": "查看单词本"
+    },
+    "zh-Hant": {
+      "upToDate": "今天沒有需要複習的單字。",
+      "resend": "重新傳送登入連結",
+      "emailAddress": "電子郵件地址",
+      "browse": "查看單字本"
+    },
+    "fil": {
+      "upToDate": "Wala pang salitang kailangang balikan ngayon.",
+      "resend": "Ipadala muli ang link para mag-sign in",
+      "emailAddress": "Email address",
+      "browse": "Tingnan ang wordbook"
+    },
+    "vi": {
+      "upToDate": "Hiện không có từ nào đến hạn ôn tập.",
+      "resend": "Gửi lại liên kết đăng nhập",
+      "emailAddress": "Địa chỉ email",
+      "browse": "Xem sổ từ"
+    },
+    "id": {
+      "upToDate": "Saat ini tidak ada kata yang perlu diulang.",
+      "resend": "Kirim ulang tautan masuk",
+      "emailAddress": "Alamat email",
+      "noDue": "Belum ada kata untuk diulang",
+      "extra": "Pengulangan tambahan",
+      "nextReview": "Jadwal pengulangan berikutnya",
+      "repeatRemain": "Kata ini akan muncul lagi untuk diulang",
+      "review": "Ulangi",
+      "browse": "Buka buku kata"
+    },
+    "th": {
+      "upToDate": "ขณะนี้ยังไม่มีคำที่ถึงกำหนดทบทวน",
+      "resend": "ส่งลิงก์เข้าสู่ระบบอีกครั้ง",
+      "emailAddress": "ที่อยู่อีเมล",
+      "browse": "เปิดสมุดคำศัพท์"
+    }
+  },
+  "examples": {
+    "46": {
+      "exampleKorean": "지금 영업 중이에요?",
+      "exampleRomanization": "jigeum yeongeop jungieyo?"
+    }
+  }
+}

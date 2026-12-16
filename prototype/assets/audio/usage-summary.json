@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-10-15T06:53:27.700Z",
+  "plan": "free",
+  "planCredits": 15000,
+  "usedBefore": 2,
+  "usedAfter": 1675,
+  "newCreditsUsed": 1673,
+  "remainingCredits": 13325,
+  "wordClips": 134,
+  "exampleClips": 134,
+  "totalClips": 268,
+  "reusedClips": 1,
+  "chargesAdded": 0,
+  "metering": "1 credit per character per official API pricing; subscription checked after metering settled",
+  "pricing": "https://typecast.ai/pricing/api/",
+  "attribution": "This audio was produced with Typecast, an AI virtual actor service. Voice: Hyoeun (효은). https://typecast.ai",
+  "license": "Non-commercial prototype only under the free plan; attribution required."
+}

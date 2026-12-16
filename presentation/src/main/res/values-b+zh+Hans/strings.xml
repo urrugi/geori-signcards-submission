@@ -1,0 +1,71 @@
+<resources><string name="content_error">无法加载学习内容。</string><string name="photo_error">无法加载照片。</string><string name="retry_label">重试</string><string name="save_error">无法保存更改。</string><string name="zoom_in">放大</string>
+<string name="zoom_out">缩小</string>
+<string name="zoom_reset">重置缩放</string>
+<string name="synthetic_photos">招牌照片是为学习制作的合成图片。</string>
+<string name="audio_usage">语音用于非商业原型。商业发行前需取得适当使用权。</string>
+<string name="local_privacy">最近学习日期、自评和徽章仅保存在此设备上。</string>
+<string name="unlimited_stamina">无限体力</string>
+<string name="stamina_finished_title">今天辛苦了！</string>
+<string name="stamina_finished_body">今天的免费体力已用完，午夜会补满3点。</string>
+<string name="stamina_view_unlimited">查看无限体力</string>
+<string name="stamina_travel_pitch">快出发了吗？开启无限体力，出发前可以集中学完用得上的课程。</string>
+<string name="stamina_purchase_description">购买一次，即可学习而不消耗每日体力。</string>
+<string name="stamina_owned">无限体力已启用。</string>
+<string name="stamina_buy">一次性购买 · %1$s</string>
+<string name="stamina_restore">恢复购买</string>
+<string name="stamina_checking">正在向 Google Play 查询…</string>
+<string name="stamina_restored">购买已恢复。</string>
+<string name="stamina_not_owned">此 Google Play 账号没有无限体力的购买记录。</string>
+<string name="stamina_pending">Google Play 正在处理付款。</string>
+<string name="stamina_play_unavailable">暂时无法连接 Google Play，请稍后重试。</string>
+<plurals name="word_count"><item quantity="one">%d 个词</item><item quantity="other">%d 个词</item></plurals>
+<plurals name="study_progress"><item quantity="one">已学习 %1$d / %2$d 个词</item><item quantity="other">已学习 %1$d / %2$d 个词</item></plurals>
+<string name="auth_not_configured">此登录方式尚未开放，请使用邮箱登录。</string>
+<string name="auth_network">连接失败，请检查网络后重试。</string>
+<string name="auth_rate">请稍等一分钟后再试。</string>
+<string name="auth_expired">登录链接已过期，请重新获取。</string>
+<string name="auth_failed">登录未完成，请重试。</string>
+<string name="auth_send_link">发送登录链接</string>
+<string name="auth_link_sent">请在此Android设备上打开邮件中的链接，返回应用。</string>
+<string name="auth_verified">身份已验证。切换账号前，请选择如何处理本机学习记录。</string>
+<string name="sync_conflict">已保留另一台设备上的较新记录。本机最近的答案仍然保存着。</string>
+<string name="sync_reset">另一台设备已重置学习进度，本机也已更新。</string>
+<string name="sync_clock">这次答案的时间晚于当前时间，无法同步。请检查设备时间，再学一次这个词。</string>
+<string name="account_pending">正在确认请求结果，完成前会保留本机学习记录。</string>
+<string name="account_reset_body">重置这个账号在所有设备上的学习记录？语言和声音设置会保留。 徽章进度也会重置。</string>
+<string name="account_delete_body">删除GEORI账号和学习记录？删除后无法恢复。登录前的记录会保留在本机。</string>
+<string name="account_logout_body">在本机退出登录？未发送的答案会保留，重新登录同一个账号后会同步。</string>
+<string name="auth_same_account">请使用同一个账号重新连接。切换账号前，请先退出登录。</string>
+<string name="sync_failed">账号更新未完成，本机记录仍然保留。</string>
+    <string name="account_sync_now">立即同步</string>
+    <string name="account_synced">学习记录已同步</string>
+    <string name="auth_invalid_code">此登录链接无效。请重新获取登录链接。</string>
+    <string name="auth_guest_progress">本机学习记录</string>
+    <string name="auth_account_progress">账户学习记录</string>
+<string name="auth_no_credentials">此设备上没有可用的 Google 登录凭据。请在设备设置中添加或检查 Google 账号后重试，或使用电子邮箱登录。</string>
+<plurals name="available_word_count"><item quantity="one">%d 个可学单词</item><item quantity="other">%d 个可学单词</item></plurals>
+<string name="book_filter">筛选</string>
+<string name="details_expanded">已展开</string>
+<string name="details_collapsed">已收起</string>
+<string name="reset_filters">清除筛选</string>
+
+<string name="mistake_notebook">复习本</string>
+<string name="mistakes_heading">待巩固单词：%1$d</string>
+<string name="mistakes_hint">每天练一点，记得更牢。</string>
+<string name="mistakes_empty">暂时没有需要复习的单词</string>
+<string name="mistakes_empty_hint">选择“再学一次”的单词会收录在这里。</string>
+<string name="explore_topics">按场景学习</string>
+<string name="all_lessons">全部课程</string>
+<string name="topic_food_short">餐饮</string>
+<string name="topic_transport_short">交通</string>
+<string name="topic_shopping_short">购物</string>
+<string name="topic_stay_short">住宿</string>
+<string name="topic_tourism_short">旅游</string>
+<string name="topic_safety_short">安全</string>
+<string name="learning_settings">学习设置</string>
+<string name="help_about">帮助与关于</string>
+<string name="your_journey">韩语学习记录</string>
+<string name="view_words">查看单词</string>
+<string name="daily_stamina">今日体力</string>
+<string name="search_label">搜索</string>
+</resources>

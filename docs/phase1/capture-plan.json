@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "screenId": "S00",
+      "locale": "zh-Hans",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "ja",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "zh-Hant",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "en",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "fil",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "vi",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "id",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S00",
+      "locale": "th",
+      "status": "native-only",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S01-language.png"
+    },
+    {
+      "screenId": "S01",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S01-language.png"
+    },
+    {
+      "screenId": "S01",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S01",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S02-guide.png"
+    },
+    {
+      "screenId": "S02",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S02-guide.png"
+    },
+    {
+      "screenId": "S02",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S02",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S03-home.png"
+    },
+    {
+      "screenId": "S03",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S03-home.png"
+    },
+    {
+      "screenId": "S03",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S03",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S04",
+      "locale": "zh-Hans",
+      "status": "captured",
+      "file": "zh-Hans-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "zh-Hant",
+      "status": "captured",
+      "file": "zh-Hant-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "fil",
+      "status": "captured",
+      "file": "fil-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "vi",
+      "status": "captured",
+      "file": "vi-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "id",
+      "status": "captured",
+      "file": "id-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S04",
+      "locale": "th",
+      "status": "captured",
+      "file": "th-S04-card-hidden.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "zh-Hans",
+      "status": "captured",
+      "file": "zh-Hans-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "zh-Hant",
+      "status": "captured",
+      "file": "zh-Hant-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "fil",
+      "status": "captured",
+      "file": "fil-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "vi",
+      "status": "captured",
+      "file": "vi-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "id",
+      "status": "captured",
+      "file": "id-S05-review-detail.png"
+    },
+    {
+      "screenId": "S05",
+      "locale": "th",
+      "status": "captured",
+      "file": "th-S05-review-detail.png"
+    },
+    {
+      "screenId": "S06",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S06",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S06-zoom.png"
+    },
+    {
+      "screenId": "S06",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S06",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S06-zoom.png"
+    },
+    {
+      "screenId": "S06",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S06",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S06",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S06",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S07-result.png"
+    },
+    {
+      "screenId": "S07",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S07-result.png"
+    },
+    {
+      "screenId": "S07",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S07",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S08",
+      "locale": "zh-Hans",
+      "status": "captured",
+      "file": "zh-Hans-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "zh-Hant",
+      "status": "captured",
+      "file": "zh-Hant-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "fil",
+      "status": "captured",
+      "file": "fil-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "vi",
+      "status": "captured",
+      "file": "vi-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "id",
+      "status": "captured",
+      "file": "id-S08-wordbook.png"
+    },
+    {
+      "screenId": "S08",
+      "locale": "th",
+      "status": "captured",
+      "file": "th-S08-wordbook.png"
+    },
+    {
+      "screenId": "S09",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S09",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S09-word-detail.png"
+    },
+    {
+      "screenId": "S09",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S09",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S09-word-detail.png"
+    },
+    {
+      "screenId": "S09",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S09",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S09",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S09",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S10-login.png"
+    },
+    {
+      "screenId": "S10",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S10-login.png"
+    },
+    {
+      "screenId": "S10",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S10",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S11-email.png"
+    },
+    {
+      "screenId": "S11",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S11-email.png"
+    },
+    {
+      "screenId": "S11",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S11",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S12-code.png"
+    },
+    {
+      "screenId": "S12",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S12-code.png"
+    },
+    {
+      "screenId": "S12",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S12",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S13-merge.png"
+    },
+    {
+      "screenId": "S13",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S13-merge.png"
+    },
+    {
+      "screenId": "S13",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S13",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S14-settings.png"
+    },
+    {
+      "screenId": "S14",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S14-settings.png"
+    },
+    {
+      "screenId": "S14",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S14",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S15-account.png"
+    },
+    {
+      "screenId": "S15",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S15-account.png"
+    },
+    {
+      "screenId": "S15",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S15",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S16-language.png"
+    },
+    {
+      "screenId": "S16",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S16-language.png"
+    },
+    {
+      "screenId": "S16",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S16",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "zh-Hans",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "ja",
+      "status": "captured",
+      "file": "ja-S17-sources.png"
+    },
+    {
+      "screenId": "S17",
+      "locale": "zh-Hant",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "en",
+      "status": "captured",
+      "file": "en-S17-sources.png"
+    },
+    {
+      "screenId": "S17",
+      "locale": "fil",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "vi",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "id",
+      "status": "planned",
+      "file": null
+    },
+    {
+      "screenId": "S17",
+      "locale": "th",
+      "status": "planned",
+      "file": null
+    }
+  ]
+}

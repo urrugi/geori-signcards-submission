@@ -1,0 +1,71 @@
+<resources><string name="content_error">Content could not be loaded.</string><string name="photo_error">Photo could not be loaded.</string><string name="retry_label">Retry</string><string name="save_error">Changes could not be saved.</string><string name="zoom_in">Zoom in</string>
+<string name="zoom_out">Zoom out</string>
+<string name="zoom_reset">Reset zoom</string>
+<string name="synthetic_photos">Sign photos are synthetic images created for learning.</string>
+<string name="audio_usage">Audio is provided for this non-commercial prototype. Commercial distribution requires the appropriate rights.</string>
+<string name="local_privacy">Your latest study dates, self-ratings, and badges are saved only on this device.</string>
+<string name="unlimited_stamina">Unlimited stamina</string>
+<string name="stamina_finished_title">Well done today!</string>
+<string name="stamina_finished_body">You used your last free stamina. All 3 bolts refill at midnight.</string>
+<string name="stamina_view_unlimited">See unlimited stamina</string>
+<string name="stamina_travel_pitch">Trip coming up? With unlimited stamina, you can fit in all the lessons you need before you go.</string>
+<string name="stamina_purchase_description">Buy once to study without using daily stamina.</string>
+<string name="stamina_owned">Unlimited stamina is active.</string>
+<string name="stamina_buy">Buy once · %1$s</string>
+<string name="stamina_restore">Restore purchase</string>
+<string name="stamina_checking">Checking Google Play…</string>
+<string name="stamina_restored">Purchase restored.</string>
+<string name="stamina_not_owned">No unlimited stamina purchase found on this Google Play account.</string>
+<string name="stamina_pending">Payment is pending in Google Play.</string>
+<string name="stamina_play_unavailable">Google Play is unavailable. Try again later.</string>
+<plurals name="word_count"><item quantity="one">%d word</item><item quantity="other">%d words</item></plurals>
+<plurals name="study_progress"><item quantity="one">%1$d / %2$d word rated</item><item quantity="other">%1$d / %2$d words rated</item></plurals>
+<string name="auth_not_configured">This sign-in method is not ready yet. Please use email.</string>
+<string name="auth_network">Could not connect. Check your connection and try again.</string>
+<string name="auth_rate">Please wait a minute before trying again.</string>
+<string name="auth_expired">This sign-in link has expired. Please request a new one.</string>
+<string name="auth_failed">Sign-in did not finish. Please try again.</string>
+<string name="auth_send_link">Send sign-in link</string>
+<string name="auth_link_sent">Open the link in the email on this Android device to return to the app.</string>
+<string name="auth_verified">Sign-in verified. Choose how to handle your device progress before switching accounts.</string>
+<string name="sync_conflict">A newer record from another device was kept. Recent answers on this device are still saved.</string>
+<string name="sync_reset">Study progress was reset on another device. This device has been updated.</string>
+<string name="sync_clock">This answer could not be synced because its time was in the future. Check the device clock and study the word again.</string>
+<string name="account_pending">This request is still being confirmed. Your study records stay on this device until it finishes.</string>
+<string name="account_reset_body">Reset the study records in your account on all devices? Your language and sound settings will stay. Badge progress is also reset.</string>
+<string name="account_delete_body">Delete your GEORI account and its study records? This cannot be undone. Records from before sign-in stay on this device.</string>
+<string name="account_logout_body">Sign out on this device? Unsent answers stay here and sync when you sign in to the same account again.</string>
+<string name="auth_same_account">Use the same account to reconnect. To switch accounts, sign out first.</string>
+<string name="sync_failed">The account update did not finish. Your records are still saved on this device.</string>
+    <string name="account_sync_now">Sync now</string>
+    <string name="account_synced">Progress synced</string>
+    <string name="auth_invalid_code">This sign-in link is invalid. Request a new link.</string>
+    <string name="auth_guest_progress">On this device</string>
+    <string name="auth_account_progress">In your account</string>
+<string name="auth_no_credentials">No Google sign-in credential is available on this device. Add or check your Google account in device settings, then try again, or sign in with email.</string>
+<plurals name="available_word_count"><item quantity="one">%d available word</item><item quantity="other">%d available words</item></plurals>
+<string name="book_filter">Filter</string>
+<string name="details_expanded">Expanded</string>
+<string name="details_collapsed">Collapsed</string>
+<string name="reset_filters">Reset filters</string>
+
+<string name="mistake_notebook">Mistake notebook</string>
+<string name="mistakes_heading">Words to revisit: %1$d</string>
+<string name="mistakes_hint">A little practice goes a long way.</string>
+<string name="mistakes_empty">A fresh page.</string>
+<string name="mistakes_empty_hint">Words marked “Review again” will appear here.</string>
+<string name="explore_topics">Explore by topic</string>
+<string name="all_lessons">All lessons</string>
+<string name="topic_food_short">Food</string>
+<string name="topic_transport_short">Transport</string>
+<string name="topic_shopping_short">Shopping</string>
+<string name="topic_stay_short">Stay</string>
+<string name="topic_tourism_short">Travel</string>
+<string name="topic_safety_short">Safety</string>
+<string name="learning_settings">Learning</string>
+<string name="help_about">Help &amp; about</string>
+<string name="your_journey">Your Korean journey</string>
+<string name="view_words">View words</string>
+<string name="daily_stamina">Daily stamina</string>
+<string name="search_label">Search</string>
+</resources>

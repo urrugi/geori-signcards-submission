@@ -1,0 +1,140 @@
+[
+  {
+    "file": "theme-signs-1.png",
+    "ids": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "words": [
+      "돼지고기",
+      "소고기",
+      "닭고기",
+      "해산물",
+      "새우",
+      "우유",
+      "계란",
+      "땅콩",
+      "밀"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary photographic sign contact sheet. ONE square image, precisely 3 columns by 3 rows of equal square photographs, no borders or gutters. Each cell is a realistic Korean sign or printed label, centered and legible, with modest natural surroundings, main sign occupies central 65 percent of cell. Food words on ingredient/menu plaques; transport words on station/airport wayfinding boards; retail words on checkout/service notices; lodging on hotel plaques; facility words on restroom/accessibility/family-service signage; recycling on labeled waste bins. Vary material and lighting naturally. No brands, no people, no English translations, no tiny secondary text. Exact Hangul text in left-to-right top-to-bottom order: 1: \"돼지고기\"; 2: \"소고기\"; 3: \"닭고기\"; 4: \"해산물\"; 5: \"새우\"; 6: \"우유\"; 7: \"계란\"; 8: \"땅콩\"; 9: \"밀\". All Korean letters must be spelled correctly. Every label self-contained, no text crossing tile boundaries. Authentic-looking photography, no UI, no illustration, no watermarks.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "theme-signs-2.png",
+    "ids": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "words": [
+      "채식",
+      "비건",
+      "알레르기",
+      "출발",
+      "도착",
+      "열차",
+      "승차권",
+      "개찰구",
+      "출국"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary photographic sign contact sheet. ONE square image, precisely 3 columns by 3 rows of equal square photographs, no borders or gutters. Each cell is a realistic Korean sign or printed label, centered and legible, with modest natural surroundings, main sign occupies central 65 percent of cell. Food words on ingredient/menu plaques; transport words on station/airport wayfinding boards; retail words on checkout/service notices; lodging on hotel plaques; facility words on restroom/accessibility/family-service signage; recycling on labeled waste bins. Vary material and lighting naturally. No brands, no people, no English translations, no tiny secondary text. Exact Hangul text in left-to-right top-to-bottom order: 1: \"채식\"; 2: \"비건\"; 3: \"알레르기\"; 4: \"출발\"; 5: \"도착\"; 6: \"열차\"; 7: \"승차권\"; 8: \"개찰구\"; 9: \"출국\". All Korean letters must be spelled correctly. Every label self-contained, no text crossing tile boundaries. Authentic-looking photography, no UI, no illustration, no watermarks.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "theme-signs-3.png",
+    "ids": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "words": [
+      "입국",
+      "수하물",
+      "탑승구",
+      "보관함",
+      "면세",
+      "세금 환급",
+      "교환",
+      "가격",
+      "계산대"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary photographic sign contact sheet. ONE square image, precisely 3 columns by 3 rows of equal square photographs, no borders or gutters. Each cell is a realistic Korean sign or printed label, centered and legible, with modest natural surroundings, main sign occupies central 65 percent of cell. Food words on ingredient/menu plaques; transport words on station/airport wayfinding boards; retail words on checkout/service notices; lodging on hotel plaques; facility words on restroom/accessibility/family-service signage; recycling on labeled waste bins. Vary material and lighting naturally. No brands, no people, no English translations, no tiny secondary text. Exact Hangul text in left-to-right top-to-bottom order: 1: \"입국\"; 2: \"수하물\"; 3: \"탑승구\"; 4: \"보관함\"; 5: \"면세\"; 6: \"세금 환급\"; 7: \"교환\"; 8: \"가격\"; 9: \"계산대\". All Korean letters must be spelled correctly. Every label self-contained, no text crossing tile boundaries. Authentic-looking photography, no UI, no illustration, no watermarks.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "theme-signs-4.png",
+    "ids": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "words": [
+      "여권",
+      "접수",
+      "번호표",
+      "객실",
+      "체크인",
+      "체크아웃",
+      "조식",
+      "관광안내소",
+      "분실물"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary photographic sign contact sheet. ONE square image, precisely 3 columns by 3 rows of equal square photographs, no borders or gutters. Each cell is a realistic Korean sign or printed label, centered and legible, with modest natural surroundings, main sign occupies central 65 percent of cell. Food words on ingredient/menu plaques; transport words on station/airport wayfinding boards; retail words on checkout/service notices; lodging on hotel plaques; facility words on restroom/accessibility/family-service signage; recycling on labeled waste bins. Vary material and lighting naturally. No brands, no people, no English translations, no tiny secondary text. Exact Hangul text in left-to-right top-to-bottom order: 1: \"여권\"; 2: \"접수\"; 3: \"번호표\"; 4: \"객실\"; 5: \"체크인\"; 6: \"체크아웃\"; 7: \"조식\"; 8: \"관광안내소\"; 9: \"분실물\". All Korean letters must be spelled correctly. Every label self-contained, no text crossing tile boundaries. Authentic-looking photography, no UI, no illustration, no watermarks.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "theme-signs-5.png",
+    "ids": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+    ],
+    "words": [
+      "남자",
+      "여자",
+      "장애인",
+      "휠체어",
+      "수유실",
+      "유모차",
+      "재활용",
+      "분리수거"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary photographic sign contact sheet. ONE square image, precisely 3 columns by 3 rows of equal square photographs, no borders or gutters. Each cell is a realistic Korean sign or printed label, centered and legible, with modest natural surroundings, main sign occupies central 65 percent of cell. Food words on ingredient/menu plaques; transport words on station/airport wayfinding boards; retail words on checkout/service notices; lodging on hotel plaques; facility words on restroom/accessibility/family-service signage; recycling on labeled waste bins. Vary material and lighting naturally. No brands, no people, no English translations, no tiny secondary text. Exact Hangul text in left-to-right top-to-bottom order: 1: \"남자\"; 2: \"여자\"; 3: \"장애인\"; 4: \"휠체어\"; 5: \"수유실\"; 6: \"유모차\"; 7: \"재활용\"; 8: \"분리수거\". Cell 9: plain realistic green plant against wall, no letters (unused tile). All Korean letters must be spelled correctly. Every label self-contained, no text crossing tile boundaries. Authentic-looking photography, no UI, no illustration, no watermarks.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "words": [
+      "식당",
+      "커피",
+      "빵집",
+      "음식",
+      "포장",
+      "배달",
+      "메뉴",
+      "주문",
+      "계산"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"식당\"; 2: \"커피\"; 3: \"빵집\"; 4: \"음식\"; 5: \"포장\"; 6: \"배달\"; 7: \"메뉴\"; 8: \"주문\"; 9: \"계산\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-01.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-dcf9fe37-a48b-472c-aaa1-d7e4565c1895.png",
+    "mode": "built-in image_gen"
+  },
+  {
+    "ids": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20
+    ],
+    "words": [
+      "물",
+      "고기",
+      "국수",
+      "김밥",
+      "매운맛",
+      "마트",
+      "서점",
+      "세탁소",
+      "미용실"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"물\"; 2: \"고기\"; 3: \"국수\"; 4: \"김밥\"; 5: \"매운맛\"; 6: \"마트\"; 7: \"서점\"; 8: \"세탁소\"; 9: \"미용실\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-02.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-471db513-f905-4b8a-89ec-8c069a525154.png",
+    "mode": "built-in image_gen"
+  },
+  {
+    "ids": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "words": [
+      "은행",
+      "시장",
+      "꽃집",
+      "안경",
+      "옷",
+      "신발",
+      "화장품",
+      "문구",
+      "할인"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"은행\"; 2: \"시장\"; 3: \"꽃집\"; 4: \"안경\"; 5: \"옷\"; 6: \"신발\"; 7: \"화장품\"; 8: \"문구\"; 9: \"할인\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-03.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-e33ec75d-45b6-4b9b-be84-85385532fa7f.png",
+    "mode": "built-in image_gen"
+  },
+  {
+    "ids": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "words": [
+      "지하철",
+      "버스",
+      "택시",
+      "역",
+      "공항",
+      "표",
+      "환승",
+      "엘리베이터",
+      "계단"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"지하철\"; 2: \"버스\"; 3: \"택시\"; 4: \"역\"; 5: \"공항\"; 6: \"표\"; 7: \"환승\"; 8: \"엘리베이터\"; 9: \"계단\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-04.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-4c6f6511-98d6-4613-a812-60b67cf280b0.png",
+    "mode": "built-in image_gen"
+  },
+  {
+    "ids": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "words": [
+      "승강장",
+      "정류장",
+      "화장실",
+      "금연",
+      "영업중",
+      "휴무",
+      "환영",
+      "예약",
+      "무료"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"승강장\"; 2: \"정류장\"; 3: \"화장실\"; 4: \"금연\"; 5: \"영업중\"; 6: \"휴무\"; 7: \"환영\"; 8: \"예약\"; 9: \"무료\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-05.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-27d9b5d0-3cfd-4044-b9a7-51c4d02a5ebf.png",
+    "mode": "built-in image_gen"
+  },
+  {
+    "ids": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "words": [
+      "유료",
+      "주의",
+      "위험",
+      "출입금지",
+      "비상구",
+      "안내",
+      "문의",
+      "대기",
+      "만석"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: Korean vocabulary app photographic sign assets. Create one square contact sheet of exactly 3 columns by 3 rows of equal-sized independent square photographs, zero gutters, zero borders, aligned tile edges at exactly thirds. Photorealistic everyday Korean streets and indoor public/shop notice signs. Each cell shows one large clearly readable Korean sign in natural daylight with realistic architectural surroundings. Signs may be storefronts, window stickers, menu plaques or public wayfinding as appropriate to each word. Make the MAIN text exactly the specified word, complete and correctly spelled, no other writing, no English translations, no brands, no people, no watermarks. Vary warm/weathered shop signs, blue/green directional signs, paper notices. The cell order left-to-right top-to-bottom is: 1: \"유료\"; 2: \"주의\"; 3: \"위험\"; 4: \"출입금지\"; 5: \"비상구\"; 6: \"안내\"; 7: \"문의\"; 8: \"대기\"; 9: \"만석\". All nine phrases accurately readable. Main sign occupies central 65 percent, text centered around vertical 40 percent. Do not merge tiles or spill text into neighboring tile. Exactly nine separate street-sign photographs in a precise 3x3 grid. Large square output. No illustrative graphics or UI.",
+    "file": "assets/sign-photos-06.png",
+    "generatedPath": "C:\\workspace\\.codex\\generated_images\\01a11497-4f94-77b2-a0e6-fc5a680ee74b\\exec-d5cdde2b-060f-4580-921f-08e5978d67ec.png",
+    "mode": "built-in image_gen"
+  }
+]

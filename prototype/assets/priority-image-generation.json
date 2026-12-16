@@ -1,0 +1,112 @@
+[
+  {
+    "file": "priority-signs-1.png",
+    "ids": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "words": [
+      "병원",
+      "응급실",
+      "경찰서",
+      "영업시간",
+      "준비 중",
+      "주문 마감"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: a photographic contact sheet for Korean sign vocabulary learning. Create ONE landscape image of exactly 3 columns and 2 rows of independent equal size photographs, no gaps, no borders. Each tile shows a realistic Korean shop/public-space sign with natural surrounding architecture. Large clear Korean letters must read EXACTLY the specified text, one sign per photo. No other text, no English, no brands, no people. Each sign is centered, occupies central 65% of its tile, leave comfortable space around lettering. Vary realistic materials and settings fitting the word: hospital/police exterior, shop window notices, checkout labels, transit wayfinding, safety notices or hotel counters. Left-to-right top-to-bottom text: 1: \"병원\"; 2: \"응급실\"; 3: \"경찰서\"; 4: \"영업시간\"; 5: \"준비 중\"; 6: \"주문 마감\". Correct readable Hangul. Six separate photorealistic pictures in strict 3x2 grid. No illustrations or UI.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "priority-signs-2.png",
+    "ids": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "words": [
+      "품절",
+      "셀프",
+      "반납",
+      "결제",
+      "카드",
+      "현금"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: a photographic contact sheet for Korean sign vocabulary learning. Create ONE landscape image of exactly 3 columns and 2 rows of independent equal size photographs, no gaps, no borders. Each tile shows a realistic Korean shop/public-space sign with natural surrounding architecture. Large clear Korean letters must read EXACTLY the specified text, one sign per photo. No other text, no English, no brands, no people. Each sign is centered, occupies central 65% of its tile, leave comfortable space around lettering. Vary realistic materials and settings fitting the word: hospital/police exterior, shop window notices, checkout labels, transit wayfinding, safety notices or hotel counters. Left-to-right top-to-bottom text: 1: \"품절\"; 2: \"셀프\"; 3: \"반납\"; 4: \"결제\"; 5: \"카드\"; 6: \"현금\". Correct readable Hangul. Six separate photorealistic pictures in strict 3x2 grid. No illustrations or UI.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "priority-signs-3.png",
+    "ids": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "words": [
+      "영수증",
+      "교통카드",
+      "충전",
+      "잔액",
+      "타는 곳",
+      "내리는 곳"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: a photographic contact sheet for Korean sign vocabulary learning. Create ONE landscape image of exactly 3 columns and 2 rows of independent equal size photographs, no gaps, no borders. Each tile shows a realistic Korean shop/public-space sign with natural surrounding architecture. Large clear Korean letters must read EXACTLY the specified text, one sign per photo. No other text, no English, no brands, no people. Each sign is centered, occupies central 65% of its tile, leave comfortable space around lettering. Vary realistic materials and settings fitting the word: hospital/police exterior, shop window notices, checkout labels, transit wayfinding, safety notices or hotel counters. Left-to-right top-to-bottom text: 1: \"영수증\"; 2: \"교통카드\"; 3: \"충전\"; 4: \"잔액\"; 5: \"타는 곳\"; 6: \"내리는 곳\". Correct readable Hangul. Six separate photorealistic pictures in strict 3x2 grid. No illustrations or UI.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "priority-signs-4.png",
+    "ids": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "words": [
+      "소화기",
+      "대피",
+      "미끄럼 주의",
+      "매진",
+      "쓰레기통",
+      "환불"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: a photographic contact sheet for Korean sign vocabulary learning. Create ONE landscape image of exactly 3 columns and 2 rows of independent equal size photographs, no gaps, no borders. Each tile shows a realistic Korean shop/public-space sign with natural surrounding architecture. Large clear Korean letters must read EXACTLY the specified text, one sign per photo. No other text, no English, no brands, no people. Each sign is centered, occupies central 65% of its tile, leave comfortable space around lettering. Vary realistic materials and settings fitting the word: hospital/police exterior, shop window notices, checkout labels, transit wayfinding, safety notices or hotel counters. Left-to-right top-to-bottom text: 1: \"소화기\"; 2: \"대피\"; 3: \"미끄럼 주의\"; 4: \"매진\"; 5: \"쓰레기통\"; 6: \"환불\". Correct readable Hangul. Six separate photorealistic pictures in strict 3x2 grid. No illustrations or UI.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  },
+  {
+    "file": "priority-signs-5.png",
+    "ids": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "words": [
+      "환전",
+      "매표소",
+      "방향",
+      "호텔",
+      "프런트",
+      "짐 보관"
+    ],
+    "prompt": "Use case: photorealistic-natural. Asset type: a photographic contact sheet for Korean sign vocabulary learning. Create ONE landscape image of exactly 3 columns and 2 rows of independent equal size photographs, no gaps, no borders. Each tile shows a realistic Korean shop/public-space sign with natural surrounding architecture. Large clear Korean letters must read EXACTLY the specified text, one sign per photo. No other text, no English, no brands, no people. Each sign is centered, occupies central 65% of its tile, leave comfortable space around lettering. Vary realistic materials and settings fitting the word: hospital/police exterior, shop window notices, checkout labels, transit wayfinding, safety notices or hotel counters. Left-to-right top-to-bottom text: 1: \"환전\"; 2: \"매표소\"; 3: \"방향\"; 4: \"호텔\"; 5: \"프런트\"; 6: \"짐 보관\". Correct readable Hangul. Six separate photorealistic pictures in strict 3x2 grid. No illustrations or UI.",
+    "method": "imagegen built-in",
+    "created": "2026-10-15"
+  }
+]

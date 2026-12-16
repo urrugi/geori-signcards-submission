@@ -1,0 +1,71 @@
+<resources><string name="content_error">Hindi ma-load ang aralin.</string><string name="photo_error">Hindi ma-load ang larawan.</string><string name="retry_label">Subukan muli</string><string name="save_error">Hindi na-save ang mga pagbabago.</string><string name="zoom_in">Palakihin</string>
+<string name="zoom_out">Paliitin</string>
+<string name="zoom_reset">Ibalik ang laki</string>
+<string name="synthetic_photos">Mga ginawang larawan ng karatula para sa pag-aaral ang mga larawang ito.</string>
+<string name="audio_usage">Para sa di-komersiyal na prototype ang audio. Kailangan ang tamang karapatan bago ito ipamahagi nang komersiyal.</string>
+<string name="local_privacy">Sa device na ito lang naka-save ang huling petsa ng pag-aaral, sariling pagtatasa at mga badge.</string>
+<string name="unlimited_stamina">Walang limitasyong stamina</string>
+<string name="stamina_finished_title">Mahusay ang ginawa mo ngayong araw!</string>
+<string name="stamina_finished_body">Naubos mo na ang libreng stamina ngayong araw. Mapupuno ulit ang tatlo pagsapit ng hatinggabi.</string>
+<string name="stamina_view_unlimited">Tingnan ang walang limitasyong stamina</string>
+<string name="stamina_travel_pitch">Malapit na ba ang biyahe mo? Sa walang limitasyong stamina, mapag-aaralan mo ang mga araling kailangan mo bago umalis.</string>
+<string name="stamina_purchase_description">Isang beses lang bumili para makapag-aral nang hindi nababawasan ang stamina araw-araw.</string>
+<string name="stamina_owned">Aktibo na ang walang limitasyong stamina.</string>
+<string name="stamina_buy">Isang beses na pagbili · %1$s</string>
+<string name="stamina_restore">Ibalik ang binili</string>
+<string name="stamina_checking">Tinitingnan sa Google Play…</string>
+<string name="stamina_restored">Naibalik na ang binili.</string>
+<string name="stamina_not_owned">Walang nakitang pagbili ng walang limitasyong stamina sa Google Play account na ito.</string>
+<string name="stamina_pending">Pinoproseso pa ng Google Play ang bayad.</string>
+<string name="stamina_play_unavailable">Hindi makakonekta sa Google Play. Subukan ulit mamaya.</string>
+<plurals name="word_count"><item quantity="one">%d salita</item><item quantity="other">%d salita</item></plurals>
+<plurals name="study_progress"><item quantity="one">%1$d / %2$d salita ang nasuri</item><item quantity="other">%1$d / %2$d salita ang nasuri</item></plurals>
+<string name="auth_not_configured">Hindi pa handa ang paraang ito. Gamitin muna ang email.</string>
+<string name="auth_network">Hindi makakonekta. Tingnan ang internet at subukan ulit.</string>
+<string name="auth_rate">Maghintay muna ng isang minuto bago subukan ulit.</string>
+<string name="auth_expired">Paso na ang link. Humingi ng bagong link para makapasok.</string>
+<string name="auth_failed">Hindi natuloy ang pag-sign in. Subukan ulit.</string>
+<string name="auth_send_link">Magpadala ng link para makapasok</string>
+<string name="auth_link_sent">Buksan ang link sa email gamit ang Android device na ito para bumalik sa app.</string>
+<string name="auth_verified">Nakumpirma na ang pag-sign in. Piliin muna ang gagawin sa pag-aaral na naka-save sa device bago lumipat ng account.</string>
+<string name="sync_conflict">Mas bagong tala mula sa ibang device ang ginamit. Naka-save pa rin ang mga huling sagot sa device na ito.</string>
+<string name="sync_reset">Na-reset ang pag-aaral sa ibang device. Na-update na rin ang device na ito.</string>
+<string name="sync_clock">Hindi na-sync ang sagot dahil nasa hinaharap ang oras nito. Itama ang oras ng device at pag-aralan ulit ang salita.</string>
+<string name="account_pending">Kinukumpirma pa ang request. Mananatili sa device ang tala ng pag-aaral hanggang matapos ito.</string>
+<string name="account_reset_body">I-reset ang pag-aaral ng account sa lahat ng device? Hindi mababago ang wika at tunog. Mare-reset din ang progreso ng mga badge.</string>
+<string name="account_delete_body">Burahin ang GEORI account at pag-aaral nito? Hindi ito maibabalik. Mananatili rito ang mga tala bago ka nag-sign in.</string>
+<string name="account_logout_body">Mag-sign out sa device na ito? Mananatili rito ang hindi pa naipapadalang sagot at isi-sync sa susunod na pag-sign in sa parehong account.</string>
+<string name="auth_same_account">Gamitin ang parehong account para makakonekta ulit. Mag-sign out muna kung lilipat ng account.</string>
+<string name="sync_failed">Hindi natapos ang pag-update ng account. Naka-save pa rin ang mga tala sa device na ito.</string>
+    <string name="account_sync_now">I-sync ngayon</string>
+    <string name="account_synced">Naka-sync ang pag-aaral</string>
+    <string name="auth_invalid_code">Hindi valid ang link na ito. Humiling ng bagong link para mag-sign in.</string>
+    <string name="auth_guest_progress">Sa device na ito</string>
+    <string name="auth_account_progress">Sa iyong account</string>
+<string name="auth_no_credentials">Walang magamit na Google sign-in sa device na ito. Idagdag o tingnan ang Google account sa settings ng device at subukan muli, o mag-sign in gamit ang email.</string>
+<plurals name="available_word_count"><item quantity="one">%d salitang maaaring aralin</item><item quantity="other">%d salitang maaaring aralin</item></plurals>
+<string name="book_filter">Salain</string>
+<string name="details_expanded">Nakabukas</string>
+<string name="details_collapsed">Nakatiklop</string>
+<string name="reset_filters">I-clear ang mga filter</string>
+
+<string name="mistake_notebook">Balikan ang mga salita</string>
+<string name="mistakes_heading">Mga salitang babalikan: %1$d</string>
+<string name="mistakes_hint">Kaunting praktis araw-araw, malaking tulong.</string>
+<string name="mistakes_empty">Wala pang kailangang balikan</string>
+<string name="mistakes_empty_hint">Dito mapupunta ang mga salitang gusto mong aralin ulit.</string>
+<string name="explore_topics">Pumili ng sitwasyon</string>
+<string name="all_lessons">Lahat ng aralin</string>
+<string name="topic_food_short">Pagkain</string>
+<string name="topic_transport_short">Biyahe</string>
+<string name="topic_shopping_short">Pamimili</string>
+<string name="topic_stay_short">Tuloyan</string>
+<string name="topic_tourism_short">Pasyalan</string>
+<string name="topic_safety_short">Kaligtasan</string>
+<string name="learning_settings">Pag-aaral</string>
+<string name="help_about">Tulong at impormasyon</string>
+<string name="your_journey">Pag-usad mo sa Korean</string>
+<string name="view_words">Tingnan ang mga salita</string>
+<string name="daily_stamina">Lakas para sa araw</string>
+<string name="search_label">Maghanap</string>
+</resources>

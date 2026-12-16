@@ -1,0 +1,5148 @@
+{
+  "134": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_134.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/134.mp3",
+      "nativeAsset": "content/audio/134.mp3",
+      "sha256": "e968a0d21db7d9acc42e672c3b87f3c76e6d73654d6028b9da19260e3a7e520a",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/134-example.mp3",
+      "nativeAsset": "content/audio/134-example.mp3",
+      "sha256": "81dd25a16b4e6a9cfe190c7cd7aeeab59fa1b6aacc0bb6ce686f2a2896d026bc",
+      "bytes": 75275
+    }
+  },
+  "135": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_135.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/135.mp3",
+      "nativeAsset": "content/audio/135.mp3",
+      "sha256": "61b7e23bd610c03b6540a94373a9a89cdb9af02f8eade0305df04aed6303d0b6",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/135-example.mp3",
+      "nativeAsset": "content/audio/135-example.mp3",
+      "sha256": "da32f7cd571e59267aff34a6919734de5af67dba9a073ddb556acb00de39d98a",
+      "bytes": 75275
+    }
+  },
+  "136": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_136.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/136.mp3",
+      "nativeAsset": "content/audio/136.mp3",
+      "sha256": "fdda0c348593237a2d88f95133234411a1f13d3410ad5005ca126ecbea6fc170",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/136-example.mp3",
+      "nativeAsset": "content/audio/136-example.mp3",
+      "sha256": "a539dacb987fcc551671c70034e8ffb2f20987d1fcf1671b5a58f830d675df93",
+      "bytes": 69006
+    }
+  },
+  "137": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_137.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/137.mp3",
+      "nativeAsset": "content/audio/137.mp3",
+      "sha256": "2b25e326232b1cfcbd26d22475c3208481ba2d0f8485c8cfa7a37a9777c3e2c4",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/137-example.mp3",
+      "nativeAsset": "content/audio/137-example.mp3",
+      "sha256": "801827a3c5401a8e13637aee4c54567eaf7a86288318d9789fb209eb35e40feb",
+      "bytes": 144239
+    }
+  },
+  "138": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_138.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/138.mp3",
+      "nativeAsset": "content/audio/138.mp3",
+      "sha256": "7d23394c38305c1476c5581219ef39ce82128ce91acad7ae71465814589b13b8",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/138-example.mp3",
+      "nativeAsset": "content/audio/138-example.mp3",
+      "sha256": "7c78b5d67309527a3f74f0215706a52426efc7b97d4f6e7fa29acb6872b5d0a2",
+      "bytes": 73186
+    }
+  },
+  "139": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-00.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "716f15c3463a807b7fa8bc32947121778f4827ac37b493880ddfd500697cffb9",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_139.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/139.mp3",
+      "nativeAsset": "content/audio/139.mp3",
+      "sha256": "54db17222ad83fa149704e8abbf344b6a8722247346c5345697977dc0ffd88e9",
+      "bytes": 52288
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/139-example.mp3",
+      "nativeAsset": "content/audio/139-example.mp3",
+      "sha256": "e87c8fa728747a5dc3bb28faf74c9d60c4f5d323d4a25eeed6c7565eaf0391d4",
+      "bytes": 97218
+    }
+  },
+  "140": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_140.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/140.mp3",
+      "nativeAsset": "content/audio/140.mp3",
+      "sha256": "421c1b2bc3798e6e55a31c0dfa4065b9f9af8ec764ccbec949f0c47c34c8da2f",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/140-example.mp3",
+      "nativeAsset": "content/audio/140-example.mp3",
+      "sha256": "33e33d404bdbd3924f57b654498a5d1fc37a8b03678765cb9e9cc8d1db0b5a4c",
+      "bytes": 110802
+    }
+  },
+  "141": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_141.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/141.mp3",
+      "nativeAsset": "content/audio/141.mp3",
+      "sha256": "91d15e8a3f54445e7407b06dfd07ddb3519aadfc24146bed019257441d5665ce",
+      "bytes": 63781
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/141-example.mp3",
+      "nativeAsset": "content/audio/141-example.mp3",
+      "sha256": "f744821b7272d324d2ae7e91f96ac73fc215cf7492036cd35844af27416bc3db",
+      "bytes": 71096
+    }
+  },
+  "142": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_142.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/142.mp3",
+      "nativeAsset": "content/audio/142.mp3",
+      "sha256": "b3ae6e32ec0572c53f40367a13a4d6d67b4477aa8b92e80e6da52abbd7273f1f",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/142-example.mp3",
+      "nativeAsset": "content/audio/142-example.mp3",
+      "sha256": "edac331c4359106440d47498aacc9725b6bb372b100e9baa3101225d7dc24eaa",
+      "bytes": 61692
+    }
+  },
+  "143": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_143.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/143.mp3",
+      "nativeAsset": "content/audio/143.mp3",
+      "sha256": "dc5cb0bbe953d7e83b14036cbdcb89633c4007f1eb87c3a8d69f162511f7cafd",
+      "bytes": 42884
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/143-example.mp3",
+      "nativeAsset": "content/audio/143-example.mp3",
+      "sha256": "0c0e94442317351ad78585120f787d9f5342d729b3a77af990916fe31976795e",
+      "bytes": 59602
+    }
+  },
+  "144": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_144.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/144.mp3",
+      "nativeAsset": "content/audio/144.mp3",
+      "sha256": "23df712a0dda1bd0628724a3c2997df9816c5afce109e369a9355855f13baccf",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/144-example.mp3",
+      "nativeAsset": "content/audio/144-example.mp3",
+      "sha256": "cd2d9a5da003d329b485a1a61fdb0ac6bf56168e172d95d0759e52aebb3af7ef",
+      "bytes": 73186
+    }
+  },
+  "145": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-01.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "3569dce4fab2fc633da8e5d093a3c5ad1af6e03f34d29525d6724304fd249a82",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_145.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/145.mp3",
+      "nativeAsset": "content/audio/145.mp3",
+      "sha256": "220748da9f515a047f39783f8e98aadfa5b4a07740268269a796a11091abefda",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/145-example.mp3",
+      "nativeAsset": "content/audio/145-example.mp3",
+      "sha256": "505d77723944cd3bb625ec59055b7823a572d2b3b694a2c0519e8c3c8817aa18",
+      "bytes": 73186
+    }
+  },
+  "146": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_146.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/146.mp3",
+      "nativeAsset": "content/audio/146.mp3",
+      "sha256": "3b305042fca698097b98a7a76fe022ce192860c57c8d1da960befc393f3ea2a1",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/146-example.mp3",
+      "nativeAsset": "content/audio/146-example.mp3",
+      "sha256": "40bd9fc7eb2810924a664e807e8eadf7eefc0748d3210e3c9549106cd08b5afa",
+      "bytes": 75275
+    }
+  },
+  "147": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_147.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/147.mp3",
+      "nativeAsset": "content/audio/147.mp3",
+      "sha256": "546db856fef078ecc19c79d0f01950d57703bc65cd89d70ba64ad1a946809a26",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/147-example.mp3",
+      "nativeAsset": "content/audio/147-example.mp3",
+      "sha256": "5d36753463755e3d40433ab2632975f0a90a94253de6dea8526f18ce626f4661",
+      "bytes": 120206
+    }
+  },
+  "148": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_148.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/148.mp3",
+      "nativeAsset": "content/audio/148.mp3",
+      "sha256": "14e332dbbc7eeeab136a908ac3d6e3a6f4794d8568c5181fcf9b30556d746250",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/148-example.mp3",
+      "nativeAsset": "content/audio/148-example.mp3",
+      "sha256": "7181070d4b802c7ad4e301176b2e535c9a8fd7c2298350f722245620640a6414",
+      "bytes": 127520
+    }
+  },
+  "149": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_149.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/149.mp3",
+      "nativeAsset": "content/audio/149.mp3",
+      "sha256": "fc8fc16276f0c6410241d130cbca84f0b0df22d59432137eb8d7cf959d28ced9",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/149-example.mp3",
+      "nativeAsset": "content/audio/149-example.mp3",
+      "sha256": "187d72577a4a91d416676e37270cb9d70b2cb5669ccfccce3f90762422f4f3ff",
+      "bytes": 63781
+    }
+  },
+  "150": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_150.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/150.mp3",
+      "nativeAsset": "content/audio/150.mp3",
+      "sha256": "9580cb027417d62fe6432f7af518daf3673d7ccb7cc087fca2cfdabad926f306",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/150-example.mp3",
+      "nativeAsset": "content/audio/150-example.mp3",
+      "sha256": "616e760302a810514b7610f9f63ce766798a8e2fa6631eb5ad0c70f20e0a5fbd",
+      "bytes": 75275
+    }
+  },
+  "151": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-02.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c5926cad476c12f6fc48eab4e61afab11c6b0db47bc325b95ca04fc80e2a3f45",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_151.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/151.mp3",
+      "nativeAsset": "content/audio/151.mp3",
+      "sha256": "550c454b4225f46b99df6b4a21196e2aaed7cd346c6cc56206de392e9972ad04",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/151-example.mp3",
+      "nativeAsset": "content/audio/151-example.mp3",
+      "sha256": "1ce97646c3b196e41dae078f8bb6a6f80c17dab073796fbe24b8558a08de32d2",
+      "bytes": 73186
+    }
+  },
+  "152": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_152.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/152.mp3",
+      "nativeAsset": "content/audio/152.mp3",
+      "sha256": "0e878dd7b66cbe40a560248019cd129473a0faa68e2ed0dddaa8b614c5db7c23",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/152-example.mp3",
+      "nativeAsset": "content/audio/152-example.mp3",
+      "sha256": "338cca7e0d669a9b022e9aa47078a8158e3f0fc7daf57857bcebc7b95b2f500e",
+      "bytes": 80500
+    }
+  },
+  "153": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_153.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/153.mp3",
+      "nativeAsset": "content/audio/153.mp3",
+      "sha256": "00536bc910cacd6de8ab381250e3b79a7b12f32a71301193083aca422c5693a6",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/153-example.mp3",
+      "nativeAsset": "content/audio/153-example.mp3",
+      "sha256": "10e9e38e4d6457b5bd3990130f2c7c82c9125187af52b97bb349c95bd7132bd3",
+      "bytes": 122296
+    }
+  },
+  "154": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_154.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/154.mp3",
+      "nativeAsset": "content/audio/154.mp3",
+      "sha256": "256609e572338a284e6e3f8513349b92cf9ae794adc47ba26fb957cf168ebadd",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/154-example.mp3",
+      "nativeAsset": "content/audio/154-example.mp3",
+      "sha256": "310e3bf79d21a4f62a6572b568b0c3f44e7cb9dbd608f051ef1ba95e29f2c565",
+      "bytes": 84679
+    }
+  },
+  "155": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_155.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/155.mp3",
+      "nativeAsset": "content/audio/155.mp3",
+      "sha256": "8444c371cb733a4d3eb6145e5fb7132fcfe8837f0c4515d5f7e46c80fb71202b",
+      "bytes": 84679
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/155-example.mp3",
+      "nativeAsset": "content/audio/155-example.mp3",
+      "sha256": "cf9e0e0d7ac7619ba11ab88257513f68374956d9cf81054b896fa33cfcc3a953",
+      "bytes": 134835
+    }
+  },
+  "156": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_156.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/156.mp3",
+      "nativeAsset": "content/audio/156.mp3",
+      "sha256": "daa8c65a7352f61ed36c1b0c9af9d02fe15c16e67f8e578aca084e1533c7504d",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/156-example.mp3",
+      "nativeAsset": "content/audio/156-example.mp3",
+      "sha256": "1aba8c19c1c1ce0e8ef8018941fdbe38b649da415bc8cddcd4bca2ae85f7c42b",
+      "bytes": 134835
+    }
+  },
+  "157": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-03.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "27093eae2369a5fb0bbefdcb422c1190709226d24621f2c086cb75d4afe4edcf",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_157.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/157.mp3",
+      "nativeAsset": "content/audio/157.mp3",
+      "sha256": "42c3474707888c76613d157301c66448393931e97e688bcd69806ff9d81ee31e",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/157-example.mp3",
+      "nativeAsset": "content/audio/157-example.mp3",
+      "sha256": "72f69858fce9b916d83024148b1e109fc12d7453fdcd443104be9bf1cd04af9f",
+      "bytes": 82590
+    }
+  },
+  "158": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_158.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/158.mp3",
+      "nativeAsset": "content/audio/158.mp3",
+      "sha256": "8f8abedf6b14127ae39356098efa6a0f29dc25c8481635c5eb23462360569c32",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/158-example.mp3",
+      "nativeAsset": "content/audio/158-example.mp3",
+      "sha256": "244a07b009f058495ea9a6bcdfddf0e823824050f086ee119fe5b4ba9bad1626",
+      "bytes": 80500
+    }
+  },
+  "159": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_159.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/159.mp3",
+      "nativeAsset": "content/audio/159.mp3",
+      "sha256": "9f9226428abfaf7488c8f5d098ef0db85db535ad9afd9ece50640f1e1368dfe7",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/159-example.mp3",
+      "nativeAsset": "content/audio/159-example.mp3",
+      "sha256": "1fc80004148aa63c580aa39c01de0a26c29ef072ad73195a62748de8ae991f1c",
+      "bytes": 75275
+    }
+  },
+  "160": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_160.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/160.mp3",
+      "nativeAsset": "content/audio/160.mp3",
+      "sha256": "4fa8c228ec076303e7d636d879083f883a4df311bad9d6c996839349027694ff",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/160-example.mp3",
+      "nativeAsset": "content/audio/160-example.mp3",
+      "sha256": "a4d5cb7b101a5ac1c7ebc5fd787d90f5c5f9b15880ed3af928e289c032755532",
+      "bytes": 73186
+    }
+  },
+  "161": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_161.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/161.mp3",
+      "nativeAsset": "content/audio/161.mp3",
+      "sha256": "6ca80d2074169fd1e3b1a2ebe2a6e7a2ec65bd8d76b94b3422793bf1ef4ce08b",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/161-example.mp3",
+      "nativeAsset": "content/audio/161-example.mp3",
+      "sha256": "4c983eab9113dcf574badf1b9c90a9880331225b710f49aa5fef82a7a7f9df24",
+      "bytes": 75275
+    }
+  },
+  "162": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_162.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/162.mp3",
+      "nativeAsset": "content/audio/162.mp3",
+      "sha256": "5e0e2970107a27d7760340c52dc5be09f63fb482540a3f7795b05c3cb0d4d21b",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/162-example.mp3",
+      "nativeAsset": "content/audio/162-example.mp3",
+      "sha256": "fe3ab36d505e7ff2a8b5f65597d7b92fa6764b8ef2557c73a1f08fed3b42620c",
+      "bytes": 94084
+    }
+  },
+  "163": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-04.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "bcc770dae7f0402a325fb2c3890a372ce5f9c59ad00fe531024751bcf128ebb6",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_163.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/163.mp3",
+      "nativeAsset": "content/audio/163.mp3",
+      "sha256": "4fc7ca906f95a36c6943fab253abf1734bd7aedcaa0de9d57255f4befe84ec40",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/163-example.mp3",
+      "nativeAsset": "content/audio/163-example.mp3",
+      "sha256": "c3ca5b5f1d21642605c80389f7404826afa20f58d541ea78aef09416656da12f",
+      "bytes": 73186
+    }
+  },
+  "164": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_164.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/164.mp3",
+      "nativeAsset": "content/audio/164.mp3",
+      "sha256": "6d92ed834f5efd791ac9c0b0dddf90fd197d2a64746be79d5aeccee8aaafc33f",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/164-example.mp3",
+      "nativeAsset": "content/audio/164-example.mp3",
+      "sha256": "4475f559bbe4627ef3396afca04d87fd5caca10bc438010a9cd4c78ab0bd84dd",
+      "bytes": 80500
+    }
+  },
+  "165": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_165.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/165.mp3",
+      "nativeAsset": "content/audio/165.mp3",
+      "sha256": "303566adb7ff2f0cbc37df83972f3acdddfbd2d040bc73c54576181b81e879a6",
+      "bytes": 65871
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/165-example.mp3",
+      "nativeAsset": "content/audio/165-example.mp3",
+      "sha256": "c6501777ebd95639d1d2161669345c929a7c873dcbbfb15b01b364b6348af7e3",
+      "bytes": 82590
+    }
+  },
+  "166": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_166.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/166.mp3",
+      "nativeAsset": "content/audio/166.mp3",
+      "sha256": "8323a692fe8f794978c81862042a767cede98e20146717f1979978bcdccbd039",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/166-example.mp3",
+      "nativeAsset": "content/audio/166-example.mp3",
+      "sha256": "213b7b80fd15cd61db4de24ab35af992357a9b4bf17152a30f6ed3575b48800a",
+      "bytes": 82590
+    }
+  },
+  "167": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_167.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/167.mp3",
+      "nativeAsset": "content/audio/167.mp3",
+      "sha256": "a95499091afe7e22bb15b27b04fde4acf2db19797936414acb0e29d0d822b018",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/167-example.mp3",
+      "nativeAsset": "content/audio/167-example.mp3",
+      "sha256": "87e3accfe82bd796ab4531afd332470bbdfccf2fd33814e2385a5ff98e0fbcb0",
+      "bytes": 80500
+    }
+  },
+  "168": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_168.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/168.mp3",
+      "nativeAsset": "content/audio/168.mp3",
+      "sha256": "9bcfaeaabd110b33ee6a1cbd7ca9d00d1e01a77326a446d009ab297e5bf06ec9",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/168-example.mp3",
+      "nativeAsset": "content/audio/168-example.mp3",
+      "sha256": "37cbc9df71a25109283d167193f9ec7000571bbe0296c9f9c2a157a0242f0afb",
+      "bytes": 84679
+    }
+  },
+  "169": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-05.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "986d767d2107b9950d6f5d9ae4908f20d1e0449c470d0b8e24b127ea131cf03e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_169.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/169.mp3",
+      "nativeAsset": "content/audio/169.mp3",
+      "sha256": "61975b0bf49476fdd8b9045bb5eefdc8cc1f73ae0c402e59145ceb5024b7eb3c",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/169-example.mp3",
+      "nativeAsset": "content/audio/169-example.mp3",
+      "sha256": "bd6fefbdcb3064e53944d5db81ef585e12ccbad41866196d1f6285f4a3e95387",
+      "bytes": 89904
+    }
+  },
+  "170": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_170.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/170.mp3",
+      "nativeAsset": "content/audio/170.mp3",
+      "sha256": "92e1b302fa21cee8874d89ce3ed3bab7b6350026149b403c41f4f085321a4a90",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/170-example.mp3",
+      "nativeAsset": "content/audio/170-example.mp3",
+      "sha256": "8f3d56c4105f6c4378f68ed8025b6554fcc6fbef7a96c256129122f0c8878c43",
+      "bytes": 73186
+    }
+  },
+  "171": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_171.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/171.mp3",
+      "nativeAsset": "content/audio/171.mp3",
+      "sha256": "056db211675142289493c6c23356861cbf16f4a480284e177500e3fde30f9e44",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/171-example.mp3",
+      "nativeAsset": "content/audio/171-example.mp3",
+      "sha256": "4a7ddf0884d34549dd156a26d445f4a14ab64acc1d3cf36fa51029d69e87c7e4",
+      "bytes": 65871
+    }
+  },
+  "172": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_172.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/172.mp3",
+      "nativeAsset": "content/audio/172.mp3",
+      "sha256": "268ace1a6b0a74c55fc02e1780d2fefe6868babd5a536037c64080520a64603c",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/172-example.mp3",
+      "nativeAsset": "content/audio/172-example.mp3",
+      "sha256": "95c8777846eb460b0f0655c9e91195306ebc771946ab299ec157cfb8bb23b21f",
+      "bytes": 84679
+    }
+  },
+  "173": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_173.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/173.mp3",
+      "nativeAsset": "content/audio/173.mp3",
+      "sha256": "9c89bdc3260a917ec850ebf094fde233fb5445ab5016bb46539d60f2703f934f",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/173-example.mp3",
+      "nativeAsset": "content/audio/173-example.mp3",
+      "sha256": "16d3ea801786098b7cb8b8db4c501bef805a4b6f282933dcf35ba97b42306c54",
+      "bytes": 63781
+    }
+  },
+  "174": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_174.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/174.mp3",
+      "nativeAsset": "content/audio/174.mp3",
+      "sha256": "f7040830f92d41db42740f0e8dbcae60bcef60c7c9dde809e6d56cb3c7580a19",
+      "bytes": 33479
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/174-example.mp3",
+      "nativeAsset": "content/audio/174-example.mp3",
+      "sha256": "95322967e3b033202bad81688d0aae1b1acec355cd1b944c9400060209f8f418",
+      "bytes": 69006
+    }
+  },
+  "175": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-06.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "9f5f3633c68d1beef2e6822bebecb0b1853f03f3c0ef40908c38408ff57ebc44",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_175.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/175.mp3",
+      "nativeAsset": "content/audio/175.mp3",
+      "sha256": "0ea2160792d45bb0d8702efc52801fe0edb51ded98f33db823a41ba960bb6249",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/175-example.mp3",
+      "nativeAsset": "content/audio/175-example.mp3",
+      "sha256": "89b02100fed1a0ce68d9be36fc3fdc5594ba25ff842374a20a99eee21dccbedf",
+      "bytes": 63781
+    }
+  },
+  "176": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_176.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/176.mp3",
+      "nativeAsset": "content/audio/176.mp3",
+      "sha256": "d3e13e8577d9aebd8141f6f320f9e37462d65cdc84fe6b31be41d3f17d9a7522",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/176-example.mp3",
+      "nativeAsset": "content/audio/176-example.mp3",
+      "sha256": "d9238d9b5a5fbe166770a28eb3f02f2656890214818dd41f4ee48608cd497058",
+      "bytes": 116026
+    }
+  },
+  "177": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_177.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/177.mp3",
+      "nativeAsset": "content/audio/177.mp3",
+      "sha256": "154da53b7d6713b07a53b3f3425603e57302d965618535eb44c5b457558a8992",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/177-example.mp3",
+      "nativeAsset": "content/audio/177-example.mp3",
+      "sha256": "f060aecf7c5ec8c7947596d33029dbdd1f9a3cd1eab18b4411587a9f302ffef0",
+      "bytes": 78410
+    }
+  },
+  "178": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_178.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/178.mp3",
+      "nativeAsset": "content/audio/178.mp3",
+      "sha256": "b66cdf798e54b9a2ad3a53c8f536f5df863bebc39c973561a18bde10d5b45385",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/178-example.mp3",
+      "nativeAsset": "content/audio/178-example.mp3",
+      "sha256": "942ffffd120886576514548a35d18fbd48bd88256872dceec6e1ac8687d57450",
+      "bytes": 141104
+    }
+  },
+  "179": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_179.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/179.mp3",
+      "nativeAsset": "content/audio/179.mp3",
+      "sha256": "9f3ecdf0ab65e3e762735a9330df7db86049e19eadeb2b55338e1df71c1347f3",
+      "bytes": 52288
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/179-example.mp3",
+      "nativeAsset": "content/audio/179-example.mp3",
+      "sha256": "402610ace1e02361a59267a03c3fbe8f7c6e7f976af3845b9cf68522f211bcf7",
+      "bytes": 118116
+    }
+  },
+  "180": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_180.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/180.mp3",
+      "nativeAsset": "content/audio/180.mp3",
+      "sha256": "bac82f99c23c6d71708ba42dce8b970bd3a05783b2af439cb38d0c866247ada9",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/180-example.mp3",
+      "nativeAsset": "content/audio/180-example.mp3",
+      "sha256": "1eba9b0242b45ccd32f5a524f2d0f3c4916654a88956dd6a7fc537d329c05f58",
+      "bytes": 116026
+    }
+  },
+  "181": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-07.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "50cbaf6297a5b4adf5666620d424440c44de341ca1fef30d39d60ad7d32d92da",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_181.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/181.mp3",
+      "nativeAsset": "content/audio/181.mp3",
+      "sha256": "c03b3c8cea0c6be4392655ae269eeebad14aabddcae996fe26bf38dbf24f752b",
+      "bytes": 91994
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/181-example.mp3",
+      "nativeAsset": "content/audio/181-example.mp3",
+      "sha256": "943485c8fe0b231a5e7a4e29fff30df11c6fcf7c9d5d5d286d623be1ff4d7c7c",
+      "bytes": 87814
+    }
+  },
+  "182": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_182.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/182.mp3",
+      "nativeAsset": "content/audio/182.mp3",
+      "sha256": "fec9b7f96755ff2fdc1704ff0520724b58472b23916a34b15797ee7b9307b00f",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/182-example.mp3",
+      "nativeAsset": "content/audio/182-example.mp3",
+      "sha256": "fe03829a3b59df1c19f955b0af58dce6a6776fa1cd637bd75f6f5f02d56009fd",
+      "bytes": 82590
+    }
+  },
+  "183": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_183.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/183.mp3",
+      "nativeAsset": "content/audio/183.mp3",
+      "sha256": "8ef03469d903772502fce6708e09afeb58c621b645128053d502fb9620fc57ed",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/183-example.mp3",
+      "nativeAsset": "content/audio/183-example.mp3",
+      "sha256": "eb85502aff1e014277c21ad465ca0624215db1378fc1c826fdb28245449f8273",
+      "bytes": 78410
+    }
+  },
+  "184": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_184.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/184.mp3",
+      "nativeAsset": "content/audio/184.mp3",
+      "sha256": "c9dee9d20121a2a1e857d08f2c7e35d82be95bc4e016c11ec84841625996bcc8",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/184-example.mp3",
+      "nativeAsset": "content/audio/184-example.mp3",
+      "sha256": "850eb31c9bade5ea23fe918ec48df4410fc4e0e268ed6e2edd2275c7a4bf228e",
+      "bytes": 112892
+    }
+  },
+  "185": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_185.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/185.mp3",
+      "nativeAsset": "content/audio/185.mp3",
+      "sha256": "99699e2b251bbe6a0acd91f2973604097f5b48e3dd00c1655030c1e16c10b9ed",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/185-example.mp3",
+      "nativeAsset": "content/audio/185-example.mp3",
+      "sha256": "42d658ff6b23986f6d8f905aae721a3f9bc6fd412afa17eea016d6036ccb0f41",
+      "bytes": 91994
+    }
+  },
+  "186": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_186.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/186.mp3",
+      "nativeAsset": "content/audio/186.mp3",
+      "sha256": "9b0195522ec41d21f92ae19b6b33cae4c09380c706bde77d09f68edcca8fb2a7",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/186-example.mp3",
+      "nativeAsset": "content/audio/186-example.mp3",
+      "sha256": "f5beec45adbeb48bac8003ba336815867f76229df76e9550b4cf6e800027db00",
+      "bytes": 108712
+    }
+  },
+  "187": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-08.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c517e34b0ff337ca8b7d9525cda94f8076e5c1401c5c3a54c3a8304b8e8561df",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_187.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/187.mp3",
+      "nativeAsset": "content/audio/187.mp3",
+      "sha256": "511b27f945362bb4f03193ac721bbf02c82e6fc753c967f6f560bb41c421d127",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/187-example.mp3",
+      "nativeAsset": "content/audio/187-example.mp3",
+      "sha256": "9d3088858906844ae8507fc3b237eb55c7d317a887f4cfff80e12df3c31ef10d",
+      "bytes": 110802
+    }
+  },
+  "188": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_188.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/188.mp3",
+      "nativeAsset": "content/audio/188.mp3",
+      "sha256": "6d48dc1ba0fc25fa468ed2c1831b8fc1e6cd72cb4079e1e2838644bc8f8bea95",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/188-example.mp3",
+      "nativeAsset": "content/audio/188-example.mp3",
+      "sha256": "e7387975a0fb9b5865ca7dd9f41a90e7768c7155bac5ac4edd6ea35417bf9882",
+      "bytes": 129610
+    }
+  },
+  "189": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_189.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/189.mp3",
+      "nativeAsset": "content/audio/189.mp3",
+      "sha256": "cd9f244e8c0964ab9ca43271b00b7c06e2282ff5fd626005082f9ee6ba1eb73c",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/189-example.mp3",
+      "nativeAsset": "content/audio/189-example.mp3",
+      "sha256": "2f573eb7c46d0cb3157b60ca9626fb251947d0bbc3c1de5b8f0dcbb2d4890090",
+      "bytes": 125430
+    }
+  },
+  "190": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_190.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/190.mp3",
+      "nativeAsset": "content/audio/190.mp3",
+      "sha256": "570a26dc75af5afdf5d466a47feed1d34a69c8106024aeac553488360239f57e",
+      "bytes": 65871
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/190-example.mp3",
+      "nativeAsset": "content/audio/190-example.mp3",
+      "sha256": "9028ac23de20b6683e6cf3cb16cbd86d87be130ff5e48814989977e9867bbeda",
+      "bytes": 125430
+    }
+  },
+  "191": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_191.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/191.mp3",
+      "nativeAsset": "content/audio/191.mp3",
+      "sha256": "b10d1bfd3682aca7ed1e3ebba0596285de2f34e0f478e53aada0d874b46f1d84",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/191-example.mp3",
+      "nativeAsset": "content/audio/191-example.mp3",
+      "sha256": "8d001cdd57c88a383a372d1075811b6c43c0617b39e1606b51a2a459b8fb19dc",
+      "bytes": 94084
+    }
+  },
+  "192": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_192.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/192.mp3",
+      "nativeAsset": "content/audio/192.mp3",
+      "sha256": "5c9017bb4f8c630dc255933085b9b0ad53d35c1535861bfeeaebc2fc9653946d",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/192-example.mp3",
+      "nativeAsset": "content/audio/192-example.mp3",
+      "sha256": "9da35efa38af1a7cb7f7eba6970d124b4bdad8a91f503837b9da77f4dc0f9851",
+      "bytes": 122296
+    }
+  },
+  "193": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-09.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6e6e8503986fe1b129b05d7861fe1171a996cc38e311662d359f517bcf4e436a",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_193.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/193.mp3",
+      "nativeAsset": "content/audio/193.mp3",
+      "sha256": "455e24c2dfd629ffee98e418f5a4646db24d8667c46b98cf14971d47491ba5a1",
+      "bytes": 82590
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/193-example.mp3",
+      "nativeAsset": "content/audio/193-example.mp3",
+      "sha256": "bd2a2279b16ce2f154efcc801a64f973d77d36d703e3904320398083cd79e284",
+      "bytes": 82590
+    }
+  },
+  "194": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_194.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/194.mp3",
+      "nativeAsset": "content/audio/194.mp3",
+      "sha256": "36ff43c442d2d88a40cdec62fd9ab3a90f35ee883a9e27143cc58927f2f61b73",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/194-example.mp3",
+      "nativeAsset": "content/audio/194-example.mp3",
+      "sha256": "811cefaa698c2d07907de3936012739cfa977e38a8a5810e38475f246d617133",
+      "bytes": 80500
+    }
+  },
+  "195": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_195.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/195.mp3",
+      "nativeAsset": "content/audio/195.mp3",
+      "sha256": "37ec74f0db5d76bce2b747c05c709a5b3d722c86d715d8d011976c0c0284c0a7",
+      "bytes": 82590
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/195-example.mp3",
+      "nativeAsset": "content/audio/195-example.mp3",
+      "sha256": "ddfeca7961b70c2a3f7535d7f34d8e67381cba916ddfb0302390e78b9ddb4a2f",
+      "bytes": 82590
+    }
+  },
+  "196": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_196.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/196.mp3",
+      "nativeAsset": "content/audio/196.mp3",
+      "sha256": "8b09a0f3248259892a454ea39a885ef21e536e109123388049a2af1e334c8615",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/196-example.mp3",
+      "nativeAsset": "content/audio/196-example.mp3",
+      "sha256": "965db408554934627a5f7d3f9d5a68c9d6911f3e27368aa52adec67c334a36eb",
+      "bytes": 84679
+    }
+  },
+  "197": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_197.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/197.mp3",
+      "nativeAsset": "content/audio/197.mp3",
+      "sha256": "5557f1014b97056b2b5abe6529e584f540a7dc6f3b699230d7d440d3c3d7216f",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/197-example.mp3",
+      "nativeAsset": "content/audio/197-example.mp3",
+      "sha256": "ac53cec32161be173a50e22b1244fe1edeb26ca651eb7890d280688860da9f4c",
+      "bytes": 73186
+    }
+  },
+  "198": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_198.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/198.mp3",
+      "nativeAsset": "content/audio/198.mp3",
+      "sha256": "7ecf070056e4b7661ed2bf749ce98d837941fcb33a3df6b499ff31b89ae4f5d4",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/198-example.mp3",
+      "nativeAsset": "content/audio/198-example.mp3",
+      "sha256": "c54686144a350cce0e67f1d858b12ebe91d9f65c76f4cee3eae1042d18dbc62f",
+      "bytes": 110802
+    }
+  },
+  "199": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-10.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "34081655bae5351a6ed54eba7e6a1b957929c9215fb6b37f330eadfe90cdfd83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_199.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/199.mp3",
+      "nativeAsset": "content/audio/199.mp3",
+      "sha256": "3be12da602fa46240773f046a09b70ff0745625759f66786eeea1131ed15d09f",
+      "bytes": 40794
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/199-example.mp3",
+      "nativeAsset": "content/audio/199-example.mp3",
+      "sha256": "291e4ba3a5a5b9944d9bfda41f565bdec1418c0678c9f9d494b63a16ea15b97a",
+      "bytes": 116026
+    }
+  },
+  "200": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_200.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/200.mp3",
+      "nativeAsset": "content/audio/200.mp3",
+      "sha256": "0eba2973847f502d3b8ed897b5984a314049ae41c8e15a2aeec6f02fbb734c59",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/200-example.mp3",
+      "nativeAsset": "content/audio/200-example.mp3",
+      "sha256": "04cb3f16e66ed90e4658af2e473de23ae6781c5d3dfb42f209fb0443571dd345",
+      "bytes": 150508
+    }
+  },
+  "201": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_201.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/201.mp3",
+      "nativeAsset": "content/audio/201.mp3",
+      "sha256": "a0509ea36f4231bd941701ee2b39da8cdca6cdaf8d2cdc64782be6dda21d12e1",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/201-example.mp3",
+      "nativeAsset": "content/audio/201-example.mp3",
+      "sha256": "4b51985d91f1a7deba50153d59627a5e50593ce564c63431a7fd3f5e052b0da4",
+      "bytes": 136924
+    }
+  },
+  "202": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_202.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/202.mp3",
+      "nativeAsset": "content/audio/202.mp3",
+      "sha256": "bac52923e6663ab5bef1a085296f84ae2405661bee9b3893fc9fb53099105183",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/202-example.mp3",
+      "nativeAsset": "content/audio/202-example.mp3",
+      "sha256": "fd3f094d316238787e189b1c04d88d20fdb5ab42aaf603f5ca20d9eb5b82c99c",
+      "bytes": 87814
+    }
+  },
+  "203": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_203.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/203.mp3",
+      "nativeAsset": "content/audio/203.mp3",
+      "sha256": "d9f98c47fd9aaf2a95a066aecc832c2156986cf05646bd8d669a4db2a398074d",
+      "bytes": 65871
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/203-example.mp3",
+      "nativeAsset": "content/audio/203-example.mp3",
+      "sha256": "2bc698605e5637ca50093031d858ad73b6521ea1c472f967c542cf101e2e007b",
+      "bytes": 89904
+    }
+  },
+  "204": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_204.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/204.mp3",
+      "nativeAsset": "content/audio/204.mp3",
+      "sha256": "a98205fbe43e461254ba0cb5b1aec05904e7f9c8480197a0cebc8c8ee50e3e1c",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/204-example.mp3",
+      "nativeAsset": "content/audio/204-example.mp3",
+      "sha256": "ec129db149998235320783df5ae573894d23749f076987e9e6fb6a813a527e80",
+      "bytes": 108712
+    }
+  },
+  "205": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-11.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "6cd44fb9dbd2c35f601617d8df9e841efd000e6c7953fdc0d57b3d213b3a9f91",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_205.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/205.mp3",
+      "nativeAsset": "content/audio/205.mp3",
+      "sha256": "473547674bff095702639d856f7e89107bf76810c8dcd50c586fb1dd46c60303",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/205-example.mp3",
+      "nativeAsset": "content/audio/205-example.mp3",
+      "sha256": "469962510647bb1f5eb61114dc4d0dcffd34a1e317d55dda2ed77291e8b56ffa",
+      "bytes": 120206
+    }
+  },
+  "206": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_206.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/206.mp3",
+      "nativeAsset": "content/audio/206.mp3",
+      "sha256": "032bc7338f188fbbfb3aa4178e3dfd0f1b5b0bc90756b11d8207ad3b5218db55",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/206-example.mp3",
+      "nativeAsset": "content/audio/206-example.mp3",
+      "sha256": "7ee15d6ab7b5ee4992eab86df8bad2a0848bd8ac0b49d9533cf21bbbb8c2d9f9",
+      "bytes": 84679
+    }
+  },
+  "207": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_207.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/207.mp3",
+      "nativeAsset": "content/audio/207.mp3",
+      "sha256": "76e859e3f5d24f83491409714fa2bab96ff62cb196880934f74a8f40684b651d",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/207-example.mp3",
+      "nativeAsset": "content/audio/207-example.mp3",
+      "sha256": "703d30f8d5f533b29f6f616995f6650a7b4e09525e029fe925ed0c443de970bf",
+      "bytes": 91994
+    }
+  },
+  "208": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_208.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/208.mp3",
+      "nativeAsset": "content/audio/208.mp3",
+      "sha256": "ee9a0792ee532c6d5daf06112ecdf8a4ac2825cf1adf78900b784e5cb21a5f5c",
+      "bytes": 87814
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/208-example.mp3",
+      "nativeAsset": "content/audio/208-example.mp3",
+      "sha256": "03379e15140f7c97389614a59b4e10ea724ceb36e36d7034c832775a9c5fa447",
+      "bytes": 118116
+    }
+  },
+  "209": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_209.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/209.mp3",
+      "nativeAsset": "content/audio/209.mp3",
+      "sha256": "5a068e74172f765573860c5495e5526f9b0e7914ce7852e2189783cffbaaf69d",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/209-example.mp3",
+      "nativeAsset": "content/audio/209-example.mp3",
+      "sha256": "a71aacda859c84fd39fe682684e6ed7d7e234c0f5aed90d74f6519a9afea0dd6",
+      "bytes": 118116
+    }
+  },
+  "210": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_210.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/210.mp3",
+      "nativeAsset": "content/audio/210.mp3",
+      "sha256": "1260d99642f626c20d7a1d1a826458a958e1e70667d3c3314547291174450413",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/210-example.mp3",
+      "nativeAsset": "content/audio/210-example.mp3",
+      "sha256": "4120396ff4f8b3c8e7988337a038a95078a2a3d8545ee54876741e4c1a014a79",
+      "bytes": 129610
+    }
+  },
+  "211": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-12.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "0528c89699fc60149fa51105eedcc98d34a6ddfcf610d488f0d005d0cba4b769",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_211.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/211.mp3",
+      "nativeAsset": "content/audio/211.mp3",
+      "sha256": "d75a7815ead21db60ff9a766d1611d90286dc08a2f96ae7ad385a3d00b0b9ddb",
+      "bytes": 52288
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/211-example.mp3",
+      "nativeAsset": "content/audio/211-example.mp3",
+      "sha256": "d2f7299b5a0a3176785c341f35baf802db6ccf143edbfde63255cd6514152d8f",
+      "bytes": 129610
+    }
+  },
+  "212": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_212.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/212.mp3",
+      "nativeAsset": "content/audio/212.mp3",
+      "sha256": "74b19feff54111cdf40666ad28e99a2d999658026803b417d62764f8b70d1f10",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/212-example.mp3",
+      "nativeAsset": "content/audio/212-example.mp3",
+      "sha256": "f0c97234dd280c43b6bd1df2503bd89a201f89441520519f6814446f9b0ac925",
+      "bytes": 75275
+    }
+  },
+  "213": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_213.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/213.mp3",
+      "nativeAsset": "content/audio/213.mp3",
+      "sha256": "b42631b37915589a629e9419a9fc8f2a302f2c133cd01e863757ee6566b86ea0",
+      "bytes": 65871
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/213-example.mp3",
+      "nativeAsset": "content/audio/213-example.mp3",
+      "sha256": "869a885b2f5552a995917e63a741b0aa374da288e3c5a21ba897b68d70dd136b",
+      "bytes": 89904
+    }
+  },
+  "214": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_214.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/214.mp3",
+      "nativeAsset": "content/audio/214.mp3",
+      "sha256": "1424597b58446db1be0af0b826b5721069294e77443bfc0012b35f19831030dd",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/214-example.mp3",
+      "nativeAsset": "content/audio/214-example.mp3",
+      "sha256": "b87739687f197d80b3b5f2618de58556f550b9a80bfe5dc2ee4c3662d72e26a6",
+      "bytes": 94084
+    }
+  },
+  "215": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_215.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/215.mp3",
+      "nativeAsset": "content/audio/215.mp3",
+      "sha256": "bddef400a008b102c7991fac7fc4587de7c27b49192a09fa1007d756df78e1d2",
+      "bytes": 42884
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/215-example.mp3",
+      "nativeAsset": "content/audio/215-example.mp3",
+      "sha256": "0fe9d15b4e7e861506d10b5a666b1d35499581d45908c09c994c4722f3d41c58",
+      "bytes": 94084
+    }
+  },
+  "216": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_216.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/216.mp3",
+      "nativeAsset": "content/audio/216.mp3",
+      "sha256": "865e6d46bc2c8d6dbae9bc26fcff3ec4fb8087ff6ded8f7f2d0c22865f5bf6f5",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/216-example.mp3",
+      "nativeAsset": "content/audio/216-example.mp3",
+      "sha256": "af1afdd23bd231d5bc11efb098da8f717b58c2e0851118fafacb311f9cc6e930",
+      "bytes": 129610
+    }
+  },
+  "217": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-13.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f3c18f0e10e737b5c510b133c9a4b230fdc1e6dfe92b1fd0d4318bcae2fc6e83",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_217.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/217.mp3",
+      "nativeAsset": "content/audio/217.mp3",
+      "sha256": "a410c7039782ec317b820d1a0d57f97996b30c63078df3763320f3f777c1c0eb",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/217-example.mp3",
+      "nativeAsset": "content/audio/217-example.mp3",
+      "sha256": "ad81306b45ddaa326c5d6434708a3b0b285b3fbd44e178edddaed3480a37ae93",
+      "bytes": 131700
+    }
+  },
+  "218": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_218.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/218.mp3",
+      "nativeAsset": "content/audio/218.mp3",
+      "sha256": "b3b10ae1db69420e32d7bcab2a85fbeed9237f262650b58243706edb8b4ad9fa",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/218-example.mp3",
+      "nativeAsset": "content/audio/218-example.mp3",
+      "sha256": "7049465338a041bcb8a53a30f75c27db7b4288d7fd070639bba9bb238d2644c6",
+      "bytes": 139014
+    }
+  },
+  "219": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_219.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/219.mp3",
+      "nativeAsset": "content/audio/219.mp3",
+      "sha256": "340d15b846f80f2c9ca276a1a47d36542a5fdc72d518cdee97c62ce9db913e7f",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/219-example.mp3",
+      "nativeAsset": "content/audio/219-example.mp3",
+      "sha256": "4d99a6d981612a163fc1d51cab1fb0437a43ec51094ef476acc598833515bc66",
+      "bytes": 73186
+    }
+  },
+  "220": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_220.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/220.mp3",
+      "nativeAsset": "content/audio/220.mp3",
+      "sha256": "0ccb31d4f3f4c115856828826efbb599aeb00b4490545cc7614fd90546f5b4f9",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/220-example.mp3",
+      "nativeAsset": "content/audio/220-example.mp3",
+      "sha256": "22eb55a5902b492e34335af7caa076e5f1529996675bd27f789eb626e4fc8a3b",
+      "bytes": 75275
+    }
+  },
+  "221": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_221.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/221.mp3",
+      "nativeAsset": "content/audio/221.mp3",
+      "sha256": "b0c76773e9916a8f33d5949def50e76195382b1aa0737ce48a39f714e5dab80d",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/221-example.mp3",
+      "nativeAsset": "content/audio/221-example.mp3",
+      "sha256": "a1646a2528d1d43dc1ea9bcc2a4e3a2bc1d6e42acbdadd336098c17ddd597a37",
+      "bytes": 97218
+    }
+  },
+  "222": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_222.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/222.mp3",
+      "nativeAsset": "content/audio/222.mp3",
+      "sha256": "2afa3d846db0a5f915f8ed3beefba61259e760dc44a84a8a10c42b1360c83ab4",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/222-example.mp3",
+      "nativeAsset": "content/audio/222-example.mp3",
+      "sha256": "da3c0d75c4d7d653dd86366d26495a22dd50345e371746dd158430a002ac2db9",
+      "bytes": 73186
+    }
+  },
+  "223": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-14.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "ffb1d1cec54406f4e526ec7c331c33db7e77caa0efabf8ae394f2c293373606e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_223.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/223.mp3",
+      "nativeAsset": "content/audio/223.mp3",
+      "sha256": "33b8bfb5d9780a6d1ba52cdd4046997d9ae4c79b3c8dd2fa39fcc9e8f1fdc6aa",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/223-example.mp3",
+      "nativeAsset": "content/audio/223-example.mp3",
+      "sha256": "2d13fcca7b36d3a897000ddfa331a5ffb4c5505c2bbf656ff60acbd29bc10fe2",
+      "bytes": 139014
+    }
+  },
+  "224": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_224.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/224.mp3",
+      "nativeAsset": "content/audio/224.mp3",
+      "sha256": "29a844f2cd57c95bfd2a3a68fb6ee574ed2ddeed72086bdc55539ba77e426d13",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/224-example.mp3",
+      "nativeAsset": "content/audio/224-example.mp3",
+      "sha256": "24ec251ccef6a2da79e955dff9cee1fa9023d4179f09fb0b69f826c0b481b8a1",
+      "bytes": 91994
+    }
+  },
+  "225": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_225.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/225.mp3",
+      "nativeAsset": "content/audio/225.mp3",
+      "sha256": "30d982935eb4fa34196a6f20988b987ee6cf9541b6ebbbd3d46d9c4236e7dc2d",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/225-example.mp3",
+      "nativeAsset": "content/audio/225-example.mp3",
+      "sha256": "eb45a9db6ac1ed1d83e52a5344db78b699ec695780eced6d79b80f28e6db66bb",
+      "bytes": 141104
+    }
+  },
+  "226": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_226.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/226.mp3",
+      "nativeAsset": "content/audio/226.mp3",
+      "sha256": "e6789eee8fc0cd75677f7349367130fb978c73a6a36e36c23a7771fbf521962b",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/226-example.mp3",
+      "nativeAsset": "content/audio/226-example.mp3",
+      "sha256": "da1b7c53e1ae54aa5f408555a8c6cfd92129b1ab102d896f49c6988c05c6b763",
+      "bytes": 150508
+    }
+  },
+  "227": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_227.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/227.mp3",
+      "nativeAsset": "content/audio/227.mp3",
+      "sha256": "39e24b21400656f09064c0923afebda24ff10e38b17ee80346350690c125c064",
+      "bytes": 80500
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/227-example.mp3",
+      "nativeAsset": "content/audio/227-example.mp3",
+      "sha256": "38aa6fcd3d8766c345e58710b6d159d5c3b7e1def6dc92a7d153de229f45adb2",
+      "bytes": 129610
+    }
+  },
+  "228": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_228.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/228.mp3",
+      "nativeAsset": "content/audio/228.mp3",
+      "sha256": "67359e8443b5801ac16e1040d61e507f76ef5572a748f505d0b6ba6842ebfad8",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/228-example.mp3",
+      "nativeAsset": "content/audio/228-example.mp3",
+      "sha256": "6a98da6db35a202da9087f85d40bfd7d6ce5c23780563161266e94bc2bf9a7fe",
+      "bytes": 131700
+    }
+  },
+  "229": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-15.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "58feacf5cf71ab08375f53cf268374095be12b5c671d5016d8704603df535de2",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_229.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/229.mp3",
+      "nativeAsset": "content/audio/229.mp3",
+      "sha256": "03b49710f0137075e2629b62c3116c8b3a59901e6e2481da9abcd91cfd35ce0e",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/229-example.mp3",
+      "nativeAsset": "content/audio/229-example.mp3",
+      "sha256": "8a4ffa59955e8d3bd272e8dcc5822f33f11a40aeb0323c82c822c1d032b36cc6",
+      "bytes": 181855
+    }
+  },
+  "230": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_230.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/230.mp3",
+      "nativeAsset": "content/audio/230.mp3",
+      "sha256": "78c0c91dff6d2a1456ff47b92384a3fcf738244c192b65d7dc978944dc4e061b",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/230-example.mp3",
+      "nativeAsset": "content/audio/230-example.mp3",
+      "sha256": "ea1e81eb38e5d6ed2909990559ac60eb264a967c166ce92bc742ecf366ba2b24",
+      "bytes": 174541
+    }
+  },
+  "231": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_231.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/231.mp3",
+      "nativeAsset": "content/audio/231.mp3",
+      "sha256": "2520d2a786176e72abde92c837f3cd9c81e9db4b71e3d034725548bf493ffe2d",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/231-example.mp3",
+      "nativeAsset": "content/audio/231-example.mp3",
+      "sha256": "ca4e59ae276cf589b7eeb66e8df0975e2f3f4e3b35e0a6208148c845d6e2b6fe",
+      "bytes": 127520
+    }
+  },
+  "232": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_232.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/232.mp3",
+      "nativeAsset": "content/audio/232.mp3",
+      "sha256": "c00e340d134adb5fd6a04dad47657acac846ff23612ca695d476891c9d12fca7",
+      "bytes": 82590
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/232-example.mp3",
+      "nativeAsset": "content/audio/232-example.mp3",
+      "sha256": "af6d29bfa007edcb5511dbae9f5a89eeb788889ad7ab2743ab547f8490fb61c8",
+      "bytes": 75275
+    }
+  },
+  "233": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_233.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/233.mp3",
+      "nativeAsset": "content/audio/233.mp3",
+      "sha256": "b1f6fcbd457ed986c42fa6987d5d3b5069955912c776ae03085859f8f1fd1487",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/233-example.mp3",
+      "nativeAsset": "content/audio/233-example.mp3",
+      "sha256": "7eeef19fd37a1c9ebce8813e73b53e04d3ddd586cb7be84b6f1a9da183eac704",
+      "bytes": 89904
+    }
+  },
+  "234": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_234.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/234.mp3",
+      "nativeAsset": "content/audio/234.mp3",
+      "sha256": "0dedf8444d2a99ded73bfcef7d7786fccd10bd5eb27e67a5a93b5e0ab40dc29d",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/234-example.mp3",
+      "nativeAsset": "content/audio/234-example.mp3",
+      "sha256": "bc3ede1f8b6cb1abcc86f8a584794b86f455f1828df993ff380522034fb82456",
+      "bytes": 89904
+    }
+  },
+  "235": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-16.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e1b862d166c606a8fc540767ce80565838b580ac0421675858347327cb3f3420",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_235.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/235.mp3",
+      "nativeAsset": "content/audio/235.mp3",
+      "sha256": "1964f3b63772c6603343f33764cb6694797112c1bcaa4780813b16a7854fc890",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/235-example.mp3",
+      "nativeAsset": "content/audio/235-example.mp3",
+      "sha256": "eed64b04cc7dcd10c6c025b2873ffda542f29e9d6e5842de50001158d10127d4",
+      "bytes": 84679
+    }
+  },
+  "236": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_236.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/236.mp3",
+      "nativeAsset": "content/audio/236.mp3",
+      "sha256": "ab9383bbab9f754dae98a9ba1140d3b6ea504a5bebf7ad5caf076862c934182c",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/236-example.mp3",
+      "nativeAsset": "content/audio/236-example.mp3",
+      "sha256": "7d430ee4a31c764e1c2efbb62ccddea1d5f1c71658143eb3ef72bed1a8bf1522",
+      "bytes": 94084
+    }
+  },
+  "237": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_237.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/237.mp3",
+      "nativeAsset": "content/audio/237.mp3",
+      "sha256": "216965153b6df83fc958733b036e6a3d2f6a546adf892c46928341ea8230e61f",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/237-example.mp3",
+      "nativeAsset": "content/audio/237-example.mp3",
+      "sha256": "3f5c9ff4e8d91cad1b2dc3bd920aaf9f1d51ecdb99814d4e53bfe996367b3a38",
+      "bytes": 94084
+    }
+  },
+  "238": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_238.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/238.mp3",
+      "nativeAsset": "content/audio/238.mp3",
+      "sha256": "f9999581b9c55752e75b9102674133c27674382449d88b4680e702a97ed4cb7a",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/238-example.mp3",
+      "nativeAsset": "content/audio/238-example.mp3",
+      "sha256": "435f9eeab5c3b334b0a2e8ff70dc1bbf2cc89899828cbeafe4cc688f31f7f00b",
+      "bytes": 99308
+    }
+  },
+  "239": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_239.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/239.mp3",
+      "nativeAsset": "content/audio/239.mp3",
+      "sha256": "57ec66173c81949ae09060646a440313398c8ce0ed50d582fc0be639568c3004",
+      "bytes": 54377
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/239-example.mp3",
+      "nativeAsset": "content/audio/239-example.mp3",
+      "sha256": "c3e25d1269d17a233caa9a5aff822b758e16e71861742110edcf67953c7c4580",
+      "bytes": 106622
+    }
+  },
+  "240": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_240.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/240.mp3",
+      "nativeAsset": "content/audio/240.mp3",
+      "sha256": "c917c3991fc20da070981d9924a5e8a348a56fcf4482d90b604c109e29942183",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/240-example.mp3",
+      "nativeAsset": "content/audio/240-example.mp3",
+      "sha256": "2629470f5523b809291deaf8574ba0fb0e99e6dab9943c9cced729954f2c2b63",
+      "bytes": 178720
+    }
+  },
+  "241": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-17.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "618bb70b979dc14860ade5c92550b005165a8d82d3307bd8586f96fa63687786",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_241.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/241.mp3",
+      "nativeAsset": "content/audio/241.mp3",
+      "sha256": "27d2f2108258067d2daf021aa8a4fb2a1c65256229c8285179cad65f479b1cf4",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/241-example.mp3",
+      "nativeAsset": "content/audio/241-example.mp3",
+      "sha256": "2db600bae829d4f46429fc257a752853141842f55996d77b8dbcce4e9ffc8149",
+      "bytes": 131700
+    }
+  },
+  "242": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_242.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/242.mp3",
+      "nativeAsset": "content/audio/242.mp3",
+      "sha256": "a8b8d12e3b3049fc0fec52acbf6c8311a0a8d436b85f316687ff055053327c0c",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/242-example.mp3",
+      "nativeAsset": "content/audio/242-example.mp3",
+      "sha256": "4156caa30f4c586b112654197d9d07714882589c7f5261aaed1761b6e513679a",
+      "bytes": 125430
+    }
+  },
+  "243": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_243.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/243.mp3",
+      "nativeAsset": "content/audio/243.mp3",
+      "sha256": "afbda56cec08d926d82fa44f1364c5857c64b6fd9b61280ce37866eb44ba180b",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/243-example.mp3",
+      "nativeAsset": "content/audio/243-example.mp3",
+      "sha256": "fb90b16f12f53dfac46d2162448e52f163473732f74786ddcdfcbe58c9115c3e",
+      "bytes": 103488
+    }
+  },
+  "244": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_244.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/244.mp3",
+      "nativeAsset": "content/audio/244.mp3",
+      "sha256": "bbcc859acbe96dbc526e39fef961b6ec4c8278cff82ca41e9acd7ff3c7c6faae",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/244-example.mp3",
+      "nativeAsset": "content/audio/244-example.mp3",
+      "sha256": "ce971f7e6a82d22ed63bab988b92e011479bdc014dfb99ae9c7564562f68d6cf",
+      "bytes": 82590
+    }
+  },
+  "245": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_245.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/245.mp3",
+      "nativeAsset": "content/audio/245.mp3",
+      "sha256": "c1a96c3445ce1049a9ab752343cb2e7c2d94a7a22437495587ce13d591443b79",
+      "bytes": 63781
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/245-example.mp3",
+      "nativeAsset": "content/audio/245-example.mp3",
+      "sha256": "0951c589393727b3c10908e657504af5695dfa776078373d8eaf36dfe5f4ba01",
+      "bytes": 94084
+    }
+  },
+  "246": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_246.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/246.mp3",
+      "nativeAsset": "content/audio/246.mp3",
+      "sha256": "4d11d7bd9ed99dc022bcda93b22e256f4728380f7f82b41dbcef14c333736af6",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/246-example.mp3",
+      "nativeAsset": "content/audio/246-example.mp3",
+      "sha256": "2fac6683d73fdb9747dbf718905a9b1c531afb30ec2f7f49506096ad22d24abb",
+      "bytes": 99308
+    }
+  },
+  "247": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-18.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "eb9892023fbb241066a2fcdfead9636d077ccd0dab055b4408383bef24acbc3f",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_247.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/247.mp3",
+      "nativeAsset": "content/audio/247.mp3",
+      "sha256": "91776ae82d0e1f72967fe2d9c1f27d0acf6962167b85aeb8543df80c66c4a08a",
+      "bytes": 80500
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/247-example.mp3",
+      "nativeAsset": "content/audio/247-example.mp3",
+      "sha256": "adac7cee0d83c40a75cb0ffaef1b7ca2f2103f6ae38733dfcdaea93c3a1226fe",
+      "bytes": 73186
+    }
+  },
+  "248": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_248.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/248.mp3",
+      "nativeAsset": "content/audio/248.mp3",
+      "sha256": "ecce194b9e60f5ea12a7573580cc43139cc72480b1c6020602fbaf223b92f4fd",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/248-example.mp3",
+      "nativeAsset": "content/audio/248-example.mp3",
+      "sha256": "903dcc28d90d8a679bf52d3a8f383502ee2e8096628fc13faf696b493525d677",
+      "bytes": 108712
+    }
+  },
+  "249": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_249.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/249.mp3",
+      "nativeAsset": "content/audio/249.mp3",
+      "sha256": "355622f71aecc20c15579dcb6cd5347b9e61c7f7883d49c996034782e7a296b3",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/249-example.mp3",
+      "nativeAsset": "content/audio/249-example.mp3",
+      "sha256": "d12d2568da42efaae581e9dc57a49af0ed147f2356df6789da33fd514426e83c",
+      "bytes": 116026
+    }
+  },
+  "250": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_250.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/250.mp3",
+      "nativeAsset": "content/audio/250.mp3",
+      "sha256": "c1a587b6edafb66f85baf009c076e4caa302737cf9d2f404b63be3322553b6cd",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/250-example.mp3",
+      "nativeAsset": "content/audio/250-example.mp3",
+      "sha256": "da5d697638726b0cc5477b489fb177bd32f8bbbfc155f501470e9491bd929d27",
+      "bytes": 122296
+    }
+  },
+  "251": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_251.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/251.mp3",
+      "nativeAsset": "content/audio/251.mp3",
+      "sha256": "2cfe908400b35c2276d8e92d5781858526b2590510b77842bb6d5cfce7b3742f",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/251-example.mp3",
+      "nativeAsset": "content/audio/251-example.mp3",
+      "sha256": "b8e49e01a38954194f168a9f7c4cf543de42a5becd95229f1a674ac864394567",
+      "bytes": 78410
+    }
+  },
+  "252": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_252.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/252.mp3",
+      "nativeAsset": "content/audio/252.mp3",
+      "sha256": "a74b1194186afbed69c2bedcdcb981ee06c04e934fdecd93338c3631b20caa30",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/252-example.mp3",
+      "nativeAsset": "content/audio/252-example.mp3",
+      "sha256": "b3dc957f3b7d6279deeedaed4e33076a1c1f1b9b8b86d229d050af6cc2e66a6d",
+      "bytes": 91994
+    }
+  },
+  "253": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-19.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c23fe62f0242c0dd9127332c63210d8aac9ca8db8ec6098de735afc0ef95022d",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_253.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/253.mp3",
+      "nativeAsset": "content/audio/253.mp3",
+      "sha256": "4a43a60c037edec24aaaa59296b040ccda927d0139c9d38085f8794cc1dce198",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/253-example.mp3",
+      "nativeAsset": "content/audio/253-example.mp3",
+      "sha256": "9dfc620a552b5636dc0fa31882411ac059a20d1adb780cb8457873281444536e",
+      "bytes": 82590
+    }
+  },
+  "254": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_254.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/254.mp3",
+      "nativeAsset": "content/audio/254.mp3",
+      "sha256": "007f4beacbd1dd6d31078c17031984ff87060c396d7d5b040cea3ea69c7d008c",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/254-example.mp3",
+      "nativeAsset": "content/audio/254-example.mp3",
+      "sha256": "415e4dce2289a947e20044178cc840e1bf937ece75fad2e0879b17899b04d7da",
+      "bytes": 108712
+    }
+  },
+  "255": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_255.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/255.mp3",
+      "nativeAsset": "content/audio/255.mp3",
+      "sha256": "d3baa000736ea42a06254075ed597920379340375250d4d71323d1bbc464001a",
+      "bytes": 42884
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/255-example.mp3",
+      "nativeAsset": "content/audio/255-example.mp3",
+      "sha256": "506c2c25bce423e09c34d78092993438a970b97593ca7c7b4ac520ce3cf46791",
+      "bytes": 120206
+    }
+  },
+  "256": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_256.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/256.mp3",
+      "nativeAsset": "content/audio/256.mp3",
+      "sha256": "387318a5d3068e21bc35e7a40a159529111bfc3b9634ebf78b81bcd5317f51e9",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/256-example.mp3",
+      "nativeAsset": "content/audio/256-example.mp3",
+      "sha256": "c05415f9dedeafdb57b93d5078ace39b34398a146b5e608a5963a8c172886b62",
+      "bytes": 103488
+    }
+  },
+  "257": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_257.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/257.mp3",
+      "nativeAsset": "content/audio/257.mp3",
+      "sha256": "dac53941237ec2b5dd994f8aefd9a8fafb1744a149a453c94b380e79c06ad938",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/257-example.mp3",
+      "nativeAsset": "content/audio/257-example.mp3",
+      "sha256": "5b8ada6392e46ba58e1f50a6c0a1da599d0308e2aea091a9a9ee034675db9902",
+      "bytes": 108712
+    }
+  },
+  "258": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_258.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/258.mp3",
+      "nativeAsset": "content/audio/258.mp3",
+      "sha256": "5ec1de930917c3790d4a8e5bafa494b8553b92c3a86a4aa2fb2179ac001d58c2",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/258-example.mp3",
+      "nativeAsset": "content/audio/258-example.mp3",
+      "sha256": "01171da3e76a21bebec2dec2575ae4e6e7fe9c15b1238cb28ec34e00c2ec58aa",
+      "bytes": 99308
+    }
+  },
+  "259": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-20.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "e2ed3525da1c7db8b7604b4bb09603b0d6ac4799416e5a67141366d73ca654b3",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_259.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/259.mp3",
+      "nativeAsset": "content/audio/259.mp3",
+      "sha256": "8cd70980146213ea04c0316b932cb97bdc13a5a44a4f5050933782c95d73240b",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/259-example.mp3",
+      "nativeAsset": "content/audio/259-example.mp3",
+      "sha256": "61f5cf5b4dd79eb55ebdb32108961ee2a22fbbe0af9d787a988e48a52ea0d3b9",
+      "bytes": 106622
+    }
+  },
+  "260": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_260.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/260.mp3",
+      "nativeAsset": "content/audio/260.mp3",
+      "sha256": "eee200d9d4226a26e677cd3997d9b3b2a05e25c9f4b7f0e4ab282948e9dfe98d",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/260-example.mp3",
+      "nativeAsset": "content/audio/260-example.mp3",
+      "sha256": "9c35ae52e5515a0d668b75747c259d80170746af23cbfa9daad6671b21c994e9",
+      "bytes": 75275
+    }
+  },
+  "261": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_261.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/261.mp3",
+      "nativeAsset": "content/audio/261.mp3",
+      "sha256": "ea645bb85609c37931e8400733281158124312d0521efb45601f7f9296ad85bf",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/261-example.mp3",
+      "nativeAsset": "content/audio/261-example.mp3",
+      "sha256": "4ff16c5f12658cfbe48edb9b3c1065c5d3e26ad340adb98486eda17e1a9162fa",
+      "bytes": 69006
+    }
+  },
+  "262": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_262.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/262.mp3",
+      "nativeAsset": "content/audio/262.mp3",
+      "sha256": "7d136d6028c395f7d58fe1a3cf573f7514dd14c50f9d562ff83aa1715ca02103",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/262-example.mp3",
+      "nativeAsset": "content/audio/262-example.mp3",
+      "sha256": "cb779d1b68ac50b01cf748e3ec2af3af73ebadd6e635b1be656926b8d362814c",
+      "bytes": 73186
+    }
+  },
+  "263": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_263.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/263.mp3",
+      "nativeAsset": "content/audio/263.mp3",
+      "sha256": "b92474bb419b77bd2b62d0f9507f479f2e9e341de1f3cf401a70a006c51cc3ab",
+      "bytes": 69006
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/263-example.mp3",
+      "nativeAsset": "content/audio/263-example.mp3",
+      "sha256": "f9d27fed34cacf9c09cb294d609ccf19a25b926d3cfb937b614a7eaf51842afa",
+      "bytes": 75275
+    }
+  },
+  "264": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_264.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/264.mp3",
+      "nativeAsset": "content/audio/264.mp3",
+      "sha256": "ef886caaa9d54b2e495a9c94fd631d66e3bf75373bd30329babe57a9bf0a3a51",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/264-example.mp3",
+      "nativeAsset": "content/audio/264-example.mp3",
+      "sha256": "d03878f8eb8498aa3aee89550d446053b532c9423f215648287e8ae302be1897",
+      "bytes": 103488
+    }
+  },
+  "265": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-21.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cd254fa7234abb806231f7092764d4213c0da8683e70c5215116bfb87007b09b",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_265.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/265.mp3",
+      "nativeAsset": "content/audio/265.mp3",
+      "sha256": "7c1512fd21dc55bef20c834d135d48ec10688c21f8d2eb147765cde9cc7e77c4",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/265-example.mp3",
+      "nativeAsset": "content/audio/265-example.mp3",
+      "sha256": "1db1d06ebf8a9135231cdbea65355c9807cd792d50206cd0b7da102f180ccb45",
+      "bytes": 120206
+    }
+  },
+  "266": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_266.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/266.mp3",
+      "nativeAsset": "content/audio/266.mp3",
+      "sha256": "0bdf0c2324ef6baa5d3b8dfea289d3b2413b9a0b02b407a58e2ddb2bda02de60",
+      "bytes": 42884
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/266-example.mp3",
+      "nativeAsset": "content/audio/266-example.mp3",
+      "sha256": "9f8109b700b74cddd89c2daf49dbbadfd3faa731cb76d6bff7f1587ccd8ad8be",
+      "bytes": 120206
+    }
+  },
+  "267": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_267.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/267.mp3",
+      "nativeAsset": "content/audio/267.mp3",
+      "sha256": "5a0bfddc7e57450f4a791bff3e2b802122e882f77dfebb89246049e0d548d6ad",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/267-example.mp3",
+      "nativeAsset": "content/audio/267-example.mp3",
+      "sha256": "d274745ebfb20d120dee47e3209c5c52590758491ac75316361f01b283ce4d93",
+      "bytes": 110802
+    }
+  },
+  "268": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_268.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/268.mp3",
+      "nativeAsset": "content/audio/268.mp3",
+      "sha256": "f04c39492fb3a4293eb07160363c2c7e7713e41fdbbff3d0beae5872871a1447",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/268-example.mp3",
+      "nativeAsset": "content/audio/268-example.mp3",
+      "sha256": "3983fba17f9cfa08557cf91780aba8bd3496a7d93d5fab5da702e7f698ec522c",
+      "bytes": 120206
+    }
+  },
+  "269": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_269.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/269.mp3",
+      "nativeAsset": "content/audio/269.mp3",
+      "sha256": "1bede916272d233f4f794789d3c2620e14f71e018c549fb897b2751920f75170",
+      "bytes": 50198
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/269-example.mp3",
+      "nativeAsset": "content/audio/269-example.mp3",
+      "sha256": "36d4b11154b2abb53e0f5b5dcc29b36253fc7bfe422b57c7eea5e0e08fb81cbb",
+      "bytes": 87814
+    }
+  },
+  "270": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_270.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/270.mp3",
+      "nativeAsset": "content/audio/270.mp3",
+      "sha256": "7cc4f943f4b3afcb026aa3c5b0a345f8aea6cf227dc801c1a5686a353aee31a8",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/270-example.mp3",
+      "nativeAsset": "content/audio/270-example.mp3",
+      "sha256": "838b63e5b87e03284737e2c5fd4121ea11a1e567a7c578d3488a4b8df1c79820",
+      "bytes": 99308
+    }
+  },
+  "271": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-22.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "8836010bf9ea1e5637e752f23d88f3fea86e2ba8d6a7aafa27ad6ca44468a42c",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_271.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/271.mp3",
+      "nativeAsset": "content/audio/271.mp3",
+      "sha256": "a229ffcb7e1857763076a9c15e63860758392f0d94d67424870d4f0c0fc2b133",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/271-example.mp3",
+      "nativeAsset": "content/audio/271-example.mp3",
+      "sha256": "05e90a7d57c1d14d410ff770f0b604a1df422dfa8ee76958ad6da614751e89a2",
+      "bytes": 94084
+    }
+  },
+  "272": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_272.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/272.mp3",
+      "nativeAsset": "content/audio/272.mp3",
+      "sha256": "889453567b825a427c3d6af1d63d1c1584b939fa5bec5aab9c3008063ad750c2",
+      "bytes": 82590
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/272-example.mp3",
+      "nativeAsset": "content/audio/272-example.mp3",
+      "sha256": "91c53c170a97bb168eef4575d0cd547763a0287d09c84e227ddeffb8a8297e44",
+      "bytes": 159912
+    }
+  },
+  "273": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_273.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/273.mp3",
+      "nativeAsset": "content/audio/273.mp3",
+      "sha256": "c363601fcf3eebe8e966ca30d1bddf352bd4a833528421fa5fc7e1d6600bc169",
+      "bytes": 44973
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/273-example.mp3",
+      "nativeAsset": "content/audio/273-example.mp3",
+      "sha256": "6497fda36193122490a9dc1c71625e3c61113ddf3093370b2980fe5ae8bf76b2",
+      "bytes": 101398
+    }
+  },
+  "274": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_274.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/274.mp3",
+      "nativeAsset": "content/audio/274.mp3",
+      "sha256": "68763df91e24a0dac0fd8a1ee6335a50f41616d590eb04ebab6fd628e5d158fe",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/274-example.mp3",
+      "nativeAsset": "content/audio/274-example.mp3",
+      "sha256": "a1675a6d0c4d66c32d9d642ab0110176b269d175ba4a8633b748803958ff3d26",
+      "bytes": 118116
+    }
+  },
+  "275": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_275.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/275.mp3",
+      "nativeAsset": "content/audio/275.mp3",
+      "sha256": "1c76b20cf3c6d333a4c153f4ec8bf39f623619022dd8482a205b920f66d4ca3c",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/275-example.mp3",
+      "nativeAsset": "content/audio/275-example.mp3",
+      "sha256": "ffcebff690c322a71cb6349a43e8a23fc5fde8c45b41b8919b423cdc2c197af1",
+      "bytes": 110802
+    }
+  },
+  "276": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_276.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/276.mp3",
+      "nativeAsset": "content/audio/276.mp3",
+      "sha256": "1526867e5039e80dfe9b71781091f23819bd3768581eeca78bb99a64bbfbf6a2",
+      "bytes": 56467
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/276-example.mp3",
+      "nativeAsset": "content/audio/276-example.mp3",
+      "sha256": "06a5a1a3e8e4edf355c7af8a5deff037cb7311b2c79b51c5eedbe2d1111a0b56",
+      "bytes": 108712
+    }
+  },
+  "277": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-23.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "f69cd7c2dafd7c94b5d90c4d8640cfc3b816f30e93657bd1da374eae0927fa2e",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_277.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/277.mp3",
+      "nativeAsset": "content/audio/277.mp3",
+      "sha256": "d9d0ac7bd43518a22869b4a5ef1e37974e3f0d0978fce0ddf61bd5450c519dc0",
+      "bytes": 47063
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/277-example.mp3",
+      "nativeAsset": "content/audio/277-example.mp3",
+      "sha256": "de24d01b9e06e96ce8c43a31170ebf6dd048cce62c4c6fb7e6373d3f9162bf11",
+      "bytes": 94084
+    }
+  },
+  "278": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_278.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/278.mp3",
+      "nativeAsset": "content/audio/278.mp3",
+      "sha256": "c53a6670d536b36cf4dc93932ac7c81be9072150c4ffffe6bdce67c6fd35eda1",
+      "bytes": 71096
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/278-example.mp3",
+      "nativeAsset": "content/audio/278-example.mp3",
+      "sha256": "f5f93204696e8a1243e1a2c2ab0ddd3325aba684cfa1c1c8b7c2636872af62d8",
+      "bytes": 136924
+    }
+  },
+  "279": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_279.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/279.mp3",
+      "nativeAsset": "content/audio/279.mp3",
+      "sha256": "da57ca696a30a759834be8283fd75946b111995aa608fce5adc06233da71f736",
+      "bytes": 94084
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/279-example.mp3",
+      "nativeAsset": "content/audio/279-example.mp3",
+      "sha256": "268cc7b2856773b55edc23a6d82d4c4adb8df03e208979932598bd99b6e83551",
+      "bytes": 136924
+    }
+  },
+  "280": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_280.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/280.mp3",
+      "nativeAsset": "content/audio/280.mp3",
+      "sha256": "a2ed6cf468536cb320b783703384155a9bf1deefc7ae4bea4078a6303a4fd8fd",
+      "bytes": 84679
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/280-example.mp3",
+      "nativeAsset": "content/audio/280-example.mp3",
+      "sha256": "857f0cd5bb753211e60477a1a5da269125e351fbb991977b50c84d92a051e13d",
+      "bytes": 127520
+    }
+  },
+  "281": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_281.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/281.mp3",
+      "nativeAsset": "content/audio/281.mp3",
+      "sha256": "51578aae6188e4faf5a83928bc30e53a917cd8ab94052e310695def58b7159d9",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/281-example.mp3",
+      "nativeAsset": "content/audio/281-example.mp3",
+      "sha256": "e61d4b1c2e2877b5b1c28f045d1f97cd79195951d1d0626a11f6aa0da93cc773",
+      "bytes": 146328
+    }
+  },
+  "282": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_282.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/282.mp3",
+      "nativeAsset": "content/audio/282.mp3",
+      "sha256": "1148dd53a12907b952d973c02bd30eafaca3d55dd64b6f648387f1cf18324454",
+      "bytes": 37659
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/282-example.mp3",
+      "nativeAsset": "content/audio/282-example.mp3",
+      "sha256": "fa15c64e1702bbb73195687ec23eb6a02b073b3df1b4f7070b815e3a977f1fd3",
+      "bytes": 75275
+    }
+  },
+  "283": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-24.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "4c21a687a43920f1430a4b05ec1713218e6de16d5a5cdb17b19a132204c990fa",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_283.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/283.mp3",
+      "nativeAsset": "content/audio/283.mp3",
+      "sha256": "28269c0d172641df9578d0bdaff33074361473ca50463bffb0dba9cd5f5236c3",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/283-example.mp3",
+      "nativeAsset": "content/audio/283-example.mp3",
+      "sha256": "5971da219dd44de1348ffb2c42e13693dc83813ffd0f0688ec2d597dbd27b338",
+      "bytes": 94084
+    }
+  },
+  "284": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_284.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/284.mp3",
+      "nativeAsset": "content/audio/284.mp3",
+      "sha256": "d2c2c6e5c1e84e1c502da11c385f5b3ccda2ba3fadd7dd88183d2b449a06e87a",
+      "bytes": 69006
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/284-example.mp3",
+      "nativeAsset": "content/audio/284-example.mp3",
+      "sha256": "171bc727dc12ee154a50cdbbdddb1a22f54ee749400d222fffd372a8a70caf46",
+      "bytes": 101398
+    }
+  },
+  "285": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_285.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/285.mp3",
+      "nativeAsset": "content/audio/285.mp3",
+      "sha256": "9f20a275b86b8ce6eff6890cefdc8b7811ec385480aa5be4002b54139bdc8c40",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/285-example.mp3",
+      "nativeAsset": "content/audio/285-example.mp3",
+      "sha256": "9cf3ede2923259d63396d0f5d3591fd99c3c2b3abde767ed748c8f668ccad12e",
+      "bytes": 103488
+    }
+  },
+  "286": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_286.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/286.mp3",
+      "nativeAsset": "content/audio/286.mp3",
+      "sha256": "4ea8529da559530977111b968643ee620871586aba99da264a688704ea0d111a",
+      "bytes": 65871
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/286-example.mp3",
+      "nativeAsset": "content/audio/286-example.mp3",
+      "sha256": "c59f1da33747e0915c55a67051a3fb939470e8077af0cf1a1dd832cd10bc2fb6",
+      "bytes": 73186
+    }
+  },
+  "287": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_287.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/287.mp3",
+      "nativeAsset": "content/audio/287.mp3",
+      "sha256": "7da3bb3f3c97fe41251f6b85e1b6752af8905353ddd5d346073c0fc4447dc833",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/287-example.mp3",
+      "nativeAsset": "content/audio/287-example.mp3",
+      "sha256": "be0f784bc42fb5c273a1390decb8893818bab6dfc6820a869366e80a878b275e",
+      "bytes": 78410
+    }
+  },
+  "288": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_288.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/288.mp3",
+      "nativeAsset": "content/audio/288.mp3",
+      "sha256": "053d53f08884863adbe61689574602c831e48b0477262bc7e8a8cd1238a45cca",
+      "bytes": 63781
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/288-example.mp3",
+      "nativeAsset": "content/audio/288-example.mp3",
+      "sha256": "ae5782728bc81e4164a44ab3455f7bb7666bee59e576253f7393a390ecb91ffd",
+      "bytes": 82590
+    }
+  },
+  "289": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-25.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "cf693e15b7725500af579f9fed9725c8060152a020e841978a4490a1284d18b8",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_289.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/289.mp3",
+      "nativeAsset": "content/audio/289.mp3",
+      "sha256": "c168daece31d943ec41e1741ee7106029d720815edf86ddfd0ec43c042af0b8c",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/289-example.mp3",
+      "nativeAsset": "content/audio/289-example.mp3",
+      "sha256": "1b65c2e724d3fc586728ac82cd1ccd0853d877a75ac889ba5d4f52725e0a6ed6",
+      "bytes": 150508
+    }
+  },
+  "290": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_290.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/290.mp3",
+      "nativeAsset": "content/audio/290.mp3",
+      "sha256": "6644b84952df6caeb8f0598c8d73a58b22c36350b2c0c2630d859fbaacb04113",
+      "bytes": 84679
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/290-example.mp3",
+      "nativeAsset": "content/audio/290-example.mp3",
+      "sha256": "e9652547bfead67593efe7162a0210b5f807aedcb12166271d361a821835c2d3",
+      "bytes": 125430
+    }
+  },
+  "291": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_291.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/291.mp3",
+      "nativeAsset": "content/audio/291.mp3",
+      "sha256": "9ac7f3bc579d6d94e2fc81b1ed43fbb17ee086dee1a205b402e89a657635ccc2",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/291-example.mp3",
+      "nativeAsset": "content/audio/291-example.mp3",
+      "sha256": "57fb4d1537c6820b7e0d14ae18fb7ca669da120c8c8bdc9d812b2a1235a15958",
+      "bytes": 94084
+    }
+  },
+  "292": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_292.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/292.mp3",
+      "nativeAsset": "content/audio/292.mp3",
+      "sha256": "30f902fb94c3bc0f454a22b2b2ec178ccb8bb0e9045374d19c6522ba15687097",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/292-example.mp3",
+      "nativeAsset": "content/audio/292-example.mp3",
+      "sha256": "de6df95838711025b1772ceeab197723bf974b7af065ae0c31223bc936d17f86",
+      "bytes": 120206
+    }
+  },
+  "293": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_293.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/293.mp3",
+      "nativeAsset": "content/audio/293.mp3",
+      "sha256": "078853cf2983c12c93fd562982fc9d135f574a8346d7894cf00657d2b70ea14e",
+      "bytes": 73186
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/293-example.mp3",
+      "nativeAsset": "content/audio/293-example.mp3",
+      "sha256": "032940011f03e378164a3bf65678250072a0d148fee32202d60493ad45acadc3",
+      "bytes": 99308
+    }
+  },
+  "294": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 4,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_294.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/294.mp3",
+      "nativeAsset": "content/audio/294.mp3",
+      "sha256": "4ee2fb97501a491267f6b26f67728cc70d9e441e7768a9dee648fb06b3a9a293",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/294-example.mp3",
+      "nativeAsset": "content/audio/294-example.mp3",
+      "sha256": "97ed8a27e74af0312ed4559602a254e75cd547179f2db81dac6e0734afbb0c6f",
+      "bytes": 101398
+    }
+  },
+  "295": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-26.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "c76773228d1988c09ec297b28ea21c2ae0025a23c02500b596edf522213b2a27",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 5,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_295.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/295.mp3",
+      "nativeAsset": "content/audio/295.mp3",
+      "sha256": "75cf94695c301784151b74a7a2feb1e3067f1cd3cde1e5057ee0892f42ebe7ca",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/295-example.mp3",
+      "nativeAsset": "content/audio/295-example.mp3",
+      "sha256": "1f9907c36a71276c30435793f9c984d718f4c790ba076ace5f88d1d9f868ad71",
+      "bytes": 153643
+    }
+  },
+  "296": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-27.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "baa1d6d5b0136600ccfb8e653190837d447b23cbf2cb7572969f5cc74d839911",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 0,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_296.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/296.mp3",
+      "nativeAsset": "content/audio/296.mp3",
+      "sha256": "006b677f00980ef8c37c98c3f6aeaf9c44e968ba211fb9afc0a42a009c5cf779",
+      "bytes": 61692
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/296-example.mp3",
+      "nativeAsset": "content/audio/296-example.mp3",
+      "sha256": "60c5ec31cc5fb224711baf477589dc9712947715ba6ea2e5e43aed749fb64ffc",
+      "bytes": 127520
+    }
+  },
+  "297": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-27.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "baa1d6d5b0136600ccfb8e653190837d447b23cbf2cb7572969f5cc74d839911",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 1,
+      "normalizedCrop": {
+        "x": 0.3333333333333333,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_297.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/297.mp3",
+      "nativeAsset": "content/audio/297.mp3",
+      "sha256": "7aadebafd8c8ebb2cad4001ad03c6e760fc7bf5034bfd54830437429837b465d",
+      "bytes": 75275
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/297-example.mp3",
+      "nativeAsset": "content/audio/297-example.mp3",
+      "sha256": "c02478e19fd6ee91082812f40b19fa23ae1ddadb306423f02f10af2ea4436760",
+      "bytes": 131700
+    }
+  },
+  "298": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-27.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "baa1d6d5b0136600ccfb8e653190837d447b23cbf2cb7572969f5cc74d839911",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 2,
+      "normalizedCrop": {
+        "x": 0.6666666666666666,
+        "y": 0.0,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_298.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/298.mp3",
+      "nativeAsset": "content/audio/298.mp3",
+      "sha256": "eec1e40d448296f111f77bc633e0b7f5e51076c04984f6815b6756c97d564d2d",
+      "bytes": 78410
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/298-example.mp3",
+      "nativeAsset": "content/audio/298-example.mp3",
+      "sha256": "10ff4888de6f05d2a4dc7cfc15ea322fbc7e92d5d24eb6c3e57b3b823f952349",
+      "bytes": 131700
+    }
+  },
+  "299": {
+    "photo": {
+      "sourceAsset": "content/expansion-300/photos/sheet-27.png",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sourceSha256": "baa1d6d5b0136600ccfb8e653190837d447b23cbf2cb7572969f5cc74d839911",
+      "columns": 3,
+      "rows": 2,
+      "cellIndex": 3,
+      "normalizedCrop": {
+        "x": 0.0,
+        "y": 0.5,
+        "width": 0.3333333333333333,
+        "height": 0.5
+      },
+      "nativeAsset": "content/images/word_299.webp",
+      "provenance": "AI-generated with built-in image_gen"
+    },
+    "wordAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/299.mp3",
+      "nativeAsset": "content/audio/299.mp3",
+      "sha256": "1589cf15ef2dd0e9ec799cedc06163c4c648841f04c3f2e44cde168437b5ca26",
+      "bytes": 59602
+    },
+    "exampleAudio": {
+      "asset": "adapters/local/src/main/assets/content/audio/299-example.mp3",
+      "nativeAsset": "content/audio/299-example.mp3",
+      "sha256": "df7358a4c8421a542f26f7b222b79c063dba59aadba62295b2763905223d9cb0",
+      "bytes": 131700
+    }
+  }
+}

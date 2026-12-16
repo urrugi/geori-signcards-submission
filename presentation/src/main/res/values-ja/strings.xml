@@ -1,0 +1,71 @@
+<resources><string name="content_error">学習データを読み込めませんでした。</string><string name="photo_error">写真を読み込めませんでした。</string><string name="retry_label">もう一度試す</string><string name="save_error">変更を保存できませんでした。</string><string name="zoom_in">拡大</string>
+<string name="zoom_out">縮小</string>
+<string name="zoom_reset">元に戻す</string>
+<string name="synthetic_photos">看板写真は学習用に作成した合成画像です。</string>
+<string name="audio_usage">音声は非商用の試作版向けです。商用配布には適切な利用権の確認が必要です。</string>
+<string name="local_privacy">最終学習日、自己評価、バッジはこの端末にのみ保存されます。</string>
+<string name="unlimited_stamina">スタミナ無制限</string>
+<string name="stamina_finished_title">今日もお疲れさまでした！</string>
+<string name="stamina_finished_body">今日の無料スタミナを使い切りました。午前0時に3つ回復します。</string>
+<string name="stamina_view_unlimited">スタミナ無制限を見る</string>
+<string name="stamina_travel_pitch">旅行が近いですか？スタミナ無制限なら、出発前に必要なレッスンをまとめて学べます。</string>
+<string name="stamina_purchase_description">一度購入すると、毎日のスタミナを消費せずに学習できます。</string>
+<string name="stamina_owned">スタミナ無制限が有効です。</string>
+<string name="stamina_buy">買い切り · %1$s</string>
+<string name="stamina_restore">購入を復元</string>
+<string name="stamina_checking">Google Play で確認中…</string>
+<string name="stamina_restored">購入を復元しました。</string>
+<string name="stamina_not_owned">この Google Play アカウントには、スタミナ無制限の購入履歴がありません。</string>
+<string name="stamina_pending">Google Play で支払い処理中です。</string>
+<string name="stamina_play_unavailable">Google Play に接続できません。しばらくしてからお試しください。</string>
+<plurals name="word_count"><item quantity="one">%d語</item><item quantity="other">%d語</item></plurals>
+<plurals name="study_progress"><item quantity="one">%1$d / %2$d語を学習済み</item><item quantity="other">%1$d / %2$d語を学習済み</item></plurals>
+<string name="auth_not_configured">このログイン方法は準備中です。メールをご利用ください。</string>
+<string name="auth_network">接続できませんでした。通信環境を確認して、もう一度お試しください。</string>
+<string name="auth_rate">少し時間をおいてから、もう一度お試しください。</string>
+<string name="auth_expired">ログインリンクの有効期限が切れました。新しいリンクを送信してください。</string>
+<string name="auth_failed">ログインできませんでした。もう一度お試しください。</string>
+<string name="auth_send_link">ログインリンクを送信</string>
+<string name="auth_link_sent">このAndroid端末でメール内のリンクを開くと、アプリに戻れます。</string>
+<string name="auth_verified">認証できました。アカウントを切り替える前に、端末の学習記録を引き継ぐか選択してください。</string>
+<string name="sync_conflict">別の端末の新しい記録を優先しました。この端末の送信待ちの回答は保存されています。</string>
+<string name="sync_reset">別の端末で学習記録がリセットされたため、この端末にも反映しました。</string>
+<string name="sync_clock">回答日時が未来になっていたため送信できませんでした。端末の時計を確認し、この単語をもう一度学習してください。</string>
+<string name="account_pending">リクエストの結果を確認中です。完了するまで、この端末の学習記録は保持されます。</string>
+<string name="account_reset_body">すべての端末で、このアカウントの学習記録をリセットしますか？言語と音声の設定はそのままです。 バッジの進捗もリセットされます。</string>
+<string name="account_delete_body">GEORIのアカウントと学習記録を削除しますか？元に戻せません。ログイン前の記録はこの端末に残ります。</string>
+<string name="account_logout_body">この端末でログアウトしますか？未送信の回答は端末に残り、同じアカウントでログインすると同期されます。</string>
+<string name="auth_same_account">再接続には同じアカウントをご利用ください。別のアカウントに切り替える場合は、先にログアウトしてください。</string>
+<string name="sync_failed">アカウントの更新を完了できませんでした。この端末の記録は保存されています。</string>
+    <string name="account_sync_now">今すぐ同期</string>
+    <string name="account_synced">学習記録を同期しました</string>
+    <string name="auth_invalid_code">このログインリンクは無効です。新しいリンクをリクエストしてください。</string>
+    <string name="auth_guest_progress">この端末の記録</string>
+    <string name="auth_account_progress">アカウントの記録</string>
+<string name="auth_no_credentials">この端末ではGoogleのログイン情報を利用できません。端末の設定でGoogleアカウントを追加・確認してから再試行するか、メールでログインしてください。</string>
+<plurals name="available_word_count"><item quantity="one">%d語の学習対象</item><item quantity="other">%d語の学習対象</item></plurals>
+<string name="book_filter">絞り込み</string>
+<string name="details_expanded">開いています</string>
+<string name="details_collapsed">閉じています</string>
+<string name="reset_filters">絞り込みを解除</string>
+
+<string name="mistake_notebook">復習ノート</string>
+<string name="mistakes_heading">もう一度覚えたい単語：%1$d語</string>
+<string name="mistakes_hint">少しずつ、身につけよう。</string>
+<string name="mistakes_empty">復習する単語はありません</string>
+<string name="mistakes_empty_hint">「もう一度」を選んだ単語がここにまとまります。</string>
+<string name="explore_topics">場面から選ぶ</string>
+<string name="all_lessons">すべてのレッスン</string>
+<string name="topic_food_short">食事</string>
+<string name="topic_transport_short">交通</string>
+<string name="topic_shopping_short">買い物</string>
+<string name="topic_stay_short">宿泊</string>
+<string name="topic_tourism_short">観光</string>
+<string name="topic_safety_short">安全</string>
+<string name="learning_settings">学習設定</string>
+<string name="help_about">ヘルプ・アプリ情報</string>
+<string name="your_journey">韓国語の学習記録</string>
+<string name="view_words">単語を見る</string>
+<string name="daily_stamina">今日のスタミナ</string>
+<string name="search_label">検索</string>
+</resources>

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "scope": "HTML reference only; Android acceptance remains specified",
+  "scenarios": [
+    {
+      "id": "REG-COUNT",
+      "testRefs": [
+        "CNT-04"
+      ],
+      "given": "진행 2개·활성 단어 134개",
+      "action": "home 및 wordbook 조회",
+      "expected": {
+        "learned": 2,
+        "total": 134,
+        "removedHeaderBadge": "60"
+      }
+    },
+    {
+      "id": "REG-REVEAL",
+      "testRefs": [
+        "GST-01"
+      ],
+      "given": "card-hidden",
+      "action": "공개 전 좌우 평가 시도",
+      "expected": {
+        "progressUnchanged": true,
+        "route": "card"
+      }
+    },
+    {
+      "id": "REG-LOCALE",
+      "testRefs": [
+        "LOC-02"
+      ],
+      "given": "8개 언어 각각 card-revealed",
+      "action": "AGAIN 후 reviewDetail",
+      "expected": {
+        "copySource": "words[wordId].localized[locale]",
+        "fields": [
+          "meaning",
+          "context",
+          "exampleMeaning",
+          "readingTip"
+        ],
+        "humanCulturalApproval": false
+      }
+    },
+    {
+      "id": "REG-SWIPE",
+      "testRefs": [
+        "GST-02",
+        "GST-06"
+      ],
+      "given": "card-revealed",
+      "action": "사진 위 좌/우 실제 pointer 드래그",
+      "expected": {
+        "right": "got",
+        "left": "again",
+        "oneRating": true
+      }
+    },
+    {
+      "id": "REG-UNDO",
+      "testRefs": [
+        "UND-01"
+      ],
+      "given": "최초 GOT 평가",
+      "action": "Undo",
+      "expected": {
+        "progressDeleted": true,
+        "revealed": true
+      }
+    },
+    {
+      "id": "REG-READONLY",
+      "testRefs": [
+        "ACC-05",
+        "ACC-07"
+      ],
+      "given": "wordbook",
+      "action": "상세 및 확대 열람",
+      "expected": {
+        "progressUnchanged": true
+      }
+    }
+  ]
+}

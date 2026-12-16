@@ -1,0 +1,48 @@
+'use strict';
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {validateBaseline} = require('./baseline.cjs');
+const root=path.resolve(__dirname,'../..');
+const load=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const reference=load('tests/fixtures/phase1/baseline.json');
+const content=load('prototype/assets/native-content.json');
+const testCases=load('docs/test-cases.json');
+const regressions=load('tests/fixtures/phase1/regressions.json');
+const captureReport=load('docs/reference/html-baseline/report.json');
+const capturePlan=load('docs/phase1/capture-plan.json');
+const bytes=new Map(reference.files.map(f=>[f.path,fs.readFileSync(path.join(root,f.path))]));
+for(const image of captureReport.screenshots)bytes.set('docs/reference/html-baseline/'+image.file,fs.readFileSync(path.join(root,'docs/reference/html-baseline',image.file)));
+function fixture(){return {baseline:structuredClone(reference),content:structuredClone(content),testCases:structuredClone(testCases),regressions:structuredClone(regressions),captureReport:structuredClone(captureReport),capturePlan:structuredClone(capturePlan),readBytes:async p=>{if(!bytes.has(p))throw new Error('missing');return bytes.get(p);}};}
+async function rejects(mutator,code){const f=fixture();mutator(f);assert((await validateBaseline(f)).some(e=>e.code===code),`Expected violation ${code}`);}
+test('valid frozen reference and injected read port are accepted',async()=>assert.deepEqual(await validateBaseline(fixture()),[]));
+test('changed HTML bytes are rejected',()=>rejects(f=>{const original=f.readBytes;f.readBytes=p=>p==='prototype/index.html'?Buffer.from('changed'):original(p);},'FILE_INTEGRITY'));
+test('missing resource is rejected',()=>rejects(f=>{const original=f.readBytes;f.readBytes=p=>p==='prototype/'+f.content.words[0].wordAudio.asset?Promise.reject(new Error('missing')):original(p);},'FILE_MISSING'));
+test('stale 60-word export is rejected',()=>rejects(f=>{f.content.words=f.content.words.slice(0,60);},'WORD_COUNT'));
+test('duplicate word ID is rejected',()=>rejects(f=>{f.content.words[1].wordId=f.content.words[0].wordId;},'WORD_IDS'));
+test('wrong category assignment is rejected',()=>rejects(f=>{f.content.words[0].categoryId='unknown';},'CATEGORIES'));
+test('omitted locale is rejected',()=>rejects(f=>{f.content.languages=f.content.languages.filter(l=>l.tag!=='ja');},'LOCALES'));
+test('missing Japanese review explanation is rejected',()=>rejects(f=>{f.content.words[0].localized.ja.context='';},'LOCALIZED_COPY'));
+test('English copy substituted for Japanese is rejected',()=>rejects(f=>{f.content.words[0].localized.ja=structuredClone(f.content.words[0].localized.en);},'COPY_FALLBACK'));
+test('wrong audio kind mapping is rejected',()=>rejects(f=>{f.content.words[0].exampleAudio=structuredClone(f.content.words[0].wordAudio);},'AUDIO_MAPPING'));
+test('out-of-bounds photo cell is rejected',()=>rejects(f=>{f.content.words[0].photo.cellIndex=999;},'PHOTO_MAPPING'));
+test('17-screen checklist cannot silently omit S00',()=>rejects(f=>{f.baseline.screens=f.baseline.screens.slice(1);},'SCREENS'));
+test('native-only S00 cannot be claimed as HTML capture',()=>rejects(f=>{f.baseline.screens[0].referenceKind='html';},'SCREENS'));
+test('regression fixture cannot omit reveal lock',()=>rejects(f=>{f.regressions.scenarios=f.regressions.scenarios.filter(s=>s.id!=='REG-REVEAL');},'REGRESSIONS'));
+test('regression references must exist in implementation specification',()=>rejects(f=>{f.regressions.scenarios[0].testRefs=['MISSING-01'];},'TEST_REFERENCE'));
+test('source export must match pinned HTML digest',()=>rejects(f=>{f.content.prototypeSha256='0'.repeat(64);},'SOURCE_LINK'));
+test('manifest cannot contain duplicate paths',()=>rejects(f=>{f.baseline.files.push(f.baseline.files[0]);},'MANIFEST_PATH'));
+test('missing tracked resource manifest entry is rejected',()=>rejects(f=>{f.baseline.files=f.baseline.files.filter(e=>e.path!=='prototype/'+f.content.words[0].wordAudio.asset);},'RESOURCE_REFERENCE'));
+
+test('archived image corruption is rejected',()=>rejects(f=>{const read=f.readBytes;const target='docs/reference/html-baseline/'+f.captureReport.screenshots[0].file;f.readBytes=p=>p===target?Buffer.from('corrupt PNG'):read(p);},'CAPTURE_INTEGRITY'));
+test('missing archived image is rejected',()=>rejects(f=>{const read=f.readBytes;const target='docs/reference/html-baseline/'+f.captureReport.screenshots[0].file;f.readBytes=p=>p===target?Promise.reject(new Error('missing')):read(p);},'CAPTURE_MISSING'));
+test('duplicate screenshot filename is rejected',()=>rejects(f=>{f.captureReport.screenshots[1].file=f.captureReport.screenshots[0].file;},'CAPTURE_COVERAGE'));
+test('capture from a different HTML is rejected',()=>rejects(f=>{f.captureReport.prototypeSha256='0'.repeat(64);},'CAPTURE_SOURCE'));
+test('48 checks cannot repeat a locale and omit another',()=>rejects(f=>{f.captureReport.checks[0]=structuredClone(f.captureReport.checks[1]);},'CAPTURE_CHECKS'));
+test('failed capture report is rejected',()=>rejects(f=>{f.captureReport.status='failed';},'CAPTURE_STATUS'));
+test('matrix cannot bind a screen to another locale image',()=>rejects(f=>{f.capturePlan.entries.find(e=>e.status==='captured').file=f.captureReport.screenshots.find(e=>e.locale==='en').file;},'CAPTURE_PLAN'));
+test('invalid numeric word ID returns a violation instead of crashing',()=>rejects(f=>{f.content.words[0].wordId=0;},'WORD_IDS'));
+test('missing localized UI key is rejected',()=>rejects(f=>{delete f.content.ui.ja.got;},'UI_KEYS'));
+test('null word record is rejected without a TypeError',()=>rejects(f=>{f.content.words[0]=null;},'INVALID_INPUT'));
+test('null screenshot record is rejected without a TypeError',()=>rejects(f=>{f.captureReport.screenshots[0]=null;},'CAPTURE_STATUS'));

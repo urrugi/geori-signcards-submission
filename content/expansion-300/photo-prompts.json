@@ -1,0 +1,336 @@
+[
+  {
+    "prompt": "Photorealistic 1536x1024 3x2 equal square contact sheet with exact centered Korean restaurant signs: 인분, 공깃밥, 곱빼기, 추가 주문, 반찬, 원산지. Full initial specification is recorded in the task image-generation call.",
+    "ids": [
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139"
+    ],
+    "batch": 0
+  },
+  {
+    "prompt": "Create ONE educational contact sheet of six photorealistic Korean sign close-up photos. Canvas 1536x1024 landscape, exact 3 columns by 2 rows equal square panels, NO gutters, margins or panel captions. Each panel must look like an actual Korean sign, menu or notice in the appropriate real setting for its meaning. Each target phrase is large, accurately spelled natural Korean, centered across the central third of the panel (within x17%-83%, y25%-60%). No English translations, logos or people; no extra gibberish text. Vary signs/materials/light naturally. Specific panels: TOP LEFT: prominently print EXACT Korean '매장 이용' (meaning Dine-in), in a convincing Korean food setting. TOP MIDDLE: prominently print EXACT Korean '식사' (meaning A meal), in a convincing Korean food setting. TOP RIGHT: prominently print EXACT Korean '후식' (meaning Dessert after a meal), in a convincing Korean food setting. BOTTOM LEFT: prominently print EXACT Korean '음료' (meaning Drinks), in a convincing Korean food setting. BOTTOM MIDDLE: prominently print EXACT Korean '탄산음료' (meaning Soft drinks), in a convincing Korean food setting. BOTTOM RIGHT: prominently print EXACT Korean '생수' (meaning Bottled drinking water), in a convincing Korean food setting.",
+    "ids": [
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145"
+    ],
+    "batch": 1
+  },
+  {
+    "prompt": "Create ONE educational contact sheet of six photorealistic Korean sign close-up photos. Canvas 1536x1024 landscape, exact 3 columns by 2 rows equal square panels, NO gutters, margins or panel captions. Each panel must look like an actual Korean sign, menu or notice in the appropriate real setting for its meaning. Each target phrase is large, accurately spelled natural Korean, centered across the central third of the panel (within x17%-83%, y25%-60%). No English translations, logos or people; no extra gibberish text. Vary signs/materials/light naturally. Specific panels: TOP LEFT: prominently print EXACT Korean '얼음' (meaning Ice), in a convincing Korean food setting. TOP MIDDLE: prominently print EXACT Korean '따뜻한' (meaning Hot or warm), in a convincing Korean food setting. TOP RIGHT: prominently print EXACT Korean '차가운' (meaning Cold), in a convincing Korean food setting. BOTTOM LEFT: prominently print EXACT Korean '설탕' (meaning Sugar), in a convincing Korean food setting. BOTTOM MIDDLE: prominently print EXACT Korean '시럽' (meaning Syrup), in a convincing Korean food setting. BOTTOM RIGHT: prominently print EXACT Korean '빨대' (meaning A drinking straw), in a convincing Korean food setting.",
+    "ids": [
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151"
+    ],
+    "batch": 2
+  },
+  {
+    "prompt": "Create ONE educational contact sheet of six photorealistic Korean sign close-up photos. Canvas 1536x1024 landscape, exact 3 columns by 2 rows equal square panels, NO gutters, margins or panel captions. Each panel must look like an actual Korean sign, menu or notice in the appropriate real setting for its meaning. Each target phrase is large, accurately spelled natural Korean, centered across the central third of the panel (within x17%-83%, y25%-60%). No English translations, logos or people; no extra gibberish text. Vary signs/materials/light naturally. Specific panels: TOP LEFT: prominently print EXACT Korean '냅킨' (meaning A napkin), in a convincing Korean food setting. TOP MIDDLE: prominently print EXACT Korean '일회용품' (meaning Disposable items), in a convincing Korean food setting. TOP RIGHT: prominently print EXACT Korean '소스' (meaning Sauce), in a convincing Korean food setting. BOTTOM LEFT: prominently print EXACT Korean '덜 맵게' (meaning Less spicy), in a convincing Korean food setting. BOTTOM MIDDLE: prominently print EXACT Korean '맵기 조절' (meaning Adjustable spice level), in a convincing Korean food setting. BOTTOM RIGHT: prominently print EXACT Korean '고수' (meaning Cilantro), in a convincing Korean food setting.",
+    "ids": [
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157"
+    ],
+    "batch": 3
+  },
+  {
+    "prompt": "Create ONE educational contact sheet of six photorealistic Korean sign close-up photos. Canvas 1536x1024 landscape, exact 3 columns by 2 rows equal square panels, NO gutters, margins or panel captions. Each panel must look like an actual Korean sign, menu or notice in the appropriate real setting for its meaning. Each target phrase is large, accurately spelled natural Korean, centered across the central third of the panel (within x17%-83%, y25%-60%). No English translations, logos or people; no extra gibberish text. Vary signs/materials/light naturally. Specific panels: TOP LEFT: prominently print EXACT Korean '마늘' (meaning Garlic), in a convincing Korean food setting. TOP MIDDLE: prominently print EXACT Korean '양파' (meaning Onion), in a convincing Korean food setting. TOP RIGHT: prominently print EXACT Korean '대두' (meaning Soybeans), in a convincing Korean food setting. BOTTOM LEFT: prominently print EXACT Korean '조개류' (meaning Shellfish), in a convincing Korean food setting. BOTTOM MIDDLE: prominently print EXACT Korean '오징어' (meaning Squid), in a convincing Korean food setting. BOTTOM RIGHT: prominently print EXACT Korean '김치' (meaning Kimchi), in a convincing Korean food setting.",
+    "ids": [
+      "158",
+      "159",
+      "160",
+      "161",
+      "162",
+      "163"
+    ],
+    "batch": 4
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '비빔밥' meaning 'Bibimbap', authentic food setting. TOP MIDDLE: exact text '불고기' meaning 'Bulgogi', authentic food setting. TOP RIGHT: exact text '삼겹살' meaning 'Pork belly', authentic food setting. BOTTOM LEFT: exact text '갈비' meaning 'Ribs', authentic food setting. BOTTOM MIDDLE: exact text '순두부' meaning 'Soft tofu', authentic food setting. BOTTOM RIGHT: exact text '된장찌개' meaning 'Soybean paste stew', authentic food setting.",
+    "ids": [
+      "164",
+      "165",
+      "166",
+      "167",
+      "168",
+      "169"
+    ],
+    "batch": 5
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '냉면' meaning 'Cold noodles', authentic food setting. TOP MIDDLE: exact text '만두' meaning 'Korean dumplings', authentic food setting. TOP RIGHT: exact text '떡볶이' meaning 'Tteokbokki', authentic food setting. BOTTOM LEFT: exact text '튀김' meaning 'Fried snacks', authentic food setting. BOTTOM MIDDLE: exact text '죽' meaning 'Rice porridge', authentic food setting. BOTTOM RIGHT: exact text '국물' meaning 'Broth', authentic food setting.",
+    "ids": [
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175"
+    ],
+    "batch": 6
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '1인 1메뉴' meaning 'One menu item per person', authentic food setting. TOP MIDDLE: exact text '식수' meaning 'Drinking water', authentic food setting. TOP RIGHT: exact text '식기 반납' meaning 'Return used dishes', authentic food setting. BOTTOM LEFT: exact text '급행' meaning 'Express service', authentic transport setting. BOTTOM MIDDLE: exact text '일반' meaning 'Regular service', authentic transport setting. BOTTOM RIGHT: exact text '막차' meaning 'Last service of the day', authentic transport setting.",
+    "ids": [
+      "176",
+      "177",
+      "178",
+      "179",
+      "180",
+      "181"
+    ],
+    "batch": 7
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '첫차' meaning 'First service of the day', authentic transport setting. TOP MIDDLE: exact text '종점' meaning 'Last stop', authentic transport setting. TOP RIGHT: exact text '다음 역' meaning 'Next station', authentic transport setting. BOTTOM LEFT: exact text '이번 역' meaning 'This station', authentic transport setting. BOTTOM MIDDLE: exact text '상행' meaning 'Upbound direction', authentic transport setting. BOTTOM RIGHT: exact text '하행' meaning 'Downbound direction', authentic transport setting.",
+    "ids": [
+      "182",
+      "183",
+      "184",
+      "185",
+      "186",
+      "187"
+    ],
+    "batch": 8
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '지연' meaning 'Delay', authentic transport setting. TOP MIDDLE: exact text '운행 중지' meaning 'Service suspended', authentic transport setting. TOP RIGHT: exact text '도보' meaning 'On foot', authentic transport setting. BOTTOM LEFT: exact text '횡단보도' meaning 'Pedestrian crossing', authentic transport setting. BOTTOM MIDDLE: exact text '일방통행' meaning 'One-way traffic', authentic transport setting. BOTTOM RIGHT: exact text '공항철도' meaning 'Airport railroad', authentic transport setting.",
+    "ids": [
+      "188",
+      "189",
+      "190",
+      "191",
+      "192",
+      "193"
+    ],
+    "batch": 9
+  },
+  {
+    "prompt": "ONE educational contact sheet with six separate, photorealistic Korean sign photographs: 1536x1024, exact 3 columns by 2 rows, each square cell, NO margins or gutters. Correct Korean orthography is critical. Each cell has ONE prominent exact target phrase, readable, centered in the center-third (x17%-83%, y25%-60%). Match the physical scene to the meaning. Real Korean locations, materials, natural lighting; no people, no English translations, no logos, no unrelated lettering. Panels: TOP LEFT: exact text '공항버스' meaning 'Airport bus', authentic transport setting. TOP MIDDLE: exact text '고속버스' meaning 'Express intercity bus', authentic transport setting. TOP RIGHT: exact text '시외버스' meaning 'Intercity bus', authentic transport setting. BOTTOM LEFT: exact text '시내버스' meaning 'City bus', authentic transport setting. BOTTOM MIDDLE: exact text '승차' meaning 'Boarding', authentic transport setting. BOTTOM RIGHT: exact text '하차' meaning 'Getting off', authentic transport setting.",
+    "ids": [
+      "194",
+      "195",
+      "196",
+      "197",
+      "198",
+      "199"
+    ],
+    "batch": 10
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '교통약자석'; meaning 'Priority seat'; transport setting. TOP MIDDLE: exact text '임산부 배려석'; meaning 'Seat reserved for pregnant passengers'; transport setting. TOP RIGHT: exact text '노선도'; meaning 'Route map'; transport setting. BOTTOM LEFT: exact text '운임'; meaning 'Fare'; transport setting. BOTTOM MIDDLE: exact text '정차'; meaning 'Stops here'; transport setting. BOTTOM RIGHT: exact text '무정차'; meaning 'Does not stop'; transport setting.",
+    "ids": [
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205"
+    ],
+    "batch": 11
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '반대편'; meaning 'Opposite side'; transport setting. TOP MIDDLE: exact text '건너편'; meaning 'Across the street'; transport setting. TOP RIGHT: exact text '직진'; meaning 'Go straight'; transport setting. BOTTOM LEFT: exact text '좌회전'; meaning 'Turn left'; transport setting. BOTTOM MIDDLE: exact text '우회전'; meaning 'Turn right'; transport setting. BOTTOM RIGHT: exact text '보행자'; meaning 'Pedestrians'; transport setting.",
+    "ids": [
+      "206",
+      "207",
+      "208",
+      "209",
+      "210",
+      "211"
+    ],
+    "batch": 12
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '발권'; meaning 'Ticket issuing'; transport setting. TOP MIDDLE: exact text '승차 위치'; meaning 'Boarding location'; transport setting. TOP RIGHT: exact text '정가'; meaning 'Regular price'; shops setting. BOTTOM LEFT: exact text '특가'; meaning 'Special price'; shops setting. BOTTOM MIDDLE: exact text '묶음 할인'; meaning 'Bundle discount'; shops setting. BOTTOM RIGHT: exact text '별도 구매'; meaning 'Sold separately'; shops setting.",
+    "ids": [
+      "212",
+      "213",
+      "214",
+      "215",
+      "216",
+      "217"
+    ],
+    "batch": 13
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '교환 불가'; meaning 'Exchanges not accepted'; shops setting. TOP MIDDLE: exact text '봉투'; meaning 'A bag'; shops setting. TOP RIGHT: exact text '쇼핑백'; meaning 'A shopping bag'; shops setting. BOTTOM LEFT: exact text '사이즈'; meaning 'Size'; shops setting. BOTTOM MIDDLE: exact text '탈의실'; meaning 'Fitting room'; shops setting. BOTTOM RIGHT: exact text '시착'; meaning 'Trying on clothes'; shops setting.",
+    "ids": [
+      "218",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223"
+    ],
+    "batch": 14
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '재고'; meaning 'Stock availability'; shops setting. TOP MIDDLE: exact text '진열 상품'; meaning 'Display item'; shops setting. TOP RIGHT: exact text '새 상품'; meaning 'New unused item'; shops setting. BOTTOM LEFT: exact text '품절 임박'; meaning 'Almost sold out'; shops setting. BOTTOM MIDDLE: exact text '현금만 가능'; meaning 'Cash only'; shops setting. BOTTOM RIGHT: exact text '카드 결제 가능'; meaning 'Card payments accepted'; shops setting.",
+    "ids": [
+      "224",
+      "225",
+      "226",
+      "227",
+      "228",
+      "229"
+    ],
+    "batch": 15
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '간편 결제'; meaning 'Mobile or quick payment'; shops setting. TOP MIDDLE: exact text '부가세 포함'; meaning 'VAT included'; shops setting. TOP RIGHT: exact text '면세점'; meaning 'Duty-free shop'; shops setting. BOTTOM LEFT: exact text '환급 창구'; meaning 'Refund counter'; shops setting. BOTTOM MIDDLE: exact text '구매 한도'; meaning 'Purchase limit'; shops setting. BOTTOM RIGHT: exact text '구매 영수증'; meaning 'Purchase receipt'; shops setting.",
+    "ids": [
+      "230",
+      "231",
+      "232",
+      "233",
+      "234",
+      "235"
+    ],
+    "batch": 16
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '포장비'; meaning 'Packaging fee'; shops setting. TOP MIDDLE: exact text '소비기한'; meaning 'Use-by date'; shops setting. TOP RIGHT: exact text '제조일자'; meaning 'Manufacturing date'; shops setting. BOTTOM LEFT: exact text '보관 방법'; meaning 'Storage instructions'; shops setting. BOTTOM MIDDLE: exact text '냉장 보관'; meaning 'Keep refrigerated'; shops setting. BOTTOM RIGHT: exact text '냉동 보관'; meaning 'Keep frozen'; shops setting.",
+    "ids": [
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241"
+    ],
+    "batch": 17
+  },
+  {
+    "prompt": "Photorealistic educational contact sheet, exactly 1536x1024, precise 3-column 2-row grid of six equal square photographs with no borders, labels, margins, gutters. Korean travel-sign recognition app. Each photo is a believable close-up of a Korean sign/menu/notice in its matching physical setting, no people or branding. The ONLY prominent lettering is the exact target Korean text, perfectly spelled, large and centered around 40% of panel height with space around all letters. Avoid extra text unless necessary. Each panel independent with varied real materials/light. TOP LEFT: exact text '개봉 후'; meaning 'After opening'; shops setting. TOP MIDDLE: exact text '증정'; meaning 'Complimentary item'; shops setting. TOP RIGHT: exact text '세탁실'; meaning 'Laundry room'; stay setting. BOTTOM LEFT: exact text '공용 주방'; meaning 'Shared kitchen'; stay setting. BOTTOM MIDDLE: exact text '냉난방'; meaning 'Heating and cooling'; stay setting. BOTTOM RIGHT: exact text '정수기'; meaning 'Water purifier or dispenser'; stay setting.",
+    "ids": [
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247"
+    ],
+    "batch": 18
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '사용 중', meaning 'In use', realistic stay physical setting. TOP MIDDLE: exact Korean '고장', meaning 'Out of order', realistic stay physical setting. TOP RIGHT: exact Korean '청소 중', meaning 'Cleaning in progress', realistic stay physical setting. BOTTOM LEFT: exact Korean '출입문', meaning 'Entrance or exit door', realistic stay physical setting. BOTTOM MIDDLE: exact Korean '비밀번호', meaning 'Passcode', realistic stay physical setting. BOTTOM RIGHT: exact Korean '열쇠', meaning 'A key', realistic stay physical setting.",
+    "ids": [
+      "248",
+      "249",
+      "250",
+      "251",
+      "252",
+      "253"
+    ],
+    "batch": 19
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '객실 번호', meaning 'Room number', realistic stay physical setting. TOP MIDDLE: exact Korean '숙박', meaning 'Overnight accommodation', realistic stay physical setting. TOP RIGHT: exact Korean '숙박 요금', meaning 'Accommodation rate', realistic stay physical setting. BOTTOM LEFT: exact Korean '연박', meaning 'Consecutive-night stay', realistic stay physical setting. BOTTOM MIDDLE: exact Korean '추가 요금', meaning 'Additional charge', realistic stay physical setting. BOTTOM RIGHT: exact Korean '보증금', meaning 'Refundable deposit', realistic stay physical setting.",
+    "ids": [
+      "254",
+      "255",
+      "256",
+      "257",
+      "258",
+      "259"
+    ],
+    "batch": 20
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '침구', meaning 'Bedding', realistic stay physical setting. TOP MIDDLE: exact Korean '수건', meaning 'A towel', realistic stay physical setting. TOP RIGHT: exact Korean '온수', meaning 'Hot water', realistic stay physical setting. BOTTOM LEFT: exact Korean '냉수', meaning 'Cold water', realistic stay physical setting. BOTTOM MIDDLE: exact Korean '샤워실', meaning 'Shower room', realistic stay physical setting. BOTTOM RIGHT: exact Korean '공용', meaning 'Shared use', realistic stay physical setting.",
+    "ids": [
+      "260",
+      "261",
+      "262",
+      "263",
+      "264",
+      "265"
+    ],
+    "batch": 21
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '전용', meaning 'Exclusive use', realistic stay physical setting. TOP MIDDLE: exact Korean '소등', meaning 'Lights out', realistic stay physical setting. TOP RIGHT: exact Korean '정숙', meaning 'Please keep quiet', realistic stay physical setting. BOTTOM LEFT: exact Korean '입장료', meaning 'Admission fee', realistic tourism physical setting. BOTTOM MIDDLE: exact Korean '관람 시간', meaning 'Visiting hours', realistic tourism physical setting. BOTTOM RIGHT: exact Korean '휴관일', meaning 'Closed days', realistic tourism physical setting.",
+    "ids": [
+      "266",
+      "267",
+      "268",
+      "269",
+      "270",
+      "271"
+    ],
+    "batch": 22
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '촬영 금지', meaning 'No photography or filming', realistic tourism physical setting. TOP MIDDLE: exact Korean '체험', meaning 'Hands-on experience', realistic tourism physical setting. TOP RIGHT: exact Korean '전시', meaning 'Exhibition', realistic tourism physical setting. BOTTOM LEFT: exact Korean '공연', meaning 'Performance', realistic tourism physical setting. BOTTOM MIDDLE: exact Korean '관람', meaning 'Viewing or visiting', realistic tourism physical setting. BOTTOM RIGHT: exact Korean '입장', meaning 'Admission or entry', realistic tourism physical setting.",
+    "ids": [
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277"
+    ],
+    "batch": 23
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '퇴장', meaning 'Leaving the venue', realistic tourism physical setting. TOP MIDDLE: exact Korean '재입장 불가', meaning 'No re-entry', realistic tourism physical setting. TOP RIGHT: exact Korean '예약 필수', meaning 'Reservation required', realistic tourism physical setting. BOTTOM LEFT: exact Korean '현장 구매', meaning 'Buy at the venue', realistic tourism physical setting. BOTTOM MIDDLE: exact Korean '해설', meaning 'Guided commentary', realistic tourism physical setting. BOTTOM RIGHT: exact Korean '오디오 가이드', meaning 'Audio guide', realistic tourism physical setting.",
+    "ids": [
+      "278",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283"
+    ],
+    "batch": 24
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '대여', meaning 'Rental', realistic tourism physical setting. TOP MIDDLE: exact Korean '반납 시간', meaning 'Return time', realistic tourism physical setting. TOP RIGHT: exact Korean '기념품', meaning 'Souvenirs', realistic tourism physical setting. BOTTOM LEFT: exact Korean '안내도', meaning 'Visitor map', realistic tourism physical setting. BOTTOM MIDDLE: exact Korean '집결지', meaning 'Meeting point', realistic tourism physical setting. BOTTOM RIGHT: exact Korean '공사 중', meaning 'Construction in progress', realistic safety physical setting.",
+    "ids": [
+      "284",
+      "285",
+      "286",
+      "287",
+      "288",
+      "289"
+    ],
+    "batch": 25
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '접근 금지', meaning 'Keep away', realistic safety physical setting. TOP MIDDLE: exact Korean '비상벨', meaning 'Emergency alarm button', realistic safety physical setting. TOP RIGHT: exact Korean '낙하물 주의', meaning 'Beware of falling objects', realistic safety physical setting. BOTTOM LEFT: exact Korean '심장충격기', meaning 'Automated external defibrillator', realistic safety physical setting. BOTTOM MIDDLE: exact Korean '안전선', meaning 'Safety line', realistic safety physical setting. BOTTOM RIGHT: exact Korean '추락 주의', meaning 'Beware of a fall from height', realistic safety physical setting.",
+    "ids": [
+      "290",
+      "291",
+      "292",
+      "293",
+      "294",
+      "295"
+    ],
+    "batch": 26
+  },
+  {
+    "prompt": "ONE high-quality photorealistic Korean travel-sign contact sheet for a mobile learning app. EXACT 1536x1024 landscape, strict 3-column 2-row grid of six equal square cells, no margins or gutters, no frame captions. Each cell is an independent natural photograph of an actual-looking Korean sign or notice in context, not an illustration. The target Korean phrase must be EXACTLY spelled, large and fully legible, centered in its panel around 40% height and inside x17%-83%. NO English translations, logos, or people. Minimal other text. TOP LEFT: exact Korean '감전 주의', meaning 'Electrical shock hazard', realistic safety physical setting. TOP MIDDLE: exact Korean '통행 금지', meaning 'No passage', realistic safety physical setting. TOP RIGHT: exact Korean '비상 연락처', meaning 'Emergency contact information', realistic safety physical setting. BOTTOM LEFT: exact Korean '구조 요청', meaning 'Request for rescue', realistic safety physical setting. Last unused two cells: neutral blank gray boards, no words.",
+    "ids": [
+      "296",
+      "297",
+      "298",
+      "299"
+    ],
+    "batch": 27
+  }
+]

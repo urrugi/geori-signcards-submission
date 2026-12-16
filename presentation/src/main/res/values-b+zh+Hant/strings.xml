@@ -1,0 +1,71 @@
+<resources><string name="content_error">無法載入學習內容。</string><string name="photo_error">無法載入照片。</string><string name="retry_label">重試</string><string name="save_error">無法儲存變更。</string><string name="zoom_in">放大</string>
+<string name="zoom_out">縮小</string>
+<string name="zoom_reset">重設縮放</string>
+<string name="synthetic_photos">招牌照片是為學習製作的合成圖片。</string>
+<string name="audio_usage">語音用於非商業原型。商業發行前須取得適當使用權。</string>
+<string name="local_privacy">最近的學習日期、自評和徽章只會儲存在這部裝置。</string>
+<string name="unlimited_stamina">無限體力</string>
+<string name="stamina_finished_title">今天辛苦了！</string>
+<string name="stamina_finished_body">今天的免費體力已用完，午夜會補滿 3 格。</string>
+<string name="stamina_view_unlimited">查看無限體力</string>
+<string name="stamina_travel_pitch">快出發了嗎？開啟無限體力，出發前就能一次練習旅途中用得上的課程。</string>
+<string name="stamina_purchase_description">購買一次，即可在學習時免扣每日體力。</string>
+<string name="stamina_owned">無限體力已啟用。</string>
+<string name="stamina_buy">一次性購買 · %1$s</string>
+<string name="stamina_restore">恢復購買</string>
+<string name="stamina_checking">正在向 Google Play 查詢…</string>
+<string name="stamina_restored">已恢復購買。</string>
+<string name="stamina_not_owned">這個 Google Play 帳號沒有無限體力的購買紀錄。</string>
+<string name="stamina_pending">Google Play 正在處理付款。</string>
+<string name="stamina_play_unavailable">目前無法連線至 Google Play，請稍後再試。</string>
+<plurals name="word_count"><item quantity="one">%d 個詞</item><item quantity="other">%d 個詞</item></plurals>
+<plurals name="study_progress"><item quantity="one">已學習 %1$d / %2$d 個詞</item><item quantity="other">已學習 %1$d / %2$d 個詞</item></plurals>
+<string name="auth_not_configured">此登入方式尚未開放，請使用電子郵件登入。</string>
+<string name="auth_network">連線失敗，請檢查網路後重試。</string>
+<string name="auth_rate">請稍等一分鐘後再試。</string>
+<string name="auth_expired">登入連結已過期，請重新取得。</string>
+<string name="auth_failed">登入未完成，請重試。</string>
+<string name="auth_send_link">傳送登入連結</string>
+<string name="auth_link_sent">請在這部Android裝置上開啟郵件中的連結，返回應用程式。</string>
+<string name="auth_verified">身分已驗證。切換帳號前，請選擇如何處理裝置上的學習紀錄。</string>
+<string name="sync_conflict">已保留另一部裝置上的較新紀錄。這部裝置最近的答案仍然保留。</string>
+<string name="sync_reset">另一部裝置已重設學習進度，這部裝置也已更新。</string>
+<string name="sync_clock">這次答案的時間晚於目前時間，無法同步。請檢查裝置時間，再學一次這個詞。</string>
+<string name="account_pending">正在確認請求結果，完成前會保留這部裝置的學習紀錄。</string>
+<string name="account_reset_body">重設這個帳號在所有裝置上的學習紀錄？語言和聲音設定會保留。 徽章進度也會重設。</string>
+<string name="account_delete_body">刪除GEORI帳號和學習紀錄？刪除後無法復原。登入前的紀錄會保留在這部裝置。</string>
+<string name="account_logout_body">在這部裝置登出？尚未傳送的答案會保留，重新登入同一個帳號後會同步。</string>
+<string name="auth_same_account">請使用同一個帳號重新連線。切換帳號前，請先登出。</string>
+<string name="sync_failed">帳號更新未完成，這部裝置的紀錄仍然保留。</string>
+    <string name="account_sync_now">立即同步</string>
+    <string name="account_synced">學習紀錄已同步</string>
+    <string name="auth_invalid_code">此登入連結無效。請重新取得登入連結。</string>
+    <string name="auth_guest_progress">這部裝置的紀錄</string>
+    <string name="auth_account_progress">帳戶學習紀錄</string>
+<string name="auth_no_credentials">這部裝置上沒有可用的 Google 登入憑證。請在裝置設定中新增或確認 Google 帳戶後重試，或使用電子郵件登入。</string>
+<plurals name="available_word_count"><item quantity="one">%d 個可學單字</item><item quantity="other">%d 個可學單字</item></plurals>
+<string name="book_filter">篩選</string>
+<string name="details_expanded">已展開</string>
+<string name="details_collapsed">已收合</string>
+<string name="reset_filters">清除篩選</string>
+
+<string name="mistake_notebook">複習筆記</string>
+<string name="mistakes_heading">待加強單字：%1$d</string>
+<string name="mistakes_hint">每天練一點，記得更牢。</string>
+<string name="mistakes_empty">目前沒有待複習的單字</string>
+<string name="mistakes_empty_hint">選擇「再學一次」的單字會收錄在這裡。</string>
+<string name="explore_topics">依情境學習</string>
+<string name="all_lessons">全部課程</string>
+<string name="topic_food_short">餐飲</string>
+<string name="topic_transport_short">交通</string>
+<string name="topic_shopping_short">購物</string>
+<string name="topic_stay_short">住宿</string>
+<string name="topic_tourism_short">旅遊</string>
+<string name="topic_safety_short">安全</string>
+<string name="learning_settings">學習設定</string>
+<string name="help_about">說明與關於</string>
+<string name="your_journey">韓語學習紀錄</string>
+<string name="view_words">查看單字</string>
+<string name="daily_stamina">今日體力</string>
+<string name="search_label">搜尋</string>
+</resources>
